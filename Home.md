@@ -2,15 +2,15 @@ This is the homepage for SeeCodeRun, an online JS pastebin for sharing execution
 
 ##Information for developers
 
-Information on the SeeCodeRun Github repo - Version control, managing releases; Code reviews, tracking issues, and the wiki
-Collaboration tools used with SeeCodeRun (Slack, Balsamic, Google Drawings)
-Working with SeeCodeRun in Cloud9
+*Information on the SeeCodeRun Github repo - Version control, managing releases; Code reviews, tracking issues, and the wiki
+*Collaboration tools used with SeeCodeRun (Slack, Balsamic, Google Drawings)
+*Working with SeeCodeRun in Cloud9
 
-ES6 guidelines and best practices
-Unit testing with Jasmine
-Building GUIs with Bootstrap
-Using Firebase for storing and retrieving data
-Building visualizations with D3.JS
-Front end architecture with Aurelia
-The ACE code editor
+*ES6 guidelines and best practices
+*Unit testing with Jasmine
+*Building GUIs with Bootstrap
+*Using Firebase for storing and retrieving data
+*Building visualizations with D3.JS
+*Front end architecture with Aurelia
+*The ACE code editor
 
