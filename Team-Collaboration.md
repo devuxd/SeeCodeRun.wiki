@@ -1,14 +1,21 @@
 # Welcome to team collaboration wiki page!
 
    This page has answers to some of the frequent asked questions and guides for best practices on using Slack, Balsamiq,and Google Drawings tools.
-
+  
+  
 ## FAQ
-1.  I'm looking for someone to do a code review. Where should I post?
-2.  I'm looking for someone to pair program with. Where should I post?
-3.  What documentation should I add to my code?
-4.  I just created a UML diagram. How do I share it?
-5.  How do I find more templates for Balsamiq? Are there any specific templates for Bootstrap apps?
-6.  Where can I learn more about Slack?
+1.  **I'm looking for someone to do a code review. Where should I post?**  
+There are two ways to do that:
+  * You can do a Pull request on GitHub. This is the official definition of Pull requests from GitHub:   
+    > Pull requests let you tell others about changes you've pushed to a GitHub repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. 
+     
+  * If you are not quite sure that your code is ready to be on GitHub yet, you can go to Slack and see who is online to review your code. If there is no one online, I suggest putting your request on #random channel.  
+
+2.  **I'm looking for someone to pair program with. Where should I post?**
+3.  **What documentation should I add to my code?**
+4.  **I just created a UML diagram. How do I share it?**
+5.  **How do I find more templates for Balsamiq? Are there any specific templates for Bootstrap apps?**
+6.  **Where can I learn more about Slack?**
 
 
 
