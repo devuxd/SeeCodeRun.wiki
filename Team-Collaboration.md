@@ -21,7 +21,7 @@ Just add it to the shared folder on Dropbox (SWE626 screencasts).
 [Check out this tutorial on creating project templates using Bootstrap template]( https://support.balsamiq.com/tutorials/projecttemplates/#using-the-bootstrap-template.)   
 [For other templets ]( https://mockupstogo.mybalsamiq.com/projects/template-ux/grid )
 6.  **Where can I learn more about Slack?**   
-The best way to learn more about Slack is by visiting their [official web site].(https://get.slack.help/hc/en-us. )   Also, check out the helpful links section below.
+The best way to learn more about Slack is by visiting their [official web site.](https://get.slack.help/hc/en-us)   Also, check out the helpful links section below.
 
 
 
