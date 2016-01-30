@@ -19,7 +19,7 @@ You need to explain what exactly your code does. Does it fix a bug? Or Does it a
 Just add it to the shared folder on Dropbox (SWE626 screencasts).
 5.  **How do I find more templates for Balsamiq? Are there any specific templates for Bootstrap apps?**   
 [Check out this tutorial on creating project templates using Bootstrap template]( https://support.balsamiq.com/tutorials/projecttemplates/#using-the-bootstrap-template.)   
-[For other templets ]( https://mockupstogo.mybalsamiq.com/projects/template-ux/grid )
+[For other templats ]( https://mockupstogo.mybalsamiq.com/projects/template-ux/grid )
 6.  **Where can I learn more about Slack?**   
 The best way to learn more about Slack is by visiting their [official web site.](https://get.slack.help/hc/en-us)   Also, check out the helpful links section below.
 
