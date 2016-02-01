@@ -1,4 +1,5 @@
 1) What is ES6, and where's the best place to learn about it?
+ES6 the name is short for ESMAScript 6 which is also known by most as Javascript. ES6 is the 6th version of the Javascript language, released in June 2015. To learn more about the new features that ES6 has introduced you can look at the following website: [ES6 Features](http://es6-features.org/#Constants)
 
 2) How do I work with classes? Can I make a member variable private or public? What about accessors? How do constructors work?
 
