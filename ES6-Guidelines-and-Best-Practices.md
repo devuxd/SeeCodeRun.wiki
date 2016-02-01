@@ -11,7 +11,7 @@ For a more in depth learning experience I would suggest taking the following Cod
 
 **3) Are there any current browsers that don't support ES6? Are there any features that are less well supported that I should be aware of?**  
 
-There is not a specific browser that has zero support for ES6 and alternatively there isn't a browser that fully supports it 100%. Internet Explorer, specifically IE 11, is a common browser where only 16% of ES6 features are supported, therefore don't use it.  
+There is not a specific browser that has zero support for ES6 and alternatively there isn't a browser that fully supports it 100%. Internet Explorer, specifically IE 11, is a common browser where only 16% of ES6 features are supported, therefore don't use it.  If I had to suggest a browser to use it would be Chrome.
   
 Take a look at the following website's Desktop Browser portion to see the matrix of ES6 features compared with several browser: [ES6 Browser Compatibility](http://kangax.github.io/compat-table/es6/)
 
