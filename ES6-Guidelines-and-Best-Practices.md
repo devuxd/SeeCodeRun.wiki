@@ -7,7 +7,7 @@ ES6 the name is short for ESMAScript 6 which is also known by most as Javascript
 
 **4) When I've stored data in data structures, I've always just used an object as an associative array. Are there advantages to using ES6 collection classes instead?**
 
-**5) What are modules, and why would I want to use them? **
+**5) What are modules, and why would I want to use them?**
 
 **6) Should the code I'm writing be exported as a module?**
 
