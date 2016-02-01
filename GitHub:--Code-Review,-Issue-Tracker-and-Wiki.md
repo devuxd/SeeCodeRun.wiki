@@ -15,7 +15,7 @@ There are a couple ways to check if any changes (updates or new code) have been 
  * **Watch A Project:** 
 Subscribe to watch a project on the project page. When the owner updates the project, you will see what happened in your dashboard. 
 
-**2. How do I find someone to do a code reviewer?**
+**2. How do I find someone to do a code review?**
 
  * Make a Pull Request to let others in your team that you have pushed your changes to repository on GitHub. They can review your changes, discuss potential modifications and they can also push their commits as a follow up.
 [For more information on pull request, visit Pull Request page](https://help.github.com/articles/using-pull-requests/)
