@@ -3,7 +3,7 @@
    This page has answers to some of the frequent asked questions and guides for best practices on using Slack, Balsamiq,and Google Drawings tools.
   
   
-## FAQ
+## FAQs
 1.  **I'm looking for someone to do a code review. Where should I post?**  
 There are two ways to do that:
   * You can do a Pull request on GitHub. This is the official definition of Pull requests from GitHub:   
@@ -28,6 +28,6 @@ The best way to learn more about Slack is by visiting their [official web site.]
 
 ## Some helpful links.
 * <p  style=" margin: 12px auto 6px auto; font-family: Helvetica,Arial,Sans-serif; font-style: normal; font-variant: normal; font-weight: normal; font-size: 14px; line-height: normal; font-size-adjust: none; font-stretch: normal; -x-system-font: none; display: block;">   <a title="View Google Drawings Cheat Sheet on Scribd" href="http://www.scribd.com/doc/255567384"  style="text-decoration: underline;" >Google Drawings Cheat Sheet</a></p><iframe class="scribd_iframe_embed" src="https://www.scribd.com/embeds/255567384/content?start_page=1&view_mode=scroll&show_recommendations=true" data-auto-height="false" data-aspect-ratio="undefined" scrolling="no" id="doc_84499" width="100%" height="600" frameborder="0"></iframe>
-* [The Ultimate Slack Cheat Sheet.](https://d1pn8y4jtbio4q.cloudfront.net/ra4dBnFGep5HWuTa5/zS8Pw7pBnH8k87WAv/slack_cheatsheet_3.pdf?Signature=MaYPbzZpQkc0h7SSez3eGb6gMOaPRCVOIFTEW6fDZJIk2-Asn4Ki9~G2~Wk5U1ptiUUecLWhazKr5eKmniun3VwXnLqaVJN75WlGpvbbCDU6ba0dH~2nL77R3PJsLldzufQly3iTLHnmq7TwzikY25UMASH6STV7QMJ9IXb3g6xodWL~2b1gdewcwKonvlRAx2fAc6LmYr4EgtOF80JjmzjuJfWrOtxt7UfrsczZPFuagkUOmxHFxDN2Z3nZQd7O5GoV8pjvqQJLYZb543agfp4ndlYJXBxE~GXRppBYsR3QGDiGM5zj5Y6NfDsPD08C8Cb7po46M5hxX-8SaG0gFg__&Key-Pair-Id=APKAJLFNL7I77KSKQHMQ&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9kMXBuOHk0anRiaW80cS5jbG91ZGZyb250Lm5ldC9yYTRkQm5GR2VwNUhXdVRhNS96UzhQdzdwQm5IOGs4N1dBdi9zbGFja19jaGVhdHNoZWV0XzMucGRmIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNDU0MTEwMTk0fSwiRGF0ZUdyZWF0ZXJUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE0NTQxMDI5OTR9fX1dfQ__)
+* [The Ultimate Slack Cheat Sheet.](https://onedrive.live.com/redir?resid=D7E66BB3402F2CD5!41100&authkey=!ANfAI8Ef63UT7mI&ithint=file%2cpdf)
 
 * [Balsamiq Mockups Keyboard Shortcuts](https://media.balsamiq.com/files/balsamiq-keyboard-shortcuts-v3.pdf)
