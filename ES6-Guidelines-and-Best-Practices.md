@@ -11,4 +11,4 @@ ES6 the name is short for ESMAScript 6 which is also known by most as Javascript
 
 **6) Should the code I'm writing be exported as a module?**
 
-7) Can existing libraries (Aurelia, Bootstrap, etc.) be imported as modules? Do they have to be written in ES6? 
+**7) Can existing libraries (Aurelia, Bootstrap, etc.) be imported as modules? Do they have to be written in ES6?** 
