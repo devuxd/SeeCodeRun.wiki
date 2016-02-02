@@ -56,14 +56,37 @@ What about using it?:
     > p.toString()
     Result: '(25, 8)'
   
+How about Getters(Accessors) and Setters?:
 
-Classes written in Javascript can ONLY contain methods, they cannot have private variables. In order to make something truely private you will need to place a Class inside a Module and use a Weakmap. To read about making variables private within Functions I suggest you start here: [Private Variables](https://developer.mozilla.org/en-US/Add-ons/SDK/Guides/Contributor_s_Guide/Private_Properties) and then I suggest you go here: [Classes and Privacy](http://davidvujic.blogspot.com/2015/03/what-wait-really-oh-no-a-post-about-es6-classes-and-privacy.html)
+    class Person {
+        constructor(name) {
+            this._name = name; //Not that this is not Private in Javascript
+        }
+  
+        get name() {
+            return this._name.toUpperCase();
+        }
+  
+        set name(newName) {
+            this._name = newName;
+        }
+  
+        makeawesome() {
+            console.log(this._name + ' is awesome!');
+        }
+    }
+         
+    let myname = new Person('Alex');
+    console.log(myname.name);  // Outputs 'ALEX'
+    myname.makeawesome(); // Outputs 'ALEX is awesome!'  
+
+Classes written in Javascript can ONLY contain methods, they cannot have private variables. In order to make something truely private you will need to place a Class inside a Module and use a Weakmap, more on this later! To read about making variables private within Functions I suggest you start here: [Private Variables](https://developer.mozilla.org/en-US/Add-ons/SDK/Guides/Contributor_s_Guide/Private_Properties) and then I suggest you go here: [Classes and Privacy](http://davidvujic.blogspot.com/2015/03/what-wait-really-oh-no-a-post-about-es6-classes-and-privacy.html)
  
-Learn more about working with classes, accessors, here: [Class Information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)  
+Learn more about working with classes, accessors, here: [Class Information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)  or here: [Class Tutorial](http://www.2ality.com/2015/02/es6-classes-final.html)
   
 **3) Are there any current browsers that don't support ES6? Are there any features that are less well supported that I should be aware of?**  
 
-There is not a specific browser that has zero support for ES6 and alternatively there isn't a browser that fully supports it 100%. Internet Explorer, specifically IE 11, is a common browser where only 16% of ES6 features are supported, therefore don't use it.  If I had to suggest a browser to use it would be Chrome.
+There is not a specific browser that has zero support for ES6 and alternatively there isn't a browser that fully supports it 100%. Internet Explorer, specifically IE 11, is a common browser where only 16% of ES6 features are supported, therefore don't use it.  If I had to suggest a browser to use it would be the very latest versions of Chrome and Firefox.
   
 Take a look at the following website's Desktop Browser portion to see the matrix of ES6 features compared with several browser: [ES6 Browser Compatibility](http://kangax.github.io/compat-table/es6/)
 
