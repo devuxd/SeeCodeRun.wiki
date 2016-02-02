@@ -5,6 +5,8 @@ Jasmine is developed by Pivotal Labs and was once named JsUnit. Eventually it is
 ### I'm implementing a page in Aurelia. What can I test? What should I test?
 The tests will be designed and implemented based on the requirements and functions of the software application. Using a test-driven approach to ensure the software comply with the intended usage (validation) and it fulfills the requirements (verification). Some area of testing that can be done including user inputs, database integrity, and source code reachability using different sets of coverage criterion. These are also things that should be tested to ensure all the test requirements are satisfied, which are derived based on the functionality of this software.
 
+Individual developers will be responsible for ensuring the correctness and robustness of the code they write and develop JUnit tests for possibly each use case scenario of the system.
+
 ### Do I need to use setup or teardown to setup or destroy any state?
 Jasmine provides an organized and consistent way inside each describe() function using the beforeEach() function
 to setup state before running each test and afterEach() function to teardown the remaining state after running each test inside a spec. These two functions are not required to have inside the describe() function, however, it is definitely important to put the system under the state that is necessary to run a test correctly.
