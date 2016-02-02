@@ -34,3 +34,4 @@ to learn most of important usage related details through the link of Jasmine Int
 1. History/Background (http://www.htmlgoodies.com/beyond/javascript/testing-javascript-using-the-jasmine-framework.html)
 2. Jasmine Introduction (http://jasmine.github.io/2.0/introduction.html)
 3. Jasmine on Github (https://github.com/jasmine/jasmine)
+4. Jasmine Release (https://github.com/jasmine/jasmine/releases)
