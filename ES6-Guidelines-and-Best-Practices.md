@@ -7,7 +7,31 @@ If you are new to Javascript I would suggest starting here: [JS Introduction](ht
   
 For a more in depth learning experience I would suggest taking the following Code Academy course: [Code Academy: JS](https://www.codecademy.com/learn/javascript)
 
-**2) How do I work with classes? Can I make a member variable private or public? What about accessors? How do constructors work?**
+**2) How do I work with classes? Can I make a member variable private or public? What about accessors? How do constructors work?**  
+  
+Classes are new to ES6 and are in fact functions. In ES5 this is how you would have had to deal with them:  
+  
+var Shape = function (id, x, y) {  
+    this.id = id;  
+    this.move(x, y);  
+};  
+Shape.prototype.move = function (x, y) {  
+    this.x = x;  
+    this.y = y;  
+};  
+  
+And now with ES6 it is much more intuitive:  
+  
+class Shape { constructor   
+(id, x, y) {   
+this.id = id   
+this.move(x, y)   
+}   
+move (x, y) {   
+this.x = x   
+this.y = y   
+}   
+}  
 
 **3) Are there any current browsers that don't support ES6? Are there any features that are less well supported that I should be aware of?**  
 
