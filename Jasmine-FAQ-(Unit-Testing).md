@@ -4,7 +4,7 @@ Jasmine is developed by Pivotal Labs and was once named JsUnit. Eventually it is
 can be called to test the system. The framework can be downloaded from GitHub along with a page of instruction that
 guides a user to understanding how to run tests in most JavaScript supported browser.[1] "Jasmine is a behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests. This guide is running against Jasmine version 2.0.0."[2] Review sources below for more information regarding basics of Jasmine framework. 
 
-### I'm implementing a page in Aurelia? What can I test? What should I test?
+### I'm implementing a page in Aurelia. What can I test? What should I test?
 
 ### Do I need to use setup or teardown to setup or destroy any state?
 
