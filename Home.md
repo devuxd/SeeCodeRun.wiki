@@ -6,7 +6,7 @@ This is the homepage for SeeCodeRun, an online JS pastebin for sharing execution
 * Collaboration tools used with SeeCodeRun (Slack, Balsamic, Google Drawings)
 * Working with SeeCodeRun in Cloud9
 
-* ES6 guidelines and best practices
+* [ES6 Guidelines and Best Practices](https://github.com/tlatoza/SeeCodeRun/wiki/ES6-Guidelines-and-Best-Practices)
 * Unit testing with Jasmine
 * Building GUIs with Bootstrap
 * Using Firebase for storing and retrieving data
