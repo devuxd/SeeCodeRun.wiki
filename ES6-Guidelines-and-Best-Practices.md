@@ -3,7 +3,8 @@ Placeholder for Guidelines and Best Practices.
 # ES6 FAQ
 
 **1) What is ES6, and where's the best place to learn about it?**  
-ES6 the name is short for ESMAScript 6. ES6 is a scripting language in it's 6th release, which has been standardized by ESMA International. Javascript is the implementation name for ES6. I will use the words Javascript and ES6 interchangeably.  
+    
+ES6 is short for ESMAScript 6. ES6 is a scripting language in it's 6th release, which has been standardized by ESMA International. Javascript is the implementation name for ES6. I will use the words Javascript and ES6 interchangeably.  
   
 Beginners Start Here: [JS Introduction](http://www.w3schools.com/js/default.asp)  and here [JS Tutorial](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
   
@@ -90,7 +91,9 @@ Learn more about working with classes, accessors, here: [Class Information](http
 
 There is not a specific browser that has zero support for ES6 and alternatively there isn't a browser that fully supports it 100%. Internet Explorer, specifically IE 11, is a common browser where only 16% of ES6 features are supported, therefore don't use it.  If I had to suggest a browser to use it would be the very latest versions of Chrome and Firefox.
   
-Take a look at the following website's Desktop Browser portion to see the matrix of ES6 features compared with several browser: [ES6 Browser Compatibility](http://kangax.github.io/compat-table/es6/)
+Take a look at the following website's Desktop Browser portion to see the matrix of ES6 features compared with several browser: [ES6 Browser Compatibility](http://kangax.github.io/compat-table/es6/)  
+  
+If necessary we can use Babel, a transpiler, to take code written in ES6 and translate it to ES5, which will allow us to use more browsers. [Babel](https://hacks.mozilla.org/2015/06/es6-in-depth-babel-and-broccoli/)
 
 **4) When I've stored data in data structures, I've always just used an object as an associative array. Are there advantages to using ES6 collection classes instead?**
 
@@ -161,3 +164,5 @@ This is best explained with the following quote taken from this [book](http://el
 The benefits of organizing a program into several files or modules are similar. Structure helps people who aren’t yet familiar with the code find what they are looking for and makes it easier for the programmer to keep things that are related close together."  
   
 **7) Can existing libraries (Aurelia, Bootstrap, etc.) be imported as modules? Do they have to be written in ES6?** 
+  
+Yes they can be imported as modules. I am currently not sure if they have to be written in ES6, will need to discuss in class and do some more research.
