@@ -4,11 +4,11 @@ Bootstrap is a framework built upon HTML, CSS and JavaScript which makes front-e
 Bootstrap was initially built by Twitter and later released as open source project. It is hosted, developed and maintained on GitHub. The latest stable version is 3.3.6 and Bootstrap 4 stable version is due to be released soon. 
 
 **What do I need to include on a page to make sure if Bootstrap will work?**   
-Bootstrap can be included in any project in 2 ways:
-a.	Download & Include: Bootstrap source files which includes css, js and font files should be downloaded and then included in the desired folder.
-(OR)
-b.	Bootstrap CDN: Bootstrap source files are hosted on several CDNs (Content Delivery Networks). The URLs to these files on CDNs should be included in html files to use bootstrap features.
-Once included, refer class name of the element for desired style and include the class name as per requirement.
+Bootstrap can be included in any project in 2 ways:   
+a. *Download & Include*: Bootstrap source files which includes css, js and font files should be downloaded and then included in the desired folder.   
+(OR)  
+b.*Bootstrap CDN*: Bootstrap source files are hosted on several CDNs (Content Delivery Networks). The URLs to these files on CDNs should be included in html files to use bootstrap features.
+Once included, refer class name of the element for desired style and include the class name as per requirement.   
 
 
 **I want to customize the look and feel of the default typography provided by Bootstrap. Can I do that with CSS? Where should I put that?**   
@@ -25,10 +25,11 @@ This can be done easily with Sass by using the @include tag to import default CS
 
 
 **What does it mean for a website to be responsive? Should I be worried about that?**   
-There are two prominent web design approaches:
-i.	Adaptive Design: Multiple Fluid width layouts
-ii.	Response Design: Multiple Fluid grid layouts
-Adaptive design web pages have multiple versions of same website and appropriate version is loaded based on device type that requested. 
+There are two prominent web design approaches:   
+
+i. *Adaptive Design*: Multiple Fluid width layouts   
+ii. *Response Design*: Multiple Fluid grid layouts    
+Adaptive design web pages have multiple versions of same website and appropriate version is loaded based on device type that requested.    
 Responsive design pages have fluid grid of 12 columns. Web elements are defined with grid sizes making them fluid and thus easy for developers to build cross-platform applications/websites for devices with different screen sizes.
 Considering the present scenario where hundreds of new devices with various software platforms are being released, responsive design is the best solution to provide users the same experience irrespective of the device they use. So, yes, you should seriously consider having a responsive design for your website/application.
 Refer here for a quick overview of responsive design.
