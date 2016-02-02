@@ -1,4 +1,4 @@
-This is the homepage for [seeCode.run](https://seecode.run), an online JS pastebin for sharing execution visualizations.
+This is the homepage for [seeCode.run](https://seecode.run), a JS pastebin with visualizations of program execution.
 
 ##Information for developers
 
