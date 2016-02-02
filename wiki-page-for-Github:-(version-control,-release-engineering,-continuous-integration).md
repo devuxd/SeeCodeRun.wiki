@@ -1,7 +1,7 @@
 This page has answers to some of the frequent asked questions and guides for Github: (version control, release engineering, continuous integration)
 
-# FAQ’s:
-## 1) How do branches work in the SeeCodeRun project?
+## FAQ’s:
+###  1) How do branches work in the SeeCodeRun project?
 In this Project, you will create a branch for yourself where you can try out your ideas and start working on your part of the project. The Changes that you make on your branch will not affect the master branch and hence free to experiment and commit changes.
 
 Your branch in the project can be merged after it's reviewed by other Team members you're collaborating with when you make a pull request in the SeeCodeRun project.
@@ -10,7 +10,7 @@ Your branch name should be descriptive, so that others can see what is being wor
 
 For more information on Github flow and branch creation, refer to: https://guides.github.com/introduction/flow/ 
 
-## 2) When I commit a change, which branch should I commit to?
+### 2) When I commit a change, which branch should I commit to?
 Every Team member, work and make changes on their branch and as the changes stabilize, they should be committed to their branch. Each commit has an associated commit message. This message needs to be clear as it makes it easier for other people to follow along and provide feedback
 
 _If you prefer to make use of any Local Repository on your PC:_
@@ -23,10 +23,10 @@ You may choose one from among the ones specified in this link
 : https://git-scm.com/download/gui/linux
 I have tried a couple of GUI’s and prefer using “SourceTree” on Windows platform. 
 
-## 3) How does this commit get propagated to other branches?
+### 3) How does this commit get propagated to other branches?
 Initially, you make a pull request and initiate discussion about your commits. Anyone in the team can see exactly what changes have been made. After the members of the team review the changes, the code is merged into the master branch.
 
-## 4) How do I ensure that my branch is up to date? How often should I do this?
+### 4) How do I ensure that my branch is up to date? How often should I do this?
 To ensure that your branch is up to date you have to make a pull request.
 
 When a branch is created from the default branch or the master branch, you’re making a copy of the original branch as it was at that point in time. If the original branch changes while you’re working on your new branch, you should make a pull request so that you can pull in those updates.
@@ -37,10 +37,10 @@ You can make use of a feature called ‘compare’ in Github to check if differe
 
 Select the branch you made, to compare with master branch (the original). Then Look over your changes in the diffs on the Compare page. If you notice any updates, click the “create pull request” button in order to pull in those updates into your branch.
 
-## 5) What should I do if I get a merge conflict?
+### 5) What should I do if I get a merge conflict?
 When you try to merge your branch with the master branch and a conflict exists, a “Merge Conflict” error message is displayed by git. You should look over the changes in the diffs on the compare page and find out where exactly the conflict is caused. The area that is causing a conflict between the branches is marked using angular brackets by git. You will have to look and make the required changes in this area to resolve the conflict. Now, you have to commit these changes to be able to merge the branches without any conflict.
 
-## 6) Can I have Github run my Jasmine unit tests at commit time to make sure I did not break anything? How?
+### 6) Can I have Github run my Jasmine unit tests at commit time to make sure I did not break anything? How?
 Github supports continuous integration providers that will automatically run a unit test suite whenever a pull request is created. One such way to do this is to create a semaphore account and add your GitHub to Semaphore. Setting up continuous integration for a project hosted on GitHub and running your first build on Semaphore is simple.
 
 Refer to the following link for information on creating semaphore account and adding your GitHub to Semaphore:
