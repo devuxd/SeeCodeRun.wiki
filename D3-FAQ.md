@@ -24,7 +24,7 @@ With D3, you can actually add styling to a selection by using the "style" operat
 Yes, this is still possible with D3. It's a matter of using the "on" operator to implement functionality such as hovering and sorting.
 
 **5. How do I make sure that when my data changes, the visualization will update?**
-
+When new data comes in, 
 
 
 
