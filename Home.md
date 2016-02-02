@@ -11,6 +11,6 @@ This is the homepage for SeeCodeRun, an online JS pastebin for sharing execution
 * Building GUIs with Bootstrap
 * Using Firebase for storing and retrieving data
 * Building visualizations with D3.JS
-* Front end architecture with Aurelia
+* [Front end architecture with Aurelia](https://github.com/tlatoza/SeeCodeRun/wiki/Aurelia-FAQ)
 * The ACE code editor
 
