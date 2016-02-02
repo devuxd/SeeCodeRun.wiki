@@ -1,6 +1,3 @@
-# Wiki page for Github:  
-### (version control, release engineering, continuous integration)
-
 This page has answers to some of the frequent asked questions and guides for Github: (version control, release engineering, continuous integration)
 
 # FAQ’s:
