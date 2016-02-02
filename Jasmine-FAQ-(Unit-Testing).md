@@ -17,8 +17,9 @@ guides a user to understanding how to run tests in most JavaScript supported bro
 ### What is a Spy, and when should I use it?
 
 ### Where can I learn more about Jasmine?
+Below are sources where I referenced most of the information for creating this wiki page. You will be able
+to learn most of important usage related details through the link of Jasmine Introduction.
 
-### Source
 1. History/Background (http://www.htmlgoodies.com/beyond/javascript/testing-javascript-using-the-jasmine-framework.html)
 2. Jasmine Introduction (http://jasmine.github.io/2.0/introduction.html)
 3. Jasmine on Github (https://github.com/jasmine/jasmine)
