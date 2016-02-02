@@ -25,7 +25,7 @@ There isn't any restriction or special conventions of where the code should be p
 One way to run your test is to first download the standalone distribution which contains all the libraries you need to start running Jasmine. Unzip the file and open SpecRunner.html will allow you to start running the default/included specs (test suites). To run your own customized test, you simply replace the link for the respective specs inside the head section of the SpecRunner.html with your own customized specs.
 
 ### What is a Spy, and when should I use it?
-A spy is a function that is used for creating test doubles. It can be used to "stub any function and tracks calls to it and all arguments. A spy only exists in the describe or it block in which it is defined, and will be removed after each spect." Generally, a test double is used whenever you try to test the system under conditions that might cause a permanent effect on the current system, therefore you create a "double" to protect your current system from the after effect.
+A spy is a function that is used for creating test doubles. It can be used to "stub any function and tracks calls to it and all arguments. A spy only exists in the describe or it block in which it is defined, and will be removed after each spect[2]." Generally, a test double is used whenever you try to test the system under conditions that might cause a permanent effect on the current system, therefore you create a "double" to protect your current system from the after effect.
 
 ### Where can I learn more about Jasmine?
 Below are sources where I referenced most of the information for creating this wiki page. You will be able
