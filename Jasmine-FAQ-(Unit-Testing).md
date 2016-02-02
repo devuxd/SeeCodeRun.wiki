@@ -31,7 +31,8 @@ A spy is a function that is used for creating test doubles. It can be used to "s
 Below are sources where I referenced most of the information for creating this wiki page. You will be able
 to learn most of important usage related details through the link of Jasmine Introduction.
 
-1. History/Background (http://www.htmlgoodies.com/beyond/javascript/testing-javascript-using-the-jasmine-framework.html)
+1. Jasmine Background (http://www.htmlgoodies.com/beyond/javascript/testing-javascript-using-the-jasmine-framework.html)
 2. Jasmine Introduction (http://jasmine.github.io/2.0/introduction.html)
 3. Jasmine on Github (https://github.com/jasmine/jasmine)
 4. Jasmine Release (https://github.com/jasmine/jasmine/releases)
+5. Jasmine Unit Test (https://www.adobe.com/devnet/archive/html5/articles/unit-test-javascript-applications-with-jasmine.html)
