@@ -1,5 +1,5 @@
 # Firebase FAQ
-## I want to test some code I just wrote. Are there separate production and staging servers for SeeCodeRun? Or should I set up my own firebase just for my branch?
+## 1) I want to test some code I just wrote. Are there separate production and staging servers for SeeCodeRun? Or should I set up my own firebase just for my branch?
 
 With Firebase, it is possible to set up multiple environments that may be used as production and staging servers.  With the locations/URLs of the different servers and proper permissions, you can change your deployment to the appropriate server (i.e. a staging one if it is for testing) See the following articles for more information:
 
@@ -7,7 +7,7 @@ https://www.firebase.com/blog/2015-10-29-managing-development-environments.html
 
 https://www.firebase.com/blog/2014-11-17-firebase-hosting-tips-and-tricks.html
 
-## I've made a change, had it reviewed, and pushed it into master. How do I deploy the new master branch to the production Firebase server?
+## 2) I've made a change, had it reviewed, and pushed it into master. How do I deploy the new master branch to the production Firebase server?
 These instructions assume that Node.js and npm are already installed and updated. See [hosting setup](https://www.firebase.com/docs/hosting/command-line-tool.html#section-setup) for more information.
 
 ### Initializing an Application
@@ -23,7 +23,7 @@ For extra granularity you can specify `firebase deploy:hosting` to deploy only y
 **NOTE!!**  Security and Firebase rules in the new .json file will overwrite existing rules!
 
 
-## Can I do queries on Firebase?
+## 3) Can I do queries on Firebase?
 Yes!
 With Firebase database queries, we can selectively retrieve data based on various factors. To construct a query in your database, you start by specifying how you want your data to be ordered using one of the ordering functions: `orderByChild()`, `orderByKey()`, `orderByValue()`, `ororderByPriority()`. You can then combine these with five other methods to conduct complex queries:`limitToFirst()`, `limitToLast()`, `startAt()`, `endAt()`, and e`qualTo()`.
 
@@ -49,7 +49,7 @@ With Firebase database queries, we can selectively retrieve data based on variou
 
 * You can improve performance for common ad-hoc queries by [indexing data in the Security and Firebase Rules](https://www.firebase.com/docs/security/guide/indexing-data.html#section-defining-indexes), which will index and save the keys on the Firebase servers to improve performance
 
-## Can I use security rules to prevent just anyone from seeing all of the content on Firebase? I don't want anyone that doesn't have the URL and ID of a pastebin to be able to see its content.
+## 4) Can I use security rules to prevent just anyone from seeing all of the content on Firebase? I don't want anyone that doesn't have the URL and ID of a pastebin to be able to see its content.
 
 “Firebase provides a flexible, expression-based rules language with JavaScript-like syntax to easily define how your data should be structured and when your data can be read from and written to. The rules live on the Firebase servers and are automatically enforced at all times.”
 
@@ -64,7 +64,7 @@ Firebase supports the following libraries to assist developers with correctly wr
 “The blaze compiler simplifies building Security and Firebase Rules. It drastically reduces the amount of copy and pasting involved. Blaze compiler Security and Firebase Rules are shorter, and the syntax is less fussy”
   
 
-## Could someone run a command that accidentally deletes all the data on Firebase? Should I be worried about data loss?
+## 5) Could someone run a command that accidentally deletes all the data on Firebase? Should I be worried about data loss?
 Firebase includes a [remove()](https://www.firebase.com/docs/web/api/firebase/remove.html) function that will remove all data at that location, including data at the child locations.  Although not verified by the Firebase website, other sites have stated that this function cannot be called on the root, but must start with a child.  Regardless, this function can be protected from deleting an entire database by writing [security rules](https://www.firebase.com/docs/web/api/firebase/remove.html) that could check for and prevent such actions or limiting write access by user.  It is important to note that 
 “The child rules can only grant additional privileges to what parent nodes have already declared. They cannot revoke a read or write privilege.”
 
@@ -76,9 +76,9 @@ In the event of a catastrophic loss of data, Firebase includes the following opt
 
 3. Can create manual backups with the REST API, but this will impact bandwidth usage and may impact performance.    
  
-## I understand that there may already be data stored in Firebase. What changes can I make to what data I store or load from Firebase without worrying about backwards compatibility?
+## 6) I understand that there may already be data stored in Firebase. What changes can I make to what data I store or load from Firebase without worrying about backwards compatibility?
 
-## Where can I learn more about Firebase?
+## 7) Where can I learn more about Firebase?
 Start by visiting the main page!
 https://www.firebase.com/
 
