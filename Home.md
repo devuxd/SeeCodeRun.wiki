@@ -11,5 +11,4 @@ This is the homepage for [seeCode.run](https://seecode.run), a JS pastebin with 
 * Using Firebase for storing and retrieving data
 * Building visualizations with D3.JS
 * [Front end architecture with Aurelia](https://github.com/tlatoza/SeeCodeRun/wiki/Aurelia-FAQ)
-* The ACE code editor
-
+* [The ACE code editor](https://github.com/tlatoza/SeeCodeRun/wiki/Ace-code-editor)
