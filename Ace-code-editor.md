@@ -35,11 +35,6 @@ Use the API for the event listener.
 Not directly, you can get the selection event and then specify the type of input. These events are handled by the Edit Session object. You can get it by using the following command:
 editor.getSession().selection.on('changeSelection', function(e) { 
 });
-Now, in the function we must 
 
-
-Count the loops. JSHint. If the code compiles, run the code if syntatctically valid. Esprima for monitor the . check if time and validity goes. Then do the esprima work and validated problems like loops.
-Some code done before. Define the granularity.
-Location, expressiin, type value
 
 
