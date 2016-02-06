@@ -8,6 +8,28 @@ The following diagram provides an overview of Ace components. Please check other
  
 You can learn more about it here https://ace.c9.io/#api=&nav=about. For more details of its structure and API, check here https://ace.c9.io/#nav=api. For trouble-shooting and lore check the “ace-editor” tag in Stackoverflow http://stackoverflow.com/questions/tagged/ace-editor.
 
+## How do I embed it in my page?
+1) Add the library from CDNJS:
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.2.3/ace.js" type="text/javascript" charset="utf-8"></script>
+
+2) Add your section on your web page:
+
+<div id="editor">
+    function foo(items) {
+    var x = "All this is syntax highlighted";
+    return x;
+    }
+</div>
+
+3) and initiate the editor session:
+
+<script>
+    var editor = ace.edit("editor");
+    editor.setTheme("ace/theme/monokai");
+    editor.getSession().setMode("ace/mode/javascript");
+</script>
+
 ## I want to build a visualization that overlays visual shapes on top of code and I want it to move smoothly when the code scrolls. What's the best way to do that?
 
 The best way to add visualizations in the editor is by using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class). First, the following snippet shows how to add an icon that move with the scroller:
@@ -35,6 +57,5 @@ Use the API for the event listener.
 Not directly, you can get the selection event and then specify the type of input. These events are handled by the Edit Session object. You can get it by using the following command:
 editor.getSession().selection.on('changeSelection', function(e) { 
 });
-
 
 
