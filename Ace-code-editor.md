@@ -10,10 +10,9 @@ You can learn more about it here https://ace.c9.io/#api=&nav=about. For more det
 
 ## How do I embed it in my page?
 1) Add the library from CDNJS:
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.2.3/ace.js" type="text/javascript" charset="utf-8"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.2.3/ace.js" type="text/javascript" charset="utf-8"></script>
 
 2) Add your section on your web page:
-
     <div id="editor">
         function foo(items) {
         var x = "All this is syntax highlighted";
@@ -22,7 +21,6 @@ You can learn more about it here https://ace.c9.io/#api=&nav=about. For more det
     </div>
 
 3) and initiate the editor session:
-
     <script>
         var editor = ace.edit("editor");
         editor.setTheme("ace/theme/monokai");
