@@ -30,6 +30,42 @@ You can learn more about it here https://ace.c9.io/#api=&nav=about. For more det
         editor.getSession().setMode("ace/mode/javascript");
     </script>
 
+## How do I add markers (e.g. breakpoints) to the gutter?
+Capture the mouse down event in the editor, resolve the line and add or remove the breakpoint:
+
+		editor.on("guttermousedown", function(e){ 
+			var target = e.domEvent.target; 
+			
+			if (target.className.indexOf("ace_gutter-cell") == -1){ 
+				return;
+			}
+			if (!editor.isFocused()){ 
+				return;
+			}
+			if (e.clientX > 25 + target.getBoundingClientRect().left){ 
+				return; 
+			}
+			var row = e.getDocumentPosition().row;
+			var breakpointsArray = e.editor.session.getBreakpoints();
+			if(!(row in breakpointsArray)){
+				e.editor.session.setBreakpoint(row);
+			}else{
+				e.editor.session.clearBreakpoint(row);
+			}
+			e.stop(); 
+		}); 
+		editor.session.on("changeBreakpoint", function(e){
+			// captures set and clear breakpoint events
+		});
+
+This is the style used for the breakpoint:
+
+		.ace_gutter-cell.ace_breakpoint{ 
+			border-radius: 20px 0px 0px 20px; 
+			box-shadow: 0px 0px 1px 1px red inset; 
+		}
+
+Find more info [here](https://groups.google.com/forum/#!msg/ace-discuss/sfGv4tRWZdY/ca1LuolbLnAJ)
 ## I want to build a visualization that overlays visual shapes on top of code and I want it to move smoothly when the code scrolls. What's the best way to do that?
 
 The best way to add visualizations in the editor is by using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class). First, the following snippet shows how to add an icon that move with the scroller:
@@ -57,5 +93,4 @@ Use the API for the event listener.
 Not directly, you can get the selection event and then specify the type of input. These events are handled by the Edit Session object. You can get it by using the following command:
 editor.getSession().selection.on('changeSelection', function(e) { 
 });
-
 
