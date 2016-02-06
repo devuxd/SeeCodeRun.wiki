@@ -26,7 +26,9 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 
 
 **4. I just started working on an issue. Should I assign it to myself?**
- * Yes. In this way, your team knows that the particular issues is being addressed by you. Also, keep in mind that one assignee is responsible for working on the issue at any given time.
+ * It depends on the issue. If you are initiating discussions or posing a question, it makes sense to assign it to yourself.  However, if you are delegating a task associated to the issue, you should assign it to the appropriate person. In this way, your team knows that the particular issue is being addressed by the assignee. 
+
+Also, keep in mind that one assignee is responsible for working on the issue at any given time.
 
  * It is similar to bug tracker, but GitHub's Issue tracker is more than just bug tracker. It is useful in keeping track of tasks, enhancements and bugs. 
 
