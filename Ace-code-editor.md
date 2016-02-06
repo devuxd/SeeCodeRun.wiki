@@ -31,6 +31,7 @@ You can learn more about it here https://ace.c9.io/#api=&nav=about. For more det
     </script>
 
 ## How do I add markers (e.g. breakpoints) to the gutter?
+For custom items in the gutter use editor's method [addGutterDecoration\(Number row, String className\)](https://ace.c9.io/#Editor.setSelectionStyle=&nav=api&api=edit_session). This example uses the built-in breakpoint logic. 
 Capture the mouse down event in the editor, resolve the line and add or remove the breakpoint:
 
 		editor.on("guttermousedown", function(e){ 
@@ -93,4 +94,3 @@ Use the API for the event listener.
 Not directly, you can get the selection event and then specify the type of input. These events are handled by the Edit Session object. You can get it by using the following command:
 editor.getSession().selection.on('changeSelection', function(e) { 
 });
-
