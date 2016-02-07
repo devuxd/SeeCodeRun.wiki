@@ -34,6 +34,7 @@ You can learn more about it here https://ace.c9.io/#api=&nav=about. For more det
 For custom items in the gutter use editor's method [addGutterDecoration\(Number row, String className\)](https://ace.c9.io/#Editor.setSelectionStyle=&nav=api&api=edit_session). This example uses the built-in breakpoint logic. 
 Capture the mouse down event in the editor, resolve the line and add or remove the breakpoint:
 
+		editor.renderer.setShowGutter(true);		
 		editor.on("guttermousedown", function(e){ 
 			var target = e.domEvent.target; 
 			
