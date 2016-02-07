@@ -26,7 +26,10 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 
 
 **4. I just started working on an issue. Should I assign it to myself?**
- * It depends on the issue. If you are initiating discussions or posing a question, it makes sense to assign it to yourself.  However, if you are delegating a task associated to the issue, you should assign it to the appropriate person. In this way, your team knows that the particular issue is being addressed by the assignee. 
+ * Yes, if the issue has not been issued to anyone yet and you are working on the issue, you should assign it to yourself. 
+ In this way, your team knows that the particular issue is being addressed by the assignee. 
+
+In general, it depends on the issue. If you are initiating discussions or posing a question, it makes sense to assign it to yourself.  However, if you are delegating a task associated to the issue, you should assign it to the appropriate person. 
 
 Also, keep in mind that one assignee is responsible for working on the issue at any given time.
 
