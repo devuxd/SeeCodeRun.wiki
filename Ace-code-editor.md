@@ -68,6 +68,13 @@ This is the style used for the breakpoint:
 		}
 
 Find more info [here](https://groups.google.com/forum/#!msg/ace-discuss/sfGv4tRWZdY/ca1LuolbLnAJ)
+
+## I want to get an event whenever the selection changes, either by mouse click or by keyboard input. Can I do that?
+
+Not directly, you can get the selection event and then specify the type of input. These events are handled by the Edit Session object. You can get it by using the following command:
+editor.getSession().selection.on('changeSelection', function(e) { 
+});
+
 ## I want to build a visualization that overlays visual shapes on top of the code and I want it to move smoothly when the code scrolls. What's the best way to do that?
 
 The best way to add visualizations in the editor is adding anchors to the Document object of the Edit Session. Then using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class).
@@ -93,7 +100,7 @@ In this case is a canvas that we force to be upfront with the z-index via a CSS 
 		div.style.top = position.pageY + 'px';
 		// Check the element is in the DOM and the browser supports canvas
 		if(div.getContext) {
-			// Initaliase a 2-dimensional drawing context
+			// Initialize a 2-dimensional drawing context
 			var context = div.getContext('2d');
 			//Canvas commands go here
 			// Create the yellow circle
@@ -144,10 +151,4 @@ Information about Ace’s structure can be found here https://ace.c9.io/#nav=api
 
 ## I want to create a popup that comes up whenever the user hovers over a piece of code. What's the best way to do that?
 
-Use the API for the event listener.
 
-## I want to get an event whenever the selection changes, either by mouse click or by keyboard input. Can I do that?
-
-Not directly, you can get the selection event and then specify the type of input. These events are handled by the Edit Session object. You can get it by using the following command:
-editor.getSession().selection.on('changeSelection', function(e) { 
-});
