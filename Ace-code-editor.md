@@ -70,19 +70,73 @@ This is the style used for the breakpoint:
 Find more info [here](https://groups.google.com/forum/#!msg/ace-discuss/sfGv4tRWZdY/ca1LuolbLnAJ)
 ## I want to build a visualization that overlays visual shapes on top of code and I want it to move smoothly when the code scrolls. What's the best way to do that?
 
-The best way to add visualizations in the editor is by using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class). First, the following snippet shows how to add an icon that move with the scroller:
- you should catch the scrolling events:
+The best way to add visualizations in the editor is addding ancrors to the document object in the edit session. Then using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class).
 
-	editor.getSession().on("changeScrollLeft", function(Number scrollLeft){
-	updateOverlay();
-	});
-	
-	editor.getSession().on("changeScrollTop", function(Number scrollTop){
-	updateOverlay();
-	});
-To make the scrolling transition smooth add the following line:
+The following snippet shows how to add an icon that move with the scroller and points out to the last selection.
 
-editor.renderer.setAnimatedScroll(true);
+1) Let's define the overlay. In this case is canvas that we force to be upfront with the z-index.
+
+		#overlay{
+			position:absolute;
+			z-index: 100;		
+		}
+
+2) Let's implement how that overlay is drawn. we receive the position where is going to be drawn as a parameter (position.pageX and pageY).
+
+		function updateOverlay(position){
+		var div =document.getElementById("overlay");
+		div.style.left = position.pageX + 'px';
+		div.style.top = position.pageY + 'px';
+		// Check the element is in the DOM and the browser supports canvas
+		if(div.getContext) {
+			// Initaliase a 2-dimensional drawing context
+			var context = div.getContext('2d');
+			//Canvas commands go here
+			// Create the yellow circle
+			context.strokeStyle = "#000000";
+			context.fillStyle = "#FFFF00";
+			context.beginPath();
+			context.arc(10,10,5,0,Math.PI*2,true);
+			context.closePath();
+			context.stroke();
+			context.fill();
+	}
+
+3) Now, we add an anchor to the document. An anchor will follow Ace's changes to the document, so we only have to worry about the events and not to calculate the position. For these snippets, let's assume the editor have been instantiated. For that, we need to activate the scrolling animations.
+
+                // adding overlays
+		editor.renderer.setAnimatedScroll(true);
+
+Then, we get the document and add the anchor to a default. The default depends of the logic you want. For this example is about adding overlays to the current selection.
+
+		var aceDocument = editor.getSession().getDocument();
+		var anchor = aceDocument.createAnchor( 0, 0);
+		anchor.on("change", function(e){
+				updateOverlay(editor.renderer.textToScreenCoordinates(anchor.getPosition())); 
+		});
+		updateOverlay(editor.renderer.textToScreenCoordinates(anchor.getPosition())); 
+		//anchor.appendChild("<div id=\"overlay\"> hi overlay </div>");
+		
+
+
+ You should catch the scrolling events.
+
+		editor.getSession().on("changeScrollLeft", function(scrollLeft){
+	updateOverlay(editor.renderer.textToScreenCoordinates(anchor.getPosition())); 
+	});
+
+	editor.getSession().on("changeScrollTop", function(scrollTop){
+	updateOverlay(editor.renderer.textToScreenCoordinates(anchor.getPosition())); 
+	});
+
+And for the example, catch the selection events.
+		
+		editor.getSession().selection.on('changeSelection', function(e) {
+				var range = editor.getSelectionRange();
+				if(range){
+				anchor.setPosition(range.end.row, range.end.column, false);
+				}
+		});
 
 Information about Ace’s structure can be found here https://ace.c9.io/#nav=api.
 
