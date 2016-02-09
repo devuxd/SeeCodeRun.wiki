@@ -149,7 +149,7 @@ And for the example, catch the selection events.
 				}
 		});
 
-Information about Ace’s structure can be found here https://ace.c9.io/#nav=api.
+Sadly, the layers are not exposed in the API. That is, there is no direct way to add custom overlays into the Virtual Renderer. I spent more time analyzing the API and code than doing it from scratch. I found inspiration in the Popup and Tooltip implementation used for Ace's autocomplete and hints logic, respectively. Information about Ace’s structure can be found here https://ace.c9.io/#nav=api.
 
 ## I want to create a popup that comes up whenever the user hovers over a piece of code. What's the best way to do that?
 
