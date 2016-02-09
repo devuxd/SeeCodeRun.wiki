@@ -73,13 +73,21 @@ Find more info [here](https://groups.google.com/forum/#!msg/ace-discuss/sfGv4tRW
 
 ## I want to get an event whenever the selection changes, either by mouse click or by keyboard input. Can I do that?
 
-Not directly, you can get the selection event and then specify the type of input. These events are handled by the Edit Session object. You can get it by using the following command:
-editor.getSession().selection.on('changeSelection', function(e) { 
-});
+The mouse events and keystrokes are handled separetely in Ace. First, to get the selection change event use this snippet.
+
+                 editor.getSession().selection.on('changeSelection', function(e) { 
+                                  
+                 });
+
+To listen to mouse clicks.
+
+To listen to keyboard inputs.
+
+All put together. Add a global variable to store the last user input after a selection change.
 
 ## I want to build a visualization that overlays visual shapes on top of the code and I want it to move smoothly when the code scrolls. What's the best way to do that?
 
-The best way to add visualizations in the editor is adding anchors to the Document object of the Edit Session. Then using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class).
+The best way to add visualizations in the editor is adding anchors to the Document object of the Edit Session. Then using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class). if you want to popup only text, extend the autocomplete feature of Ace.
 
 The following snippet shows how to add an icon that moves with the scroller and points out to the last selection.
 
