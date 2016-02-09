@@ -68,20 +68,24 @@ This is the style used for the breakpoint:
 		}
 
 Find more info [here](https://groups.google.com/forum/#!msg/ace-discuss/sfGv4tRWZdY/ca1LuolbLnAJ)
-## I want to build a visualization that overlays visual shapes on top of code and I want it to move smoothly when the code scrolls. What's the best way to do that?
+## I want to build a visualization that overlays visual shapes on top of the code and I want it to move smoothly when the code scrolls. What's the best way to do that?
 
-The best way to add visualizations in the editor is addding ancrors to the document object in the edit session. Then using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class).
+The best way to add visualizations in the editor is adding anchors to the Document object of the Edit Session. Then using the API to communicate the Virtual Renderer module via the Editor module( API’s entry class).
 
-The following snippet shows how to add an icon that move with the scroller and points out to the last selection.
+The following snippet shows how to add an icon that moves with the scroller and points out to the last selection.
 
-1) Let's define the overlay. In this case is canvas that we force to be upfront with the z-index.
+1) Let's define the overlay in the body of the html page (or where you need it).
+
+                <canvas id ="overlay" width="20" height="20"> </canvas>
+
+In this case is a canvas that we force to be upfront with the z-index via a CSS style.
 
 		#overlay{
 			position:absolute;
 			z-index: 100;		
 		}
 
-2) Let's implement how that overlay is drawn. we receive the position where is going to be drawn as a parameter (position.pageX and pageY).
+2) Let's implement how that overlay is drawn. We receive the position where is going to be drawn as a parameter (position.pageX and position.pageY).
 
 		function updateOverlay(position){
 		var div =document.getElementById("overlay");
@@ -107,7 +111,7 @@ The following snippet shows how to add an icon that move with the scroller and p
                 // adding overlays
 		editor.renderer.setAnimatedScroll(true);
 
-Then, we get the document and add the anchor to a default. The default depends of the logic you want. For this example is about adding overlays to the current selection.
+Then, we get the document and add the anchor to a default position. The default depends on the logic you want. For this example, we are adding an overlay to the current text selection.
 
 		var aceDocument = editor.getSession().getDocument();
 		var anchor = aceDocument.createAnchor( 0, 0);
@@ -115,11 +119,9 @@ Then, we get the document and add the anchor to a default. The default depends o
 				updateOverlay(editor.renderer.textToScreenCoordinates(anchor.getPosition())); 
 		});
 		updateOverlay(editor.renderer.textToScreenCoordinates(anchor.getPosition())); 
-		//anchor.appendChild("<div id=\"overlay\"> hi overlay </div>");
-		
 
 
- You should catch the scrolling events.
+ We should catch the scrolling events to avoid that the overlay stays visible when the anchor is not.
 
 		editor.getSession().on("changeScrollLeft", function(scrollLeft){
 	updateOverlay(editor.renderer.textToScreenCoordinates(anchor.getPosition())); 
