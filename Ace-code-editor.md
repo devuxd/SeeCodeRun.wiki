@@ -3,7 +3,9 @@
 
 Ace is web-based code editor that can be easily embedded in html pages as a JavaScript library. Out of the shelf it offers several features such as syntax highlighting, auto-format, drag and drop, code folding and more. Currently, it is capable of doing live syntax check in JS/CoffeeScript/CSS/Xquery. Also, it provides an API to extend its functionalities and add custom features. It is widely used in the industry, with the most notorious use being the code editor of the web-based IDE, Cloud9.
 
-The following diagram provides an overview of Ace components. Please check other questions to learn how to add overlays via the Virtual Renderer, capture edit and user events with the Edit Session.
+The following diagram provides an overview of Ace components.
+<img src="https://ace.c9.io/doc/template/resources/images/Ace_ERD.png" style="max-width:100%; max-height:100%">
+ Please check other questions to learn how to add overlays via the Virtual Renderer, capture edit and user events with the Edit Session.
  
  
 You can learn more about it here https://ace.c9.io/#api=&nav=about. For more details of its structure and API, check here https://ace.c9.io/#nav=api. For trouble-shooting and lore check the “ace-editor” tag in Stackoverflow http://stackoverflow.com/questions/tagged/ace-editor.
@@ -150,5 +152,4 @@ And for the example, catch the selection events.
 Information about Ace’s structure can be found here https://ace.c9.io/#nav=api.
 
 ## I want to create a popup that comes up whenever the user hovers over a piece of code. What's the best way to do that?
-
 
