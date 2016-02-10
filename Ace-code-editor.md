@@ -1,14 +1,14 @@
 ### Ace code editor
 ## What is the Ace code editor, and where can I learn more about it?
 
-Ace is web-based code editor that can be easily embedded in html pages as a JavaScript library. Out of the shelf it offers several features such as syntax highlighting, auto-format, drag and drop, code folding and more. Currently, it is capable of doing live syntax check in JS/ CoffeeScript/ CSS/ Xquery. Also, it provides an API to extend its functionalities and add custom features. It is widely used in the industry, with the most notorious use being the code editor of the web-based IDE, Cloud9.
+Ace is web-based code editor that can be easily embedded in HTML pages as a JavaScript library. Out of the shelf, it offers several features such as syntax highlighting, auto-format, drag and drop, code folding and more. Currently, it is capable of doing live syntax check in JS/ CoffeeScript/ CSS/ XQuery. Also, it provides an API to extend its functionalities and add custom features. It is widely used in the industry, with the most notorious use being the code editor of the web-based IDE, Cloud9.
 
 The following diagram provides an overview of Ace components.
 <img src="https://ace.c9.io/doc/template/resources/images/Ace_ERD.png" style="max-width:100%; max-height:100%">
  Please check other questions to learn how to add overlays via the Virtual Renderer, capture edit and user events with the Edit Session.
  
  
-You can learn more about it [here](https://ace.c9.io/#api=&nav=about). For more details of its structure and API, check [here](https://ace.c9.io/#nav=api). For trouble-shooting and lore check the “ace-editor” tag in [StackOverflow] (http://stackoverflow.com/questions/tagged/ace-editor).
+You can learn more about it [here](https://ace.c9.io/#api=&nav=about). For more details of its structure and API, check [here](https://ace.c9.io/#nav=api). For troubleshooting and lore check Ace's [Google group](https://groups.google.com/forum/#!forum/ace-discuss) and the “ace-editor” tag in [StackOverflow] (http://stackoverflow.com/questions/tagged/ace-editor).
 
 ## How do I embed it in my page?
 1) Add the library from CDNJS:
@@ -73,7 +73,7 @@ Find more info [here](https://groups.google.com/forum/#!msg/ace-discuss/sfGv4tRW
 
 ## I want to get an event whenever the selection changes, either by mouse click or by keyboard input. Can I do that?
 
-The mouse events and keystrokes are handled separetely in Ace. First, to get the selection change event use this snippet.
+The mouse events and keystrokes are handled separately in Ace. First, to get the selection change event use this snippet.
 
                  editor.getSession().selection.on('changeSelection', function(e) { 
                                   
@@ -85,7 +85,7 @@ To listen to mouse clicks.
 				// e.clientX and e.clientY for mouse coordinates
 		});
 
-To listen to keyboard inputs. Here, the console show the name of the keystroke.
+To listen to keyboard inputs. Here, the console shows the name of the keystroke.
 
 		editor.commands.on("exec", function(e) {
 			console.log(e.command.name);
@@ -125,7 +125,7 @@ The best way to add visualizations in the editor is adding anchors to the Docume
 
 The following snippet shows how to add an icon that moves with the scroller and points out to the last selection.
 
-1) Let's define the overlay in the body of the html page (or where you need it).
+1) Let's define the overlay in the body of the HTML page (or where you need it).
 
                 <canvas id ="overlay" width="20" height="20"> </canvas>
 
@@ -225,7 +225,7 @@ Now, We can actually add a simple tooltip if we know the mouse events and can id
 			pointer-events: none;
 		}
 
-2) We show the tooltip depending if there is text to show. This is the function to draw the tooltip based on a pixel-based position. You can customize it and send your custom overlay by changing the inner html of the container. In this case, text is being sent to the inner text of the container.
+2) We show the tooltip depending if there is text to show. This is the function to draw the tooltip based on a pixel-based position. You can customize it and send your custom overlay by changing the inner HTML of the container. In this case, the text is being sent to the inner text of the container.
 
 		function updateTooltip(position, text){
 			//example with container creation via JS
@@ -271,4 +271,4 @@ Now, We can actually add a simple tooltip if we know the mouse events and can id
 
 ### Where is all the code used in this wiki?
 
-
+The code is available [here](https://drive.google.com/file/d/0B7MI3rlGOU8JNGVZbUJ6OVY2M28/view?usp=sharing)
