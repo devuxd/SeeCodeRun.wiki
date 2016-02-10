@@ -91,7 +91,7 @@ To listen to keyboard inputs. Here, the console show the name of the keystroke.
 			console.log(e.command.name);
 		});
 
-All put together. Here there is a global variable to store the last user input an check it after a selection change.
+All put together. Here there is a global variable to store the last user input and check it after a selection change.
 
 		// detecting user input action
 		var selectionAction = "NONE";
@@ -109,14 +109,12 @@ All put together. Here there is a global variable to store the last user input a
 			if(selectionKeyStrokes.indexOf(e.command.name) > -1){
 				selectionAction = "KEYBOARD";
 			}		
-			//console.log(e.command.name);
 		});
 		
 		editor.getSession().selection.on('changeSelection', function(e) {
 				var range = editor.getSelectionRange();
 				if(range){
 					console.log(selectionAction);
-					anchor.setPosition(range.end.row, range.end.column, false);
 				}
 		});
 
