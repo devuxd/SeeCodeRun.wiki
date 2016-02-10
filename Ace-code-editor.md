@@ -81,9 +81,45 @@ The mouse events and keystrokes are handled separetely in Ace. First, to get the
 
 To listen to mouse clicks.
 
-To listen to keyboard inputs.
+		editor.on("mousedown", function(e){
+				// e.clientX and e.clientY for mouse coordinates
+		});
 
-All put together. Add a global variable to store the last user input after a selection change.
+To listen to keyboard inputs. Here, the console show the name of the keystroke.
+
+		editor.commands.on("exec", function(e) {
+			console.log(e.command.name);
+		});
+
+All put together. Here there is a global variable to store the last user input an check it after a selection change.
+
+		// detecting user input action
+		var selectionAction = "NONE";
+		editor.on("mousedown", function(e){
+				selectionAction = "MOUSE";
+				// e.clientX and e.clientY for mouse coordinates
+		});
+		
+
+		var selectionKeyStrokes = [
+			//"golineup", "gotoright" ,"golinedown","gotoleft", // if you want to catch cursor events
+			"selectup", "selectright" ,"selectdown","selectleft",
+		];
+		editor.commands.on("exec", function(e) {
+			if(selectionKeyStrokes.indexOf(e.command.name) > -1){
+				selectionAction = "KEYBOARD";
+			}		
+			//console.log(e.command.name);
+		});
+		
+		editor.getSession().selection.on('changeSelection', function(e) {
+				var range = editor.getSelectionRange();
+				if(range){
+					console.log(selectionAction);
+					anchor.setPosition(range.end.row, range.end.column, false);
+				}
+		});
+
 
 ## I want to build a visualization that overlays visual shapes on top of the code and I want it to move smoothly when the code scrolls. What's the best way to do that?
 
