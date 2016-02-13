@@ -61,7 +61,7 @@ After you login to your Cloud9 account, open your seecoderun repository. Once, y
 -> Click "Alt+T" to open terminal in your cloud9 account.
 -> Use "git add ." to add changes
 -> Use "git commit -m 'any description about the commit'
-->Finally use "git push origin (your branch name without these brackets which i used)" to finally push code into your branch on github.
+->Finally use "git push origin (your branch name without brackets)" to finally push code into your branch on github.
 -> If you want to switch from master branch to your branch before you push your code: Use command "git checkout yourbranchname".
  
 For more info: Watch the video between 4th min to 8th min. https://www.youtube.com/watch?v=vnXi0gGTVS8
