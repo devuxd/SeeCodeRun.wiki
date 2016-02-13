@@ -54,3 +54,9 @@ One you integrate your project, semaphore will run the build and whenever you pu
 Semaphore also carries out unit tests automatically:
 Whenever somebody pushes new code to GitHub, Semaphore immediately runs all tests for you. Your project can always be on the right track. Refer to the following link for more info:
 https://semaphoreci.com/automatic_testing?source=next
+
+### 7) How do I push my updated code or new files from cloud9 into my branch on github ?
+After you login to your Cloud9 account, open your seecoderun repository. Once, you add new files to this repository or update any existing file with new lines of code, You may push commit these changes and push it to your github account using the following commands:-
+
+-> Click "Alt+T" to open terminal in your cloud9 account.
+-> 
