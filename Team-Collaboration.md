@@ -16,7 +16,7 @@ There are two ways to do that:
 3.  **What documentation should I add to my code?**   
 You need to explain what exactly your code does. Does it fix a bug? Or Does it add a feature? In addition, you need to add what you see necessary for reviewers to know in order to understand your code.
 4.  **I just created a UML diagram. How do I share it?**   
-Just add it to the shared folder on Dropbox (SWE626 screencasts).
+Just send it to your team members through your team's slack channel.
 5.  **How do I find more templates for Balsamiq? Are there any specific templates for Bootstrap apps?**   
 [Check out this tutorial on creating project templates using Bootstrap template]( https://support.balsamiq.com/tutorials/projecttemplates/#using-the-bootstrap-template.)   
 [For other templats ]( https://mockupstogo.mybalsamiq.com/projects/template-ux/grid )
