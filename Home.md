@@ -9,6 +9,6 @@ This is the homepage for [seeCode.run](https://seecode.run), a JS pastebin with 
 * Unit testing with Jasmine
 * Building GUIs with Bootstrap
 * Using Firebase for storing and retrieving data
-* Building visualizations with D3.JS
+* [Building visualizations with D3.JS](https://github.com/tlatoza/SeeCodeRun/wiki/D3.js-FAQ)
 * [Front end architecture with Aurelia](https://github.com/tlatoza/SeeCodeRun/wiki/Aurelia-FAQ)
 * [The ACE code editor](https://github.com/tlatoza/SeeCodeRun/wiki/Ace-code-editor)
