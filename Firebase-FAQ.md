@@ -77,6 +77,8 @@ In the event of a catastrophic loss of data, Firebase includes the following opt
 3. Can create manual backups with the REST API, but this will impact bandwidth usage and may impact performance.    
  
 ## 6) I understand that there may already be data stored in Firebase. What changes can I make to what data I store or load from Firebase without worrying about backwards compatibility?
+Firebase does not directly address backwards compatibility.  As with any software program, a migration to a new version should continue to work with the older version, and as in the case of this question, an updated version of the software should not alter existing data.  Caution should be taken when developing a new version of a program to ensure that the changes do not delete or override an existing function that may create issues for backwards compatibility.  The following link is one source that addresses testing for backward compatibility. 
+[ http://www.tutorialspoint.com/software_testing_dictionary/backward_compatibility_testing.htm]( http://www.tutorialspoint.com/software_testing_dictionary/backward_compatibility_testing.htm)   
 
 ## 7) Where can I learn more about Firebase?
 Start by visiting the main page!
@@ -90,6 +92,10 @@ https://www.firebase.com/
 
 * [Security Documents](https://www.firebase.com/docs/security/)
 
-* [Web Quick Start Guide](whttps://www.firebase.com/docs/web/quickstart.html)
+* [Web Quick Start Guide](https://www.firebase.com/docs/web/quickstart.html)
 
 * [Web API](https://www.firebase.com/docs/web/api/)
+
+## 8) How much data will Firebase store?
+
+Firebase provides 6 levels of service.  The “free” (lowest) service provides 1 GB each of real time database and hosting storage.  For more information on the pricing and service levels see [Firebase Pricing and Plans](https://www.firebase.com/pricing.html).  To help you manage your storage, the Firebase dashboard provides an analytics tab that will display the details of your storage in addition to other information that may be useful in understanding how your application is being used (such as tracking peak times).  
