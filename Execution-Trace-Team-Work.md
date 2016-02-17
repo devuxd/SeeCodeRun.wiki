@@ -25,7 +25,7 @@ Team Scheduling(Slack meetups Dana, commits Han).
 
 Code Reviews (David and Dana, Han and Venkat).  
 		
-# Repository WorfFlow
+# Repository WorkFlow
 ##Initial Setup
 Clone the project's repository in your Cloud9 workspace. [How To](dana's wiki).
 
