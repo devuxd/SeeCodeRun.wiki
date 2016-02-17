@@ -16,7 +16,7 @@ Get the team repository
       git pull origin ExecutionTrace
 Commit your work
       git add --all
-      git commit --all
+      git commit --all (git commit -m "my commit message")
       git push --all origin branch_name	
 Commit to team branch
 
