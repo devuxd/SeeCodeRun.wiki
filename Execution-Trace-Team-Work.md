@@ -29,6 +29,7 @@ Code Reviews (David and Dana, Han and Venkat).
 ##Initial Setup
 Clone the project's repository in your Cloud9 workspace. [How To](dana's wiki).
 
+[List of GitHub Commands](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 Create your branch.
 
        git branch branch_name
