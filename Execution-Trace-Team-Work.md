@@ -38,18 +38,23 @@ Create your branch.
 Get up to date with the team branch.
 
        git pull origin ExecutionTrace
+       git push origin your_branch
+
 
 # Pull a request to push your work
-
-Add a pull request from your branch to the team branch using the repository github page. 
+Do some work.
 
 Commit your work.
 
        git add --all
        git commit --all (git commit -m "my commit message")
-       git push --all origin branch_name	
+       git push --all origin your_branch	
 
-Commit to team branch by merge the pull request.
+Using the repository's Github page
+
+      Add a pull request from your branch to the team branch. 
+      Explain your changes.
+      Commit to team branch by merge the pull request.
 
 ##Sprint 2 To-do list
 
