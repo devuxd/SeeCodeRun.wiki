@@ -269,7 +269,7 @@ Now, We can actually add a simple tooltip if we know the mouse events and can id
 			}
 		});
 
-## How do add information to the gutter?
+## How do I add information to the gutter?
 
 AKA Annotations can be added using the edit session and adding the required info to the annotation entry.
 
