@@ -1,4 +1,4 @@
-### Ace code editor
+# Ace code editor
 ## What is the Ace code editor, and where can I learn more about it?
 
 Ace is web-based code editor that can be easily embedded in HTML pages as a JavaScript library. Out of the shelf, it offers several features such as syntax highlighting, auto-format, drag and drop, code folding and more. Currently, it is capable of doing live syntax check in JS/ CoffeeScript/ CSS/ XQuery. Also, it provides an API to extend its functionalities and add custom features. It is widely used in the industry, with the most notorious use being the code editor of the web-based IDE, Cloud9.
@@ -269,6 +269,22 @@ Now, We can actually add a simple tooltip if we know the mouse events and can id
 			}
 		});
 
-### Where is all the code used in this wiki?
+## How do add information to the gutter?
+
+AKA Annotations can be added using the edit session and adding the required info to the annotation entry.
+
+First, get the annotation array.
+
+        	var annotations = aceEditor.getSession().getAnnotations();
+		
+Second, add the following information to the entry.
+	
+	        annotations.push({type: "info", "row": row, "column": column, "raw": " y is called x times", "text": name + ' is called ' + count(entry.count, 'time', 'times')});
+            
+Finally, update the changes to the edit session.
+   
+		aceEditor.getSession().setAnnotations(annotations);
+
+## Where is all the code used in this wiki?
 
 The code is available [here](https://drive.google.com/file/d/0B7MI3rlGOU8JNGVZbUJ6OVY2M28/view?usp=sharing)
