@@ -1,13 +1,25 @@
 ###Team Management
 ## Workflow
-issue 11 find loops (AST)--> issue 16 stack trace (Instrumentation)--> issue 20 type trace --> issue  17 location trace --> issue 18 trace search
+
+     issue 11 Find loops (AST) -->
+          issue 16 Stack trace (Instrumentation)--> End Sprint 1.
+             issue 20 Type trace --> 
+                issue 17 Location trace -->
+                     issue 18 Trace search. End Sprint 2.
+## Communication Policy
+
 We must acknowledge every Slack message.
 
-##Commiting Policy
- Nightly on personal repo
- Weekly (Monday) team repo
- delegation:
- #Sprint 2: Integration (David in charge of Execution Trace branch),  Team Scheduling(Slack meetups Dana, commits Han), Code Reviews (David and Dana, Han and Venkat).  
+
+##Development Policies
+ Nightly commits for personal branches.
+ Weekly commits (Mondays 9PM) for team branch.
+ 
+#Delegation
+Sprint 2: 
+Integration (David in charge of Execution Trace branch).
+Team Scheduling(Slack meetups Dana, commits Han).
+Code Reviews (David and Dana, Han and Venkat).  
 		
 ### Repository WorfFlow
 Create your branch
