@@ -8,7 +8,7 @@ The following are some good links for learning about parsing code with Esprima:
 
 [Quick Intro to JS Static and Dynamic Analysis with Esprima](https://youtu.be/OZGgVxFxSIs)
 ### Esprima @ SeeCodeRun
-An intro for the ExecutionTrace team work and their API.
+An intro about the code initial used by the ExecutionTrace team and their API.
 ## How do I find method calls in the code?
 ## How do I match the tokens with their code?
 ## How do I rewrite code based on the tokens I find?
