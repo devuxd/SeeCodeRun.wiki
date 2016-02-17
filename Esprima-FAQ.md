@@ -7,3 +7,9 @@ The following are some good links for learning about parsing code with Esprima:
 [Github Readme and Documentation For Esprima](https://github.com/jquery/esprima)
 
 [Esprima Tutorial](http://sevinf.github.io/blog/2012/09/29/esprima-tutorial/)
+
+### Esprima@SeeCodeRun
+## How do I find method calls in the code?
+## How do I match the tokens with their code?
+## How do I rewrite code based on the tokens I find?
+## How do I create a stack trace with Esprima? 
