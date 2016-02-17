@@ -39,7 +39,7 @@ Get up to date with the team branch.
 
        git pull origin ExecutionTrace
 
-# Pulling request to push your work
+# Pull a request to push your work
 
 Add a pull request from your branch to the team branch using the repository github page. 
 
