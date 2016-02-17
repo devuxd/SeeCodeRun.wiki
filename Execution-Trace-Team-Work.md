@@ -1,4 +1,4 @@
-###Team Management
+#Team Management
 ## Workflow
 
      issue 11 Find loops (AST) -->
@@ -25,15 +25,15 @@ Team Scheduling(Slack meetups Dana, commits Han).
 
 Code Reviews (David and Dana, Han and Venkat).  
 		
-### Repository WorfFlow
-#Initial Setup
+# Repository WorfFlow
+##Initial Setup
 Clone the project's repository in your Cloud9 workspace. [How To](dana's wiki).
 
 Create your branch.
 
        git branch branch_name
 
-#Pull Before Pushing
+##Pull Before Pushing
 
 Get up to date with the team branch.
 
@@ -41,22 +41,22 @@ Get up to date with the team branch.
        git push origin your_branch
 
 
-# Pull a request to push your work
+## Pull a request to push your work
 Do some work.
 
-Commit your work.
+###Commit your work.
 
        git add --all
        git commit --all (git commit -m "my commit message")
        git push --all origin your_branch	
 
-Using the repository's Github page
+###Using the repository's Github page.
 
       Add a pull request from your branch to the team branch. 
       Explain your changes.
       Commit to team branch by merge the pull request.
 
-##Sprint 2 To-do list
+#Sprint 2 To-do list
 
         traverse tree
 		find types
