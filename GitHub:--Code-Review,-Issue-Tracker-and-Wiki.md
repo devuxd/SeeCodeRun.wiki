@@ -1,6 +1,6 @@
 
 ### Frequently Asked Questions
-
+There are two great free online courses you might find useful. [Go to Code School. "Try Git" for introduction and "Git Real" for learning very useful Git commands.](https://www.codeschool.com/)
 ***
 
 
