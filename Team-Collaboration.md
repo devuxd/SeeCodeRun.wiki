@@ -31,3 +31,7 @@ The best way to learn more about Slack is by visiting their [official web site.]
 * [The Ultimate Slack Cheat Sheet.](https://onedrive.live.com/redir?resid=D7E66BB3402F2CD5!41100&authkey=!ANfAI8Ef63UT7mI&ithint=file%2cpdf)
 
 * [Balsamiq Mockups Keyboard Shortcuts](https://media.balsamiq.com/files/balsamiq-keyboard-shortcuts-v3.pdf)
+
+* [How Pair Programming Really Works](http://1drv.ms/1Q6shA0)
+
+   
