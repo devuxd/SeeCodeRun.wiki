@@ -1,4 +1,9 @@
 #Team Management
+
+## Get from other's branch
+git branch "your own branch"
+git pull origin "someone's branch"
+
 ## Workflow
 
      issue 11 Find loops (AST) -->
