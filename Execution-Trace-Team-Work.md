@@ -17,9 +17,9 @@ We must acknowledge every Slack message.
 
 
 ##Development Policies
- ### Nightly commits for personal branches.
+###Nightly commits for personal branches.
 
- ### Weekly commits (Mondays 9PM) for team branch.
+###Weekly commits (Mondays 9PM) for team branch.
  
 ###Closing the issues
 Stage 1: Peer review (your partner test cases passed) 
@@ -71,10 +71,10 @@ Do some work.
 
 #Sprint 2 To-do list
 
-        traverse tree
-		find types
-		instrument code
-		add data to stack trace
+        traverse tree [done]
+		find types [done]
+		instrument code [done]
+		add data to stack trace [done]
 		
         collect stack trace
 		search by type, identifier, line
