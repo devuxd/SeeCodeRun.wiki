@@ -21,7 +21,7 @@ We must acknowledge every Slack message.
 
 ###Weekly commits (Mondays 9PM) for team branch.
  
-###Closing the issues
+###Closing Issues
 Stage 1: Peer review (your partner test cases passed) 
 
 Stage 2: Team review (pull request on ExecutionTrace)
