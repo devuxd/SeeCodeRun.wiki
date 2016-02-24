@@ -17,10 +17,17 @@ We must acknowledge every Slack message.
 
 
 ##Development Policies
- Nightly commits for personal branches.
+ ### Nightly commits for personal branches.
 
- Weekly commits (Mondays 9PM) for team branch.
+ ### Weekly commits (Mondays 9PM) for team branch.
  
+###Closing the issues
+Stage 1: Peer review (your partner test cases passed) 
+
+Stage 2: Team review (pull request on ExecutionTrace)
+
+Stage 3: Professor Review (pull request on master)
+
 #Delegation
 Sprint 2: 
 
