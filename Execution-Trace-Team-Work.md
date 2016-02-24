@@ -1,5 +1,10 @@
 #Team Management
 
+## Team Meeting Notes with Professor LaToza (02-24-16)
+1) Discussion about trace table format
+2) How to divide up the work among the team for collaboration
+3) What is expected for the upcoming sprint?
+
 ## Get from other's branch
 git branch "your own branch"
 git pull origin "someone's branch"
