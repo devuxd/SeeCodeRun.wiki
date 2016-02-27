@@ -10,6 +10,9 @@ Bootstrap can be included in any project in 2 ways:
 **b. Bootstrap CDN**: Bootstrap source files are hosted on several CDNs (Content Delivery Networks). The URLs to these files on CDNs should be included in html files to use bootstrap features.
 Once included, refer class name of the element for desired style and include the class name as per requirement.   
 
+   _Include below CDN links in your HTML page to add Bootstrap CSS and JavaScript functionality._
+> https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css
+> https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js
 
 - **I want to customize the look and feel of the default typography provided by Bootstrap. Can I do that with CSS? Where should I put that?**   
 The default typography provided by Bootstrap can be customized in two ways:    
