@@ -1,9 +1,9 @@
-### Trace Services
+## Trace Services
 Public APIs that are provided by ExecutionTrace feature.
 
 ***
 
-**getLineValues(lineNumber)**  
+### getLineValues(lineNumber)  
 
 This function takes a line number from the gutter as a parameter and returns all the values in that line. 
 
