@@ -7,7 +7,11 @@ Public APIs that are provided by ExecutionTrace feature team.
 
 This function takes a line number from the gutter as a parameter and returns all the values in that line. 
 
-    Example: 
+    Sample Function Call: 
+
+    getLineValues(2) = ["5", "10"];
+
+    Scenario:
 
     If user hovers over line# 2, 
 
