@@ -284,7 +284,48 @@ Second, add the following information to the entry.
 Finally, update the changes to the edit session.
    
 		aceEditor.getSession().setAnnotations(annotations);
+## How do I synchronize / listen when the user scrolls the document?
+This is handled as an event in the editor called changeScrollTop for vertical scrolling and changeScrollLeft for horizontal scrolling. The following code is printing the current value of the vertical scrolling
+
+		editor.getSession().on('changeScrollTop', function(scrollTop) {
+				//editor.getSession().getScrollTop(); // should have the same value
+				console.log("SCROLL EVENT : " + JSON.stringify(scrollTop));
+				// update your gutter 
+				// Do not modify the scroller here. it will result in infinite recursion
+		});
+
+
+##How do I move what can be seen by the user, AKA scroll the document?
+
+If you want to scroll the document, you can use the following code:
+
+		editor.getSession().setScrollTop(100);
+
+The following example is scrolling the document as the pointer hovers it.
+
+	editor.on("mousemove", function (e){
+		var position = e.getDocumentPosition();
+		if(position){		
+			theGutterActionToMovetheScroller(position.row);
+		}
+	});
+
+		editor.getSession().on('changeScrollTop', function(scrollTop) {
+				//editor.getSession().getScrollTop(); // should have the same value
+				console.log("SCROLL EVENT : " + JSON.stringify(scrollTop));
+				// update your gutter 
+				// Do not modify the scroller here. it will result in infinite recursion
+		});
+	
+	function theGutterActionToMovetheScroller(scrollTop){
+		editor.getSession().setScrollTop(scrollTop);
+	}
+	
+
+Check this wiki's kitchen sink for examples.
+Be careful about absolute values in the container you use if you want to synchronize them.
+
+More information can be found here: [VirtualRenderer](https://github.com/ajaxorg/ace/blob/v1.2.3/lib/ace/virtual_renderer.js#L761) and [ScrollBar](https://github.com/ajaxorg/ace/blob/v1.2.3/lib/ace/scrollbar.js#L159)
 
 ## Where is all the code used in this wiki?
-
-The code is available [here](https://drive.google.com/file/d/0B7MI3rlGOU8JNGVZbUJ6OVY2M28/view?usp=sharing)
+The code is available in this wiki's [Kitchen Sink](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/AceKitchenSink.html)
