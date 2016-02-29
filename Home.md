@@ -12,3 +12,4 @@ This is the homepage for [seeCode.run](https://seecode.run), a JS pastebin with 
 * [Building visualizations with D3.JS](https://github.com/tlatoza/SeeCodeRun/wiki/D3.js-FAQ)
 * [Front end architecture with Aurelia](https://github.com/tlatoza/SeeCodeRun/wiki/Aurelia-FAQ)
 * [The ACE code editor](https://github.com/tlatoza/SeeCodeRun/wiki/Ace-code-editor)
+* [CSS Guidelines](https://github.com/tlatoza/SeeCodeRun/wiki/CSS-Guidelines) 
