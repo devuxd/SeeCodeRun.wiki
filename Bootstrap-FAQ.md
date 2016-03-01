@@ -45,8 +45,3 @@ Refer here for a quick overview of responsive design.
 There are several Bootstrap elements like Carousel which depend on Bootstrap.js JavaScript file to run. Also, many components can be modified and customized using JavaScript to fit our requirements. 
 
     Once all the JavaScript code is included in the website/application, one should test if the added Bootstrap JavaScript breaks any other JavaScript modules, especially if any other UI frameworks are being used. In such scenarios, namespace collisions can occasionally occur and cause either of the conflicting elements to stop working. In that case, .noConflict can be added on the plugin you wish to revert the value of.
-
-
-**You can use below websites to try out bootstrap online:**    
-- **[Bootply](http://www.bootply.com/new)**
-- **[Codeply](http://www.codeply.com/go/p/bootstrap)**
