@@ -1,3 +1,26 @@
+# Sprint #3 Work Collaboration
+
+    Based on our meeting after sprint 2 wrap-up on March 1st, we will create a stateless trace service being the 
+    execution trace feature team and provide code values and other pieces of the trace to the pastebin team
+    through a service class. We have a few items to be completed for sprint 3 and to make everyone's job easier
+    and team collaboration more organized for our feature team, here is my proposal for the task assignment
+
+    1) traceService.js class - David, since you have been working on integrating this class into Aurelia towards the end
+       of spring 2, I think it would be a good idea for you to continue defining the interface to make it all work for 
+       the visualization team. 
+    2) traceHelper.js class - (Han) Since I have been working on the getLineValues(lineNumber) and getValues(rangeValues)
+       functions in the sample ExecutionTraceInterface.js, I will work on defining them traceHelper.js as we've discussed
+       so we can use them in traceService.js
+    3) traceSearch.js Class - Dana, as you have been assigned the work for creating a trace table and query through the
+       values for sprint 3, you should continue look into this area of the design. Since I have mostly implemented the 
+       two methods we currently need for traceHelepr.js I (Han) will also help you look into it and we can hold a pair
+       programming session as needed.
+    4) infinite loop solution - Venkat, as you have been working on infinite loop and implementing timeout functions for
+       each loop in the code I would like you to discuss this with David as he has implemented a different way of solving
+       this issue with global timeout.
+
+Everyone should try to focus on the piece they have been assigned to before getting involved into another member's task so we can ensure there's no duplication work and all work gets completed before spring #3 is due. Please let me know if have any concerns regarding this assignment.
+
 #Team Management
 
 ## Team Meeting Notes with Professor LaToza (02-24-16)
