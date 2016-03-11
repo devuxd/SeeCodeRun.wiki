@@ -39,7 +39,7 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 
 **6. I committed a change that fixed an issue. Should I close it?**
 
- * If you name an issue using the keyword (see list below) such as 'Fixes#1' and your commit message include the name, it will automatically close the issue when you commit it.  Otherwise, you should go to the Issue tracker and close it.
+ * If you name an issue using the keyword (see list below) such as 'Fixes#1', it will automatically close the issue when you commit it.  Otherwise, you should go to the Issue tracker and close it.
 
 >* Close, Closes, Closed
 * Fix, Fixes, Fixed
