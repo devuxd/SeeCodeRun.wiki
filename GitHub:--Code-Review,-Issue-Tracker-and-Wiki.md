@@ -6,7 +6,7 @@ There are two great free online courses you might find useful. [Go to Code Schoo
 
 **1. How do I use GitHub to perform a code review?**  
 
-There are a couple ways to check if any changes (updates or new code) have been made which requires code review: 
+There are a couple of ways to check if any changes (updates or new code) have been made which requires code review: 
 
  * **Pull Request:** Check to see if someone in your team has made any Pull Request. Pull Requests are made by your team members to alert that they have pushed changes to the repository.
 
@@ -17,21 +17,23 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 
 **2. How do I find someone to do a code review?**
 
- * Make a Pull Request to let others in your team that you have pushed your changes to repository on GitHub. They can review your changes, discuss potential modifications and they can also push their commits as a follow up.
+ * Make a Pull Request to let others in your team know that you have pushed your changes to repository on GitHub. They can review your changes, discuss potential modifications and they can also push their commits as a follow up.
 [For more information on pull request, visit Pull Request page](https://help.github.com/articles/using-pull-requests/)
 
 **3. What should I look for when I perform a code review?**
 
- * Review Pull Request: You can look for changes by comparing your branch and the master branch. Also, you can review all the commit comments and which files have changed. You can also get a list of contributors to your branch.
+ * Review Pull Request: You can look for changes made. You can use the File Changes tab in the Pull Request to display the diffs.  Also, you can review all the commit comments and which files have changed. You can also get a list of contributors to your branch.
+
+* In the Pull Request, you can see the diffs but not the full code in its entirety. You will have to go to the branch where the code resides and review it.
 
 
 **4. I just started working on an issue. Should I assign it to myself?**
  * Yes, if the issue has not been issued to anyone yet and you are working on the issue, you should assign it to yourself. 
- In this way, your team knows that the particular issue is being addressed by the assignee. 
+ In this way, your team knows that the particular issue is being addressed by you.
 
-* In general, it depends on the issue. If you are initiating discussions or posing a question, it makes sense to assign it to yourself.  However, if you are delegating a task associated to the issue, you should assign it to the appropriate person. Also, keep in mind that one assignee is responsible for working on the issue at any given time.
+* In general, it depends on the issue. If you are initiating discussions or posing a question, it makes sense to assign it to yourself.  However, if you are delegating a task associated to the issue, you should assign it to the appropriate person. Also, keep in mind that only one assignee can be selected per issue at any given time.
 
- * GitHub's Issue tracker is similar to bug tracker, but it is more than just bug tracker. It is useful in keeping track of tasks, enhancements and bugs. 
+* GitHub's Issue tracker is similar to bug tracker, but it is more than just bug tracker. It is useful in keeping track of tasks, enhancements and bugs. 
 
 **5. What happens if I receive feedback that I should make some changes? Should I ask the original reviewer to look at the changes after I'm done?**
 
@@ -39,7 +41,7 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 
 **6. I committed a change that fixed an issue. Should I close it?**
 
- * If you name an issue using the keyword (see list below) such as 'Fixes#1', it will automatically close the issue when you commit it.  Otherwise, you should go to the Issue tracker and close it.
+ * If you name an issue using the keyword (see the list below) such as 'Fixes#1', it will automatically close the issue when you commit it.  Otherwise, you should go to the Issue tracker and close it.
 
 >* Close, Closes, Closed
 * Fix, Fixes, Fixed
