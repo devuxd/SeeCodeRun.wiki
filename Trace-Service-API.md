@@ -4,20 +4,28 @@
 ### traceService.js class
 #### ===== Constructor(s) =======================================
 ##### 1. Constructor (eventAggregator, appState): none
+- Usage: creates a new traceServer object.
+- Parameter Information: none.
+- Function Dependencies: none.
+- Class Dependencies: estracer.js.
+
 #### ===== Public Method(s) =====================================
 ##### 2. getTimeLimit(): Integer (default timeout 3000ms)
 - Usage: get the maximum time limit on code execution to prevent infinite loop.
-- Function Dependencies: none
+- Parameter Information: none.
+- Function Dependencies: none.
 - Class Dependencies: estracer.js
 
 ##### 3. setTimeLimit(Integer timelimit): null
 - Usage: set the maximum time limit on code execution.
-- Function Dependencies: none
+- Parameter Information: none.
+- Function Dependencies: none.
 - Class Dependencies: estracer.js
 
 ##### 4. cancelTrace(): null
 - Usage: stops trace object from collecting trace any longer.
-- Function Dependencies: none
+- Parameter Information: none.
+- Function Dependencies: none.
 - Class Dependencies: estracer.js
 
 ##### 5. getTrace(String code, traceServer publisher): 
