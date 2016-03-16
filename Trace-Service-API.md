@@ -20,15 +20,37 @@
 - Function Dependencies: none
 - Class Dependencies: estracer.js
 
-##### 5. getTrace(String code, String publisher): 
-- Usage: calls by the client to get the next trace.
+##### 5. getTrace(String code, traceServer publisher): 
+- Usage: gets the next trace of the code update.
 - Parameter Information: publisher is an optional parameter.
 - Function Dependencies: estracer.traceExecution(code, timelimit, publisher) - publisher is optional parameter.
 - Class Dependencies: estracer.js
 
 ##### 6. showTraceAnnotations(Ace aceEditor): null
+- Usage: updates trace information in ace editor annotation tool.
+- Parameter Information: aceEditor is an Ace object created from AceEditor.
+- Function Dependencies: none.
+- Class Dependencies: estracer.js, (AceEditor).
+
 ##### 7. visualize(Map stackTrace): String
+- Usage: gets a "toString()" version of the stack trace.
+- Parameter Information: none.
+- Function Dependencies: none.
+- Class Dependencies: none.
+
 ##### 8. visualizeExecutionTrace(executionTrace): String
+- Usage: gets a "toString()" version of the execution trace.
+- Parameter Information: none.
+- Function Dependencies: none.
+- Class Dependencies: none.
+
+#### ===== Private Method(s) =====================================
+##### 9. isPositioninRange(position, inRange): Boolean
+- Usage: determines whether the given position in esprima range is in "inRange".
+- Parameter Information: none.
+- Function Dependencies: none.
+- Class Dependencies: none.
+
 ****
 ### traceHelper.js class
 #### ===== Constructor(s) =======================================
