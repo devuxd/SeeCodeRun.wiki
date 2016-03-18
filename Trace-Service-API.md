@@ -1,8 +1,11 @@
-# Trace JavaScript API
 ## Examples of usage before Aurelia
 ### Calling the service
 ### Raw output Format
 ### handy methods
+
+
+# Trace JavaScript API [Aurelia]
+Currentlye, due to Aurelia's custom execution context, we cannot call eval() to run our code. Once we know how implement this in Aurelia, please refer to the examples above.
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
