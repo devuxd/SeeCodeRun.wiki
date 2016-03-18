@@ -5,7 +5,23 @@
 
 
 # Trace JavaScript API [Aurelia]
-Currentlye, due to Aurelia's custom execution context, we cannot call eval() to run our code. Once we know how implement this in Aurelia, please refer to the examples above.
+Currently, due to Aurelia's custom execution context, we cannot call eval() to run our code. Once we know how implement this in Aurelia, please refer to the examples above.
+##Quick guide
+### Calling the service
+
+    
+        function onEditorChanged(e) {
+          clearTimeout(editorChangedTimeout);
+          editorChangedTimeout = setTimeout(function pub() { 
+            let payload = new TraceService().getTrace(editor.getValue());
+            ea.publish('onTraceChanged', payload);
+          }, 2500);
+          
+          
+        }
+
+### Raw output Format
+### handy methods
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
