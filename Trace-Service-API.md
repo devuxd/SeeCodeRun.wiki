@@ -1,4 +1,9 @@
-## Trace JavaScript API
+# Trace JavaScript API
+## Examples of usage before Aurelia
+### Calling the service
+### Raw output Format
+### handy methods
+
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
 ### traceService.js class
