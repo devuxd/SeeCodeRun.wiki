@@ -11,6 +11,8 @@ We are visualizing the output on the right side of the page
 
 Our API consists of two classes, TraceService and TraceHelper. You get the trace by calling getTrace() on an instance of TraceService. The result of that call is the status of the trace and its data, you can use TraceHelper to extract meaningful information with ease. In the following communication diagram, we depict how the API works:
 
+![UML Sequence Diagram for getLineValues](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/ET-API-sequence-diagram-getLineValues.png)
+
 
 ##Quick guide
 ### Calling the service
