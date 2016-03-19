@@ -8,7 +8,7 @@
 Currently, due to Aurelia's custom execution context, we cannot call eval() to run our code. Once we know how implement this in Aurelia, please refer to the examples above.
 ##Quick guide
 ### Calling the service
-
+The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you call getTrace(), you send the source code text as input (we will discuss other parameters later).
     
         function onEditorChanged(e) {
           clearTimeout(editorChangedTimeout);
@@ -21,6 +21,13 @@ Currently, due to Aurelia's custom execution context, we cannot call eval() to r
         }
 
 ### Raw output Format
+From the previous snippet, the result contained in payload is as follows:
+
+        {status: 'onTraceServiceEnd', description : 'Trace build succesfully.' , data : [expression_01,..., expression_n]}
+Normally, you will expect an output like the one above. However, problems could happen and the possible events when using trace service are:
+
+    {"type":"VariableDeclarator","id":"c","text":"false","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":      {"row":2,"column":7},"end":{"row":2,"column":12}},"hits":1,"extra":""}
+    {"type":"VariableDeclarator","id":"n","text":"c","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":{"row":3,"column":7},"end":{"row":3,"column":8}},"hits":1,"extra":""}
 ### handy methods
 
 ######ExecutionTrace feature team trace javascript classes and functions
