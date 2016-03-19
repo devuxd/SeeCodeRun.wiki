@@ -1,11 +1,11 @@
 ## Examples of usage without Aurelia
-We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our kitchen sink. (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/Issue16.html)
+We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our kitchen sink. (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/TraceServiceKitchensink.html)
 ### Calling the service
 The service is called automatically every time the code is changed.
 ### Raw output Format
-We are visualizing the output on the right side of the page
+We are visualizing the output on the top right side of the page.
 
-# Trace JavaScript API [Aurelia]
+#Trace JavaScript API [Aurelia]
 ####Note
 ######Currently, due to Aurelia's custom execution context, we cannot call eval() to trace the code. Once we know how to implement this in Aurelia, we'll commit to the master branch. Please refer to the examples above meanwhile.
 
