@@ -17,7 +17,7 @@ Our API consists of two classes, TraceService and TraceHelper. You get the trace
 ##Quick guide
 ### Calling the service [Paste-Bin Team]
 The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you call getTrace(), you send the source code text as input (we will discuss other parameters later). Then, the service will add log calls to that code and run it. Once it ends it will return the results. In the snippet, when the source code changes, the method publishes the event "onTraceChanged" with the trace output as payload. It is expected that the Visualization Team subscribes to this event.
-    
+ ```javascript   
         function onEditorChanged(e) {
           clearTimeout(editorChangedTimeout);
           editorChangedTimeout = setTimeout(function pub() { 
@@ -27,33 +27,36 @@ The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you cal
           
           
         }
-
+```
 ### Raw output Format
 From the previous snippet, the result contained in payload is as follows:
-
+```javascript
         {
          status: 'onTraceServiceEnd',
          description: 'Trace built successfully.' ,
          data : [expression_01,..., expression_n]
         }
+```
 Normally, you will expect an output like the one above. However, long code or problems such as infinite loops/recursion and runtime errors could happen, so we can keep your inform of what is going on. These are the events the service handles:
 
 ![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/TraceService-FSM.png)
 #### Variables and their values
 Let's look this example:
-
+```javascript
     let c= false;
     let  n=c; 
-
+```
 The trace (payload.data) will contain the following information:
-
-    {"type":"VariableDeclarator","id":"c","text":"false","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":      {"row":2,"column":7},"end":{"row":2,"column":12}},"hits":1,"extra":""}
-    {"type":"VariableDeclarator","id":"n","text":"c","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":{"row":3,"column":7},"end":{"row":3,"column":8}},"hits":1,"extra":""}
-
+```javascript
+    {"type":"VariableDeclarator","id":"c",
+"text":"false","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":      {"row":2,"column":7},"end":{"row":2,"column":12}},"hits":1,"extra":""}
+    {"type":"VariableDeclarator","id":"n",
+"text":"c","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":{"row":3,"column":7},"end":{"row":3,"column":8}},"hits":1,"extra":""}
+```
 ### Listening to trace changes [Execution-Visualization Team]
 
 Assuming that results are published after the document changed, subscribing to the onTraceChanged event will keep your trace up to date:
-
+```javascript
         subscribe() {
         let ea = this.eventAggregator;
         
@@ -62,14 +65,15 @@ Assuming that results are published after the document changed, subscribing to t
               }
         );
         }
+```
 So you can visualize the elements with the aid of a TraceHelper:
- 
+ ```javascript
         visualizelineValues( lineNumber){
           let traceHelper = new TraceHelper(); 
           let values = traceHelper.getLineValues(this.trace, lineNumber);
           // draw values somehow
         }
-
+```
 ### Handy methods
 To simplify the output of the trace, use the following methods:
 
