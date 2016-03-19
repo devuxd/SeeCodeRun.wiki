@@ -15,8 +15,8 @@ Our API consists of two classes, TraceService and TraceHelper. You get the trace
 
 
 ##Quick guide
-### Calling the service
-The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you call getTrace(), you send the source code text as input (we will discuss other parameters later). Then, the service will add log calls to that code and run it. Once it ends it will return the results.
+### Calling the service [Paste-Bin Team]
+The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you call getTrace(), you send the source code text as input (we will discuss other parameters later). Then, the service will add log calls to that code and run it. Once it ends it will return the results. In the snippet, when the source code changes, the method publishes the event "onTraceChanged" with the trace output as payload. It is expected that the Visualization Team subscribes to this event.
     
         function onEditorChanged(e) {
           clearTimeout(editorChangedTimeout);
