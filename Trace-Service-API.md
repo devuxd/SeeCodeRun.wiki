@@ -23,11 +23,20 @@ The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you cal
 ### Raw output Format
 From the previous snippet, the result contained in payload is as follows:
 
-        {status: 'onTraceServiceEnd', description : 'Trace build succesfully.' , data : [expression_01,..., expression_n]}
+        {status: 'onTraceServiceEnd', description : 'Trace build successfully.' , data : [expression_01,..., expression_n]}
 Normally, you will expect an output like the one above. However, problems could happen and the possible events when using trace service are:
+#### Variables and their values
+Let's look this example:
+
+    let c= false;
+    let  n=c; 
+
+The trace (payload.data) will contain the following information:
 
     {"type":"VariableDeclarator","id":"c","text":"false","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":      {"row":2,"column":7},"end":{"row":2,"column":12}},"hits":1,"extra":""}
     {"type":"VariableDeclarator","id":"n","text":"c","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":{"row":3,"column":7},"end":{"row":3,"column":8}},"hits":1,"extra":""}
+
+
 ### handy methods
 
 ######ExecutionTrace feature team trace javascript classes and functions
