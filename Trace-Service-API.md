@@ -1,4 +1,4 @@
-## Examples of usage before Aurelia
+## Examples of usage without Aurelia
 We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our kitchen sink. (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/Issue16.html)
 ### Calling the service
 The service is called automatically every time the code is changed.
@@ -51,6 +51,25 @@ The trace (payload.data) will contain the following information:
 
 
 ### Handy methods
+
+### Listening to trace changes [Execution-Visualization Team]
+
+Assuming that results are published after the document changed, subscribing to the onTraceChanged event will keep your trace up to date:
+        subscribe() {
+        let ea = this.eventAggregator;
+        
+        ea.subscribe('onTraceChanged', payload =>  {
+                   this.trace = payload;
+              }
+        );
+        }
+So you can visualize the elements with the aid of a TraceHelper:
+ 
+        visualizelineValues( lineNumber){
+          let traceHelper = new TraceHelper(); 
+          let values = traceHelper.getLineValues(this.trace, lineNumber);
+          // draw values somehow
+        }
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
