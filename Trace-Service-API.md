@@ -73,7 +73,9 @@ So you can visualize the elements with the aid of a TraceHelper:
 ### Handy methods
 To simplify the output of the trace, use the following methods:
 
-#### getLineValues()
+#### getVariables()
+This is the case shows values only for variables in the trace.
+![Trace Service Output](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/examples-getVariables.png) 
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
