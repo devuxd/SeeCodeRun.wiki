@@ -5,10 +5,10 @@
 
 
 # Trace JavaScript API [Aurelia]
-Currently, due to Aurelia's custom execution context, we cannot call eval() to run our code. Once we know how implement this in Aurelia, please refer to the examples above.
+Currently, due to Aurelia's custom execution context, we cannot call eval() to trace the code. Once we know how to implement this in Aurelia, we'll commit to the master branch. Please refer to the examples above meanwhile.
 ##Quick guide
 ### Calling the service
-The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you call getTrace(), you send the source code text as input (we will discuss other parameters later).
+The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you call getTrace(), you send the source code text as input (we will discuss other parameters later). Then, the service will add log calls to that code and run it. Once it ends it will return the results.
     
         function onEditorChanged(e) {
           clearTimeout(editorChangedTimeout);
