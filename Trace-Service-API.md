@@ -29,7 +29,8 @@ From the previous snippet, the result contained in payload is as follows:
          description: 'Trace built successfully.' ,
          data : [expression_01,..., expression_n]
         }
-Normally, you will expect an output like the one above. However, problems could happen and the possible events when using trace service are:
+Normally, you will expect an output like the one above. However, long code or problems such as infinite loops/recursion and runtime errors could happen, so we can keep your inform of what is going on. These are the events the service handles:
+
 #### Variables and their values
 Let's look this example:
 
