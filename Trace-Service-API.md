@@ -1,5 +1,5 @@
 ## Examples of usage without Aurelia
-We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our kitchen sink. (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/TraceServiceKitchensink.html)
+We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our [kitchen sink] (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/TraceServiceKitchensink.html).
 ### Calling the service
 The service is called automatically every time the code is changed.
 ### Raw output Format
