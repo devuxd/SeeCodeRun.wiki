@@ -1,8 +1,9 @@
 ## Examples of usage before Aurelia
+We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our kitchen sink. (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/Issue16.html)
 ### Calling the service
+The service is called automatically every time the code is changed.
 ### Raw output Format
-### handy methods
-
+We are visualizing the output on the right side of the page
 
 # Trace JavaScript API [Aurelia]
 Currently, due to Aurelia's custom execution context, we cannot call eval() to trace the code. Once we know how to implement this in Aurelia, we'll commit to the master branch. Please refer to the examples above meanwhile.
@@ -37,7 +38,7 @@ The trace (payload.data) will contain the following information:
     {"type":"VariableDeclarator","id":"n","text":"c","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":{"row":3,"column":7},"end":{"row":3,"column":8}},"hits":1,"extra":""}
 
 
-### handy methods
+### Handy methods
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
