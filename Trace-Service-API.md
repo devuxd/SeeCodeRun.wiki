@@ -49,9 +49,6 @@ The trace (payload.data) will contain the following information:
     {"type":"VariableDeclarator","id":"c","text":"false","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":      {"row":2,"column":7},"end":{"row":2,"column":12}},"hits":1,"extra":""}
     {"type":"VariableDeclarator","id":"n","text":"c","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":{"row":3,"column":7},"end":{"row":3,"column":8}},"hits":1,"extra":""}
 
-
-### Handy methods
-
 ### Listening to trace changes [Execution-Visualization Team]
 
 Assuming that results are published after the document changed, subscribing to the onTraceChanged event will keep your trace up to date:
@@ -72,9 +69,14 @@ So you can visualize the elements with the aid of a TraceHelper:
           // draw values somehow
         }
 
+### Handy methods
+To simplify the output of the trace, use the following methods:
+
+#### getLineValues()
+
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
-### traceService.js class
+## traceService.js class
 #### ===== Constructor(s) =======================================
 ##### 1. Constructor (eventAggregator, appState): none
 - Usage: creates a new traceServer object.
@@ -133,7 +135,7 @@ So you can visualize the elements with the aid of a TraceHelper:
 - Class Dependencies: none.
 
 ****
-### traceHelper.js class
+## traceHelper.js class
 #### ===== Constructor(s) =======================================
 ##### 1. Constructor (source): null
 #### ===== Public Method(s) =====================================
