@@ -38,6 +38,7 @@ From the previous snippet, the result contained in payload is as follows:
         }
 Normally, you will expect an output like the one above. However, long code or problems such as infinite loops/recursion and runtime errors could happen, so we can keep your inform of what is going on. These are the events the service handles:
 
+![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/TraceService-FSM.png)
 #### Variables and their values
 Let's look this example:
 
