@@ -55,6 +55,7 @@ The trace (payload.data) will contain the following information:
 ### Listening to trace changes [Execution-Visualization Team]
 
 Assuming that results are published after the document changed, subscribing to the onTraceChanged event will keep your trace up to date:
+
         subscribe() {
         let ea = this.eventAggregator;
         
