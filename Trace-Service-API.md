@@ -85,7 +85,7 @@ This is the case shows values only for variables in the trace.
 ****
 ## traceService.js class
 #### ===== Constructor(s) =======================================
-##### 1. Constructor (eventAggregator, appState): none
+##### 1. Constructor (eventAggregator): none
 - Usage: creates a new traceServer object.
 - Parameter Information: none.
 - Function Dependencies: none.
@@ -110,9 +110,9 @@ This is the case shows values only for variables in the trace.
 - Function Dependencies: none.
 - Class Dependencies: estracer.js
 
-##### 5. getTrace(String code, traceServer publisher): 
+##### 5. getTrace(String code, int timeLimit, Object publisher): Map
 - Usage: gets the next trace of the code update.
-- Parameter Information: publisher is an optional parameter.
+- Parameter Information: timeLimit and publisher are optional parameters. Publisher object must contain method publish (to be used with an EventAggregator)
 - Function Dependencies: estracer.traceExecution(code, timelimit, publisher) - publisher is optional parameter.
 - Class Dependencies: estracer.js
 
@@ -135,7 +135,7 @@ This is the case shows values only for variables in the trace.
 - Class Dependencies: none.
 
 #### ===== Private Method(s) =====================================
-##### 9. isPositioninRange(position, inRange): Boolean
+##### 9. isPositionInRange(position, inRange): Boolean
 - Usage: determines whether the given position in esprima range is in "inRange".
 - Parameter Information: none.
 - Function Dependencies: none.
