@@ -2,7 +2,7 @@ ACE utils class provides service for showing:
 
 *    A number in the gutter and hovering over value [Ace's gutter decorations] 
 
-*    A popup when hovering an expression with the value gather from TraceService [Ace's markers] 
+*    A popup when hovering an expression with the value gathered from  a trace of TraceService [Ace's markers] 
 
 #####Note: To be used in Pastebin.
 
