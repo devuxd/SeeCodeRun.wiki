@@ -1,4 +1,11 @@
-# Sprint #3 Work Collaboration
+# Sprint #4 Work Collaboration (March 22nd - April 6th)
+    1) (David) Issue #60 - Change onEventChange() names to more meaningful terms (David)
+    2) (Dana) Issue #64 - Add an interactive UI with a search and combo box for filtering execution trace
+    3) (Venkat) Issue #65 - Build visualization to execute program history
+    4) (Han) Issue #63 - Trace Service API example. And trying to get it working inside Aurelia.
+
+
+# Sprint #3 Work Collaboration (March 1st - March 22nd)
 
     Based on our meeting after sprint 2 wrap-up on March 1st, we will create a stateless trace service being the 
     execution trace feature team and provide code values and other pieces of the trace to the pastebin team
