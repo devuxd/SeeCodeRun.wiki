@@ -1,16 +1,3 @@
-## Examples of usage without Aurelia
-We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our [kitchen sink] (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/TraceServiceKitchensink.html). Open it in Cloud9, you can check out the "ExecutionTrace" branch and run the previous file.
-### Calling the service
-The service is called automatically every time the code is changed.
-### Raw output Format
-We are visualizing the output on the top right side of the page.
-####Note
-######Currently, due to Aurelia's custom execution context, we cannot call eval() to trace the code. Once we know how to implement this in Aurelia, we'll commit to the master branch. Please refer to the examples above meanwhile.
-
-Our API consists of two classes, TraceService and TraceHelper. You get the trace by calling getTrace() on an instance of TraceService. The result of that call is the status of the trace and its data, you can use TraceHelper to extract meaningful information with ease. In the following communication diagram, we depict how the API works:
-
-![UML Sequence Diagram for getLineValues](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/ET-API-sequence-diagram-getLineValues.png)
-
 #Trace Service API [Aurelia]
 This is a draft of the sequence we want to work with in Aurelia:
 ![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
@@ -168,3 +155,16 @@ This is the case shows values only for variables in the trace.
 - Parameter Information: none.
 - Function Dependencies: none.
 - Class Dependencies: none.
+
+## Examples of usage without Aurelia
+We got a version that does not use classes in the "ExecutionTrace" branch. Please, add the code you want to see the trace output in our [kitchen sink] (https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTrace/include/executiontrace/David/TraceServiceKitchensink.html). Open it in Cloud9, you can check out the "ExecutionTrace" branch and run the previous file.
+### Calling the service
+The service is called automatically every time the code is changed.
+### Raw output Format
+We are visualizing the output on the top right side of the page.
+####Note
+######Currently, due to Aurelia's custom execution context, we cannot call eval() to trace the code. Once we know how to implement this in Aurelia, we'll commit to the master branch. Please refer to the examples above meanwhile.
+
+Our API consists of two classes, TraceService and TraceHelper. You get the trace by calling getTrace() on an instance of TraceService. The result of that call is the status of the trace and its data, you can use TraceHelper to extract meaningful information with ease. In the following communication diagram, we depict how the API works:
+
+![UML Sequence Diagram for getLineValues](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/ET-API-sequence-diagram-getLineValues.png)
