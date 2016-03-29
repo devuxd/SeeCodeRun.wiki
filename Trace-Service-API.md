@@ -4,8 +4,6 @@ We got a version that does not use classes in the "ExecutionTrace" branch. Pleas
 The service is called automatically every time the code is changed.
 ### Raw output Format
 We are visualizing the output on the top right side of the page.
-
-#Trace JavaScript API [Aurelia]
 ####Note
 ######Currently, due to Aurelia's custom execution context, we cannot call eval() to trace the code. Once we know how to implement this in Aurelia, we'll commit to the master branch. Please refer to the examples above meanwhile.
 
@@ -13,6 +11,13 @@ Our API consists of two classes, TraceService and TraceHelper. You get the trace
 
 ![UML Sequence Diagram for getLineValues](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/ET-API-sequence-diagram-getLineValues.png)
 
+#Trace Service API [Aurelia]
+This is a draft of the sequence we want to work with in Aurelia:
+![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
+
+We have the following events for the service:
+
+![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/TraceService%20FSM%20Aurelia.png)
 
 ##Quick guide
 ### Calling the service [Paste-Bin Team]
