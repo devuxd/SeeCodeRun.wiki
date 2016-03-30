@@ -40,10 +40,7 @@ Let's look this example:
 ```
 The trace (payload.data) will contain the following information:
 ```javascript
-    {"type":"VariableDeclarator","id":"c",
-"text":"false","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":      {"row":2,"column":7},"end":{"row":2,"column":12}},"hits":1,"extra":""}
-    {"type":"VariableDeclarator","id":"n",
-"text":"c","values":[{"stackIndex":-1,"value":"false"}],"range":{"start":{"row":3,"column":7},"end":{"row":3,"column":8}},"hits":1,"extra":""}
+    
 ```
 ### Listening to trace changes [Execution-Visualization Team]
 
