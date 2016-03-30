@@ -1,10 +1,10 @@
 #Trace Service API [Aurelia]
 This is a draft of the sequence we want to work with in Aurelia:
-![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
+![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/src/traceService/docs/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
 
 We have the following events for the service:
 
-![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/TraceService%20FSM%20Aurelia.png)
+![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/src/traceService/docs/TraceService%20FSM%20Aurelia.png)
 
 ##Quick guide
 ### Calling the service [Paste-Bin Team]
