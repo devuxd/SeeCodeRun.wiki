@@ -1,8 +1,7 @@
 ### For Trace Services ( Occurs when there is a change in the JS code. Delay = 2.5 Sec)
-       ea.publish('onEditorChanged', {
-            js: editor.getValue(), 
-            length: session.getLength(), 
-            syntax: syntax,  
+       ea.publish('onJsEditorChanged', {
+            js: js,
+            length: session.getLength(),   
             cursor: curs
         });
 
