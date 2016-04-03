@@ -1,10 +1,10 @@
 #Trace Service API [Aurelia]
 This is a draft of the sequence we want to work with in Aurelia:
-![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/src/traceService/docs/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
+![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/docs/traceService/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
 
 We have the following events for the service:
 
-![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/src/traceService/docs/TraceService%20FSM%20Aurelia.png)
+![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/docs/traceService/TraceService%20FSM%20Aurelia.png)
 
 ##Quick guide
 ### Calling the service [Paste-Bin Team]
@@ -31,7 +31,7 @@ From the previous snippet, the result contained in payload is as follows:
 ```
 Normally, you will expect an output like the one above. However, long code or problems such as infinite loops/recursion and runtime errors could happen, so we can keep your inform of what is going on. These are the events the service handles:
 
-![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/TraceService-FSM.png)
+![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/docs/traceService/TraceService-FSM.png)
 #### Variables and their values
 Let's look this example:
 ```javascript
@@ -164,4 +164,4 @@ We are visualizing the output on the top right side of the page.
 
 Our API consists of two classes, TraceService and TraceHelper. You get the trace by calling getTrace() on an instance of TraceService. The result of that call is the status of the trace and its data, you can use TraceHelper to extract meaningful information with ease. In the following communication diagram, we depict how the API works:
 
-![UML Sequence Diagram for getLineValues](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/ET-API-sequence-diagram-getLineValues.png)
+![UML Sequence Diagram for getLineValues](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/docs/traceService/docs/ET-API-sequence-diagram-getLineValues.png)
