@@ -1,12 +1,14 @@
 # Setup a Cloud9 workspace
 1. Log in with your Github account
 2. Create a workspace from [our repository](https://github.com/tlatoza/SeeCodeRun.git)
+
 #### If you created from a branch and not the master, you will get an RSA passphrase prompt when running git pull.
-Fix it with
+Fix it with:
+
 ```shell
  git remote set-url origin https://github.com/tlatoza/SeeCodeRun.git
 ```
-This will set the master properly
+This will set the master properly.
 
 # Configure the workspace's machine
 ## Give jspm access
