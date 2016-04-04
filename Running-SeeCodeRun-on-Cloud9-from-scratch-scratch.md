@@ -1,6 +1,6 @@
 # Setup a Cloud9 workspace
-1. Log in with your Github account
-2. Create a workspace from [our repository](https://github.com/tlatoza/SeeCodeRun.git)
+1. Log in with your Github account.
+2. Create a workspace from [our repository](https://github.com/tlatoza/SeeCodeRun.git).
 
 #### If you created from a branch and not the master, you will get an RSA passphrase prompt when running git pull.
 Fix it with:
@@ -12,20 +12,24 @@ This will set the master properly.
 
 # Configure the workspace's machine
 ## Give jspm access
-go to your GitHub account
-Got to Settings >> Personal Access Tokens >> Generate new Token
-Then only check public_repo and give a description
-Copy the token, we will need it when executing "jspm registry config github"
+1. Go to your GitHub account.
+2. Go to Personal Settings >> Personal Access Tokens >> Generate new Token.
+3. Check public_repo and give a description.
+4. Copy the token, we will need it when executing "jspm registry config github"
+####If you do not copy the token, you will have to do this part all over again.
 
 ## Setting the Aurelia Framework
+It will take some minutes, be warned.
 ```shell
 npm update npm 
 npm install
 npm install gulp
 npm install jspm
 npm update jspm
+jspm registry config github
 jspm install -y
 ```
+#### When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step.
 
 ## Run SeeCodeRun
 ```shell
