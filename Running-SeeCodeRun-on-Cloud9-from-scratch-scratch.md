@@ -36,4 +36,7 @@ jspm install -y
 ```shell
 gulp watch
 ```
-####Note: run "jspm install -y" when changes to the package.json or config or someone mentioned they added new libraries
+####Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
+###Important: If you get stuck in loading SeeCodeRun, inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
+
+#Have Fun =]
