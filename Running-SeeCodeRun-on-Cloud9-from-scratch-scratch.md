@@ -14,8 +14,9 @@ This will set the master properly.
 ## Give jspm access
 1. Go to your GitHub account.
 2. Go to Personal Settings >> Personal Access Tokens >> Generate new Token.
-3. Check public_repo and give a description.
-4. Copy the token, we will need it when executing "jspm registry config github"
+3. Check "public_repo" and give a description.
+4. Copy the token, we will need it when executing "jspm registry config github".
+
 ####If you do not copy the token, you will have to do this part all over again.
 
 ## Setting the Aurelia Framework
