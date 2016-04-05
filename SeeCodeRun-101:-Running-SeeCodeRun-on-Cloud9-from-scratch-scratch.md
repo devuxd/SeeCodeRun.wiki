@@ -1,3 +1,4 @@
+####We already have a readme file. This one includes more details and troubleshooting for Cloud9 development.
 # Setup a Cloud9 workspace
 1. Log in with your Github account.
 2. Create a workspace from [our repository](https://github.com/tlatoza/SeeCodeRun.git).
