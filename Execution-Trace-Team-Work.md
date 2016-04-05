@@ -1,13 +1,22 @@
 # Issue 64
  Order of Operation (March 26, 2016)
+
 1) [x] Generate Execution Trace from example code (Han)
+
 2) [X] Searchbox will be used to match user input in executiontrace (Dana)
+
 3) [X] Collect search resuts in an array. (Dana)
+
 4) [X] Present the results in a static table (actual UI) for the user. (Dana)
+
 5) [x] Make the table dynamic with the Combo box different number of columns (jQuery) (Dana and Han)
+
 6) [x] Refine the combo box options (Han)
-7) [ ] Import jlinq and jQuery for Aurelia (Dana and Han)
+
+7) [X] Import jlinq and jQuery for Aurelia (David)
+
 8) [ ] Integrate with Ace Editor (Dana and Han)
+
 9) [ ] Integrate with Aurelia (Working with David)
 
 # Sprint #4 Work Collaboration (March 22nd - April 6th)
