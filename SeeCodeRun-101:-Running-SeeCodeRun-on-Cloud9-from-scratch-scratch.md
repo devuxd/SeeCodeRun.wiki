@@ -3,7 +3,7 @@
 1. Log in with your Github account.
 2. Create a workspace from [our repository](https://github.com/tlatoza/SeeCodeRun.git).
 
-#### If you created from a branch and not the master, you will get an RSA passphrase prompt when running git pull.
+#### If you created from a branch and not the master, you will get an RSA passphrase prompt when running git pull/push.
 Fix it with:
 
 ```shell
