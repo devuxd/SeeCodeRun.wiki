@@ -34,7 +34,7 @@ let traceChangedEvent = this.traceModel.traceEvents.changed.event;
 ```
 ###4. List of helper methods
 
-#### Variables and their values
+####4.1 Variables and their values
 Let's look this example:
 ```javascript
 let a= false;
@@ -75,6 +75,7 @@ where "id" is the identifier of that variable and "range" is the location in Ace
 ```
 Similar to getVariables(), the "id" and "range" contain the same information. Now, value contains the value at point in time during the execution of the code. Furthermore, the values array is sorted by execution time in ascending order.
 
+#####4.X More to come based on feedback
 #Trace Service Execution Flow 
 This is the whole picture of how Trace Service works:
 ![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
