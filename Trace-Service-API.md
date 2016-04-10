@@ -1,6 +1,6 @@
 #Quick guide
 ## Getting Trace Data: Get a TraceHelper
-To obtain the current data of the trace service, you should subscribe to the "traceChanged" event and its payload.data will contain the most recent TraceHelper. More details in the [Trace Helper Sequence Diagram](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Helper%20in%20Aurelia%20sequence-diagram.png)
+To obtain the current data of the trace service, you should subscribe to the "traceChanged" event and its payload.data will contain the most recent TraceHelper. More details in the ![Trace Helper Sequence Diagram](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Helper%20in%20Aurelia%20sequence-diagram.png)
 ###0. Your class must have an event aggregator
 In order to subscribe to Aurelia event system, you should an Event Aggregator defined in your class.
 You could inject it or receive it from another class.
