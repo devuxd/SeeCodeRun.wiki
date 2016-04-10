@@ -1,10 +1,7 @@
 #Trace Service API [Aurelia]
-This is a draft of the sequence we want to work with in Aurelia:
-![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/docs/traceService/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
+## Getting Trace Data: Get a TraceHelper
 
-We have the following events for the service:
 
-![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/docs/traceService/TraceService%20FSM%20Aurelia.png)
 
 ##Quick guide
 ### Calling the service [Paste-Bin Team]
@@ -69,6 +66,14 @@ To simplify the output of the trace, use the following methods:
 #### getVariables()
 This is the case shows values only for variables in the trace.
 ![Trace Service Output](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/examples-getVariables.png) 
+
+#Service Workflow 
+This is the whole picture of how Trace Service works:
+![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/docs/traceService/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
+
+We have the following events for the service:
+
+![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/docs/traceService/TraceService%20FSM%20Aurelia.png)
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
