@@ -1,12 +1,17 @@
 #Quick guide
 ## Getting Trace Data: Get a TraceHelper
-To obtain the current data of the trace service, you should subscribe to the "traceChanged" event and its payload.data will contain the most recent TraceHelper. More details in the ![Trace Helper Sequence Diagram](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Helper%20in%20Aurelia%20sequence-diagram.png)
+To obtain the current data of the trace service, you should subscribe to the "traceChanged" event and its payload.data will contain the most recent TraceHelper. More details in the following sequence diagram:
+ ![Trace Helper Sequence Diagram](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Helper%20in%20Aurelia%20sequence-diagram.png)
+
+Once you obtain the trace helper, you can get the data formatted in different forms. More details below.
+####Note: isValid() method will be available after sprint #5.
+
 ###0. Your class must have an event aggregator
 In order to subscribe to Aurelia event system, you should an Event Aggregator defined in your class.
 You could inject it or receive it from another class.
 
 ###1. Import and instantiate the Trace Model
-In this class, we consolidated all structures use in our API. You will need this library to obatain the 
+In this class, we consolidated all structures used in our API. You will need this library to obtain the events that are psublished by the trace service.
 ```javascript
 import {TraceModel} from '../traceService/trace-model';
 export class YourClass{
@@ -18,6 +23,7 @@ export class YourClass{
 Similar to the event aggregator, you could inject it or receive it from another class.
 
 ###2. Subscribing to the trace changes and Obtaining the Trace Helper
+in the following snippet, traceChangedEvent contains the name of the trace changed event. Once you subscribed, payload  
 
 ```javascript
 let traceChangedEvent = this.traceModel.traceEvents.changed.event;
