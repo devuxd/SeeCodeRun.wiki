@@ -69,8 +69,8 @@ We have the following events for the service:
 Normally, you will expect an output like the one above. However, long code or problems such as infinite loops/recursion and runtime errors could happen, so we can keep your inform of what is going on. These are the events the service handles:
 
 
-######ExecutionTrace feature team trace javascript classes and functions
-****
+#API Documentation
+
 ## trace-helper.js class
 
 #### ===== Public Method(s) =====================================
