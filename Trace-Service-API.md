@@ -22,7 +22,7 @@ export class YourClass{
 ```
 Similar to the event aggregator, you could inject it or receive it from another class.
 
-###2. Subscribing to trace changes and Obtaining a Trace Helper
+###2. Subscribe to trace changes and obtain a Trace Helper
 in the following snippet, traceChangedEvent contains the name of the trace changed event. Once you subscribed, payload.data returns the latest trace helper.  
 
 ```javascript
