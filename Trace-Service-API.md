@@ -37,8 +37,12 @@ let traceChangedEvent = this.traceModel.traceEvents.changed.event;
 #### Variables and their values
 Let's look this example:
 ```javascript
-    let c= false;
-    let  n=c; 
+let a= false;
+let b = 0;
+while(b< 5){
+    b++;
+    let  c=b;
+}
 ```
 The trace helper (payload.data), offers the following methods:
 ```javascript
@@ -48,13 +52,21 @@ The trace helper (payload.data), offers the following methods:
 
 Their format is like this:
 ```javascript
-    variables = {};
-    values = {};
+    variables = [
+{"id":"a","range":{"start":{"row":0,"column":4},"end":{"row":0,"column":12}}},
+{"id":"b","range":{"start":{"row":1,"column":4},"end":{"row":1,"column":9}}},
+{"id":"c","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}}
+];
+    values = [
+{"id":"a","value":"false","range":{"start":{"row":0,"column":4},"end":{"row":0,"column":12}}},{"id":"b","value":"0","range":{"start":{"row":1,"column":4},"end":{"row":1,"column":9}}},
+{"id":"c","value":"1","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}},
+{"id":"c","value":"2","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}},
+{"id":"c","value":"3","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}},
+{"id":"c","value":"4","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}},
+{"id":"c","value":"5","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}}
+];
 ```
 
-#### getVariables()
-This is the case shows values only for variables in the trace.
-![Trace Service Output](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/examples-getVariables.png) 
 
 #Trace Service Execution Flow 
 This is the whole picture of how Trace Service works:
