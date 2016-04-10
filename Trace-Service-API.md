@@ -1,9 +1,28 @@
-#Trace Service API [Aurelia]
+#Quick guide
 ## Getting Trace Data: Get a TraceHelper
 
+###0. Your class must have an event aggregator
+In order to subscribe to Aurelia event system, you should a EventAggregator defined in your class.
+You could inject it or receive it from other class.
+
+###1. Import the Trace Model
+
+```javascript
+import {TraceModel} from '../traceService/trace-model';
+```
+###2. Subscribing to the trace changes and Obtaining the Trace Helper
+
+```javascript
+let traceChangedEvent = this.traceModel.traceEvents.changed.event;
+        this.eventAggregator.subscribe( traceChangedEvent, payload =>{
+            searchBox.traceHelper = payload.data;
+            searchBox.searchBoxChanged(traceChangedEvent);
+        });
+```
+###4. List of helper methods
 
 
-##Quick guide
+
 ### Calling the service [Paste-Bin Team]
 The following snippet is from JsEditor (src/jsEditor/js-editor.js). When you call getTrace(), you send the source code text as input (we will discuss other parameters later). Then, the service will add log calls to that code and run it. Once it ends it will return the results. In the snippet, when the source code changes, the method publishes the event "onTraceChanged" with the trace output as payload. It is expected that the Visualization Team subscribes to this event.
  ```javascript   
