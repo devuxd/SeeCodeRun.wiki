@@ -14,4 +14,4 @@ This is the homepage for [seeCode.run](https://seecode.run), a JS pastebin with 
 * [The ACE code editor](https://github.com/tlatoza/SeeCodeRun/wiki/Ace-code-editor)
 * [CSS Guidelines](https://github.com/tlatoza/SeeCodeRun/wiki/CSS-Guidelines)
 * [Trace Service API](https://github.com/tlatoza/SeeCodeRun/wiki/Trace-Service-API)
-* [Ace Utils](https://github.com/tlatoza/SeeCodeRun/wiki/ACE-Utils-API)
+* [Ace Utils API](https://github.com/tlatoza/SeeCodeRun/wiki/ACE-Utils-API)
