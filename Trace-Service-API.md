@@ -40,16 +40,23 @@ Let's look this example:
     let c= false;
     let  n=c; 
 ```
-The trace (payload.data) will contain the following information:
+The trace helper (payload.data), offers the following methods:
 ```javascript
-    
+    let variables= traceHelper.getVariables();
+    let values = traceHelper.getValues();
+```
+
+Their format is like this:
+```javascript
+    variables = {};
+    values = {};
 ```
 
 #### getVariables()
 This is the case shows values only for variables in the trace.
 ![Trace Service Output](https://github.com/tlatoza/SeeCodeRun/blob/traceSprint2/src/traceService/docs/examples-getVariables.png) 
 
-#Service Workflow 
+#Trace Service Execution Flow 
 This is the whole picture of how Trace Service works:
 ![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
 
@@ -64,7 +71,7 @@ Normally, you will expect an output like the one above. However, long code or pr
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
-## traceHelper.js class
+## trace-helper.js class
 
 #### ===== Public Method(s) =====================================
 ##### 2. getLineValues(Integer lineNumber, Map valueTable): Array
