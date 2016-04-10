@@ -57,11 +57,10 @@ the client sends the source code text as input (we will discuss other parameters
 
 We have the following events for the service:
 
-![service FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint4/docs/traceService/TraceService%20FSM%20Aurelia.png)
+![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/TraceService%20FSM%20Aurelia.png)
 
 Normally, you will expect an output like the one above. However, long code or problems such as infinite loops/recursion and runtime errors could happen, so we can keep your inform of what is going on. These are the events the service handles:
 
-![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/TraceService%20FSM%20Aurelia.png)
 
 ######ExecutionTrace feature team trace javascript classes and functions
 ****
