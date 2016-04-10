@@ -50,13 +50,20 @@ The trace helper (payload.data), offers the following methods:
     let values = traceHelper.getValues();
 ```
 
-Their format is like this:
+Their format is as follows:
+#####getVariables()
+After execution, each variable definition is logged in the following structure:
 ```javascript
     variables = [
 {"id":"a","range":{"start":{"row":0,"column":4},"end":{"row":0,"column":12}}},
 {"id":"b","range":{"start":{"row":1,"column":4},"end":{"row":1,"column":9}}},
 {"id":"c","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}}
 ];
+```
+where "id" is the identifier of that variable and "range" is the location in Ace's range format. 
+
+#####getValues()
+```javascript
     values = [
 {"id":"a","value":"false","range":{"start":{"row":0,"column":4},"end":{"row":0,"column":12}}},{"id":"b","value":"0","range":{"start":{"row":1,"column":4},"end":{"row":1,"column":9}}},
 {"id":"c","value":"1","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}},
@@ -66,7 +73,7 @@ Their format is like this:
 {"id":"c","value":"5","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}}
 ];
 ```
-
+Similar to getVariables(), the "id" and "range" contain the same information. Now, value contains the value at point in time during the execution of the code. Furthermore, the values array is sorted by execution time in ascending order.
 
 #Trace Service Execution Flow 
 This is the whole picture of how Trace Service works:
