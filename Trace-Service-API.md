@@ -7,7 +7,7 @@ Once you obtain the trace helper, you can get the data formatted in different fo
 ####Note: isValid() method will be available after sprint #5.
 
 ###0. Your class must have an event aggregator
-In order to subscribe to Aurelia event system, you should an Event Aggregator defined in your class.
+In order to subscribe to the Aurelia event system, you should have an Event Aggregator defined in your class.
 You could inject it or receive it from another class.
 
 ###1. Import and instantiate the Trace Model
