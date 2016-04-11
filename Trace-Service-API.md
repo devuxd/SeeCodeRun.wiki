@@ -74,7 +74,7 @@ where "id" is the identifier of that variable and "range" is the location in Ace
 {"id":"c","value":"5","range":{"start":{"row":4,"column":9},"end":{"row":4,"column":12}}}
 ];
 ```
-Similar to getVariables(), the "id" and "range" contain the same information. Now, value contains the value at point in time during the execution of the code. Furthermore, the values array is sorted by execution time in ascending order.
+Similar to getVariables(), the "id" and "range" contain the same information. Now, each "value" property contains the value of "id" variable at a point in time during the execution of the code. Furthermore, the values in the array are sorted by execution time in ascending order.
 
 #####4.X More to come based on feedback
 #Trace Service Execution Flow 
