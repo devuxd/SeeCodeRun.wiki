@@ -50,7 +50,7 @@ The trace helper (payload.data), offers the following methods:
     let values = traceHelper.getValues();
 ```
 
-Their format is as follows:
+Their formats are as follows:
 #####getVariables()
 After execution, each variable definition is logged in the following structure:
 ```javascript
