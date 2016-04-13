@@ -31,7 +31,7 @@ npm update jspm
 jspm registry config github
 jspm install -y
 ```
-#### When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step.
+#### When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step. When you paste the token, the shell will not show any input entered, that is fine. Make sure you test the configuration.
 
 ## Run SeeCodeRun
 ```shell
