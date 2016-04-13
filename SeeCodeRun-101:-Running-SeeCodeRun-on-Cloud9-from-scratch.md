@@ -1,6 +1,6 @@
 ####We already have a readme file. This one includes more details and troubleshooting for Cloud9 development.
 # Setup a Cloud9 workspace
-1. Log in with your Github account.
+1. Log in with your Github(or other valid) credentials.
 2. Create a workspace from [our repository](https://github.com/tlatoza/SeeCodeRun.git).
 
 #### If you created from a branch and not the master, you will get an RSA passphrase prompt when running git pull/push.
@@ -48,6 +48,9 @@ After running "gulp watch", wait till you see in the log information the "Local"
 ```
 Click/tap on the link to get a pop-up menu. Then select open and voila!
 
+####Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
+###Important: If you get stuck in loading SeeCodeRun, inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
+
 #Sharing
 On the top right corner, there is a share button-ish, right between the CPU monitor and the Settings gear icon.
 Add GitHub usernames and the will be abe to see your workspace live. Set your sharing configurations wisely.
@@ -55,7 +58,6 @@ Add GitHub usernames and the will be abe to see your workspace live. Set your sh
 ## What are others looking at?
 When other users are working in your workspace, they will be added to the side of your user icon. That will be to the left side of the CPU monitor. If you click on a user's icon, the option "go to active file" will be available. This will switch your active tab to the file that the other user is watching. Once there, you can look for her/his cursor too. Remember that code edition and cursors are color coded.
 
-####Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
-###Important: If you get stuck in loading SeeCodeRun, inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
+
 
 #Have Fun =]
