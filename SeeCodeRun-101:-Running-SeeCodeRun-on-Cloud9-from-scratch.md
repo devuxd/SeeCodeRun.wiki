@@ -37,6 +37,24 @@ jspm install -y
 ```shell
 gulp watch
 ```
+After running "gulp watch", wait till you see in the log information the "Local" link: 
+```shell
+ Access URLs:
+ ----------------------------
+ Local: http://localhost:8082
+ ----------------------------
+    UI: http://localhost:3001
+ ----------------------------
+```
+Click/tap on the link to get a pop-up menu. Then select open and voila!
+
+#Sharing
+On the top right corner, there is a share button-ish, right between the CPU monitor and the Settings gear icon.
+Add GitHub usernames and the will be abe to see your workspace live. Set your sharing configurations wisely.
+
+## What are others looking at?
+When other users are working in your workspace, they will be added to the side of your user icon. That will be to the left side of the CPU monitor. If you click on a user's icon, the option "go to active file" will be available. This will switch your active tab to the file that the other user is watching. Once there, you can look for her/his cursor too. Remember that code edition and cursors are color coded.
+
 ####Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
 ###Important: If you get stuck in loading SeeCodeRun, inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
 
