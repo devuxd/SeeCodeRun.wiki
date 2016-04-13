@@ -49,7 +49,7 @@ After running "gulp watch", wait till you see in the log information the "Local"
 Click/tap on the link to get a pop-up menu. Then select open and voila!
 
 ####Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
-###Important: If you get stuck in loading SeeCodeRun, inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
+###Important: If you get stuck while loading SeeCodeRun (the load icon perpetuates or the page is blnk), inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
 
 #Sharing
 On the top right corner, there is a share button-ish, right between the CPU monitor and the Settings gear icon.
