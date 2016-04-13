@@ -12,6 +12,7 @@ Fix it with:
 This will set the master properly.
 
 # Configure the workspace's machine
+Cloud9 will create a new virtual machine to host your workspace. This means that you will need to install and configure apps and libraries so your project runs properly. 
 ## Give jspm access
 1. Go to your GitHub account.
 2. Go to Personal Settings >> Personal Access Tokens >> Generate new Token.
