@@ -95,21 +95,5 @@ Normally, you will expect an output like the one above. However, long code or pr
 ## trace-helper.js class
 
 #### ===== Public Method(s) =====================================
-##### 2. getLineValues(Integer lineNumber, Map valueTable): Array
-- Usage: get all the values of the "lineNumber" stored in an array
-- Parameter Information: none.
-- Function Dependencies: getValues(Map esprimaRange, Map valueTable): Array
-- Class Dependencies: none.
-
-##### 3. getValues(Map esprimaRange, Map valueTable): Array
-- Usage: get all the values within the "esprimaRange" stored in an array
-- Parameter Information: none.
-- Function Dependencies: none.
-- Class Dependencies: none.
-
-##### 4. getValuesWithType(Map esprimaRange, Map valueTable): Map
-- Usage: get all the values with the type within the "esprimaRange" stored in a map
-- Parameter Information: none.
-- Function Dependencies: none.
-- Class Dependencies: none.
+#####Updated version coming soon...
 
