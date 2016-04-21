@@ -24,7 +24,7 @@ let aceUtils = new AceUtils();
 I would suggest to instantiate it in your class constructor and keep it as an attribute of your class.
 ####Note: Inject our utils as singleton would be awesome.
 
-#Text Highlighting
+#Adding Text Highlighting
 You will need an instance of Ace Utils, a collection of elements with range property and if desired, a CSS style for customization of your markers.
 
 ##Get an Ace Marker Manager
@@ -83,7 +83,9 @@ aceMarkerManager.inFront= false;
 ```
 If false like the previous snippet, it will put your highlight behind the text.
 
-#Adding gutter decorations
+#Adding Tooltips[Documentation in progress]
+
+#Adding gutter decorations[Documentation in progress]
 Ace uses default gutter decorations that show text only: annotations. They could be for errors, warnings, and info. A common issue is to decide if annotations are enough for your cases. The rule of the thumb is: do you want to show Ace annotations with yours or more that text is to be shown? if so use decorations, otherwise use annotations.
 
 Annotations are not be extended( based on the Gutter code). You can add decorations to change the CSS class of the gutter cell and override the gutter renderer to add custom text. Any other visual widget must be added from scratch. Obtaining configuration values from the gutter will help you shape your widgets accordingly.
