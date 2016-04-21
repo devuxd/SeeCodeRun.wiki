@@ -1,13 +1,87 @@
-ACE utils class provides service for showing:
+ACE utils class provides visualizations for:
 
-*    A number in the gutter and hovering over value [Ace's gutter decorations] 
+*    Text highlighting of expressions within given ranges [Ace's markers]
 
-*    A popup when hovering an expression with the value gathered from  a trace of TraceService [Ace's markers] 
+*    A popup when hovering over expressions within given ranges showing their matching values [Tooltips] 
 
-#####Note: To be used in Pastebin.
+*    Text and style in the gutter and actions when hovering over them [Ace's gutter decorations] 
+ 
+# Getting AceUtils
+The first step is to get the library in your class.
 
+## Import the library
+Add the following import at the top of your code:
+
+```javascript
+import {AceUtils} from '../utils/ace-utils';
+```
+Remember that the path when importing is relative. 
+
+## Instantiate
+```javascript
+let aceUtils = new AceUtils();
+```
+I would suggest to instantiate it in your class constructor and keep it as an attribute of your class.
+####Note: Inject as singleton will be awesome.
+
+#Text Highlighting
+You will need an instance of Ace Utils, a collection of elements with range property and if desired, a CSS style for customization of your markers.
+
+##Get an Ace Marker Manager
+It requires an Ace editor.
+```javascript
+let aceMarkerManager = aceUtils.makeAceMarkerManager(aceEditor);;
+```
+## Make sure your items have a range property
+Ace Utils needs that the elements of your collection (e.g. an array) have the range property:
+```javascript
+let element1Range = {start: {row: 0, column:0}, end: {row: 0, column:10}};
+let elementsWithRangeProperty = [{elementProperty: "a property of element 1", range: }];
+```
+First, "element1Range" uses Ace's range format( Trace Service results use the same format). This the only attribute "updateAceMarkers" will read from your array, "elementsWithRangeProperty" in this case.
+
+## highlight!
+Once you get the manager, you can call the markers update method:
+
+```javascript
+aceUtils.updateAceMarkers(aceMarkerManager, elementsWithRangeProperty);
+```
+
+####Warning: Be sure that you are not accessing the DOM when you make such call. It will alter your page "silently". Please analyze Trace Search, I added a timeout to avoid such problem.
+
+## Customize your text highlighting
+
+###Create your own style
+This is the default style for the marker renderer:
+```css
+ .ace-chrome .ace_marker-layer .expression-range {
+   position: absolute;
+   background: rgb(250, 250, 155);
+   border: 1px solid rgb(200, 200, 150);
+ }
+```
+If you want to create your own, just remember to keep the tag ".ace_marker-layer" (Ace will force this match) and the position to be absolute.
+
+###Update the manager
+```javascript
+aceMarkerManager.markerRenderer = "expression-range";
+``` 
+In this case, "expression-range" should be replaced with your style tag.
+
+You can also choose to highlight the range text or the full line:
+
+```javascript
+aceMarkerManager.markerType= "text";
+```
+The previous case is for text, use "fullLine" to highlight the whole line (you knew that =]). 
+
+Finally, you can decide if you want the highlight in front or in the back of the text:
+```javascript
+aceMarkerManager.inFront= false;
+```
+If false like the previous snippet, it will put your highlight behind the text.
 #Adding gutter decorations
-Ace uses default gutter decorations that show text only: annotations. They could be for errors, warnings and info. A common issue is to decide if annotations are enough for your cases. The rule of the thumb is: do you want to show Ace annotations with yours or more that text is to be shown? if so use decorations, otherwise use annotations.
+Ace uses default gutter decorations that show text only: annotations. They could be for errors, warnings, and info. A common issue is to decide if annotations are enough for your cases. The rule of the thumb is: do you want to show Ace annotations with yours or more that text is to be shown? if so use decorations, otherwise use annotations.
 
 Annotations are not be extended( based on the Gutter code). You can add decorations to change the CSS class of the gutter cell and override the gutter renderer to add custom text. Any other visual widget must be added from scratch. Obtaining configuration values from the gutter will help you shape your widgets accordingly.
  
