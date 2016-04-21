@@ -6,7 +6,7 @@ ACE utils class provides visualizations for:
 
 *    Text and style in the gutter and actions when hovering over them [Ace's gutter decorations] 
  
-# Getting AceUtils
+# Getting Ace Utils
 The first step is to get the library in your class.
 
 ## Import the library
@@ -22,23 +22,23 @@ Remember that the path when importing is relative.
 let aceUtils = new AceUtils();
 ```
 I would suggest to instantiate it in your class constructor and keep it as an attribute of your class.
-####Note: Inject as singleton will be awesome.
+####Note: Inject our utils as singleton would be awesome.
 
 #Text Highlighting
 You will need an instance of Ace Utils, a collection of elements with range property and if desired, a CSS style for customization of your markers.
 
 ##Get an Ace Marker Manager
-It requires an Ace editor.
+It requires an Ace editor to work.
 ```javascript
-let aceMarkerManager = aceUtils.makeAceMarkerManager(aceEditor);;
+let aceMarkerManager = aceUtils.makeAceMarkerManager(aceEditor);
 ```
 ## Make sure your items have a range property
-Ace Utils needs that the elements of your collection (e.g. an array) have the range property:
+Ace Utils needs that the elements of your collection (e.g. an array) have range properties:
 ```javascript
 let element1Range = {start: {row: 0, column:0}, end: {row: 0, column:10}};
-let elementsWithRangeProperty = [{elementProperty: "a property of element 1", range: }];
+let elementsWithRangeProperty = [{elementProperty: "a property of element 1", range: element1Range }];
 ```
-First, "element1Range" uses Ace's range format( Trace Service results use the same format). This the only attribute "updateAceMarkers" will read from your array, "elementsWithRangeProperty" in this case.
+First, "element1Range" uses Ace's range format(Trace Service results use the same format). This the only attribute "updateAceMarkers" will read from your array ("elementsWithRangeProperty" in this case). If an element that does not have a range, it will be ignored and the highlighting will continue. 
 
 ## highlight!
 Once you get the manager, you can call the markers update method:
@@ -60,7 +60,7 @@ This is the default style for the marker renderer:
    border: 1px solid rgb(200, 200, 150);
  }
 ```
-If you want to create your own, just remember to keep the tag ".ace_marker-layer" (Ace will force this match) and the position to be absolute.
+If you want to create your own, just remember to keep the tag ".ace_marker-layer" (Ace will enforce this match), and the position to be absolute.
 
 ###Update the manager
 ```javascript
@@ -68,7 +68,7 @@ aceMarkerManager.markerRenderer = "expression-range";
 ``` 
 In this case, "expression-range" should be replaced with your style tag.
 
-You can also choose to highlight the range text or the full line:
+You can also choose to highlight the text in the range or the whole line:
 
 ```javascript
 aceMarkerManager.markerType= "text";
@@ -80,6 +80,7 @@ Finally, you can decide if you want the highlight in front or in the back of the
 aceMarkerManager.inFront= false;
 ```
 If false like the previous snippet, it will put your highlight behind the text.
+
 #Adding gutter decorations
 Ace uses default gutter decorations that show text only: annotations. They could be for errors, warnings, and info. A common issue is to decide if annotations are enough for your cases. The rule of the thumb is: do you want to show Ace annotations with yours or more that text is to be shown? if so use decorations, otherwise use annotations.
 
