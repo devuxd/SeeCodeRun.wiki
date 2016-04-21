@@ -40,7 +40,7 @@ let elementsWithRangeProperty = [{elementProperty: "a property of element 1", ra
 ```
 First, "element1Range" uses Ace's range format(Trace Service results use the same format). This the only attribute "updateAceMarkers" will read from your array ("elementsWithRangeProperty" in this case). If an element that does not have a range, it will be ignored and the highlighting will continue. 
 
-## highlight!
+## Highlight!
 Once you get the manager, you can call the markers update method:
 
 ```javascript
@@ -60,13 +60,13 @@ This is the default style for the marker renderer:
    border: 1px solid rgb(200, 200, 150);
  }
 ```
-If you want to create your own, just remember to keep the tag ".ace_marker-layer" (Ace will enforce this match), and the position to be absolute.
+If you want to create your own tyle, use this one as a template. Remember to keep the tag ".ace_marker-layer" (Ace will enforce this match), and the position to be absolute.
 
 ###Update the manager
 ```javascript
 aceMarkerManager.markerRenderer = "expression-range";
 ``` 
-In this case, "expression-range" should be replaced with your style tag.
+In this case, "expression-range" should be replaced with your style tag. Ace allows to send a renderer function, that is the reason for the name. When a string is sent, it will match for CSS style instead.
 
 You can also choose to highlight the text in the range or the whole line:
 
@@ -87,8 +87,9 @@ Ace uses default gutter decorations that show text only: annotations. They could
 Annotations are not be extended( based on the Gutter code). You can add decorations to change the CSS class of the gutter cell and override the gutter renderer to add custom text. Any other visual widget must be added from scratch. Obtaining configuration values from the gutter will help you shape your widgets accordingly.
  
 To add custom decorations we need a CSS class and the row where we want to add it. As a collection, your decorations should be removed in proper system events such document or gutter changes.
+
 ## Defining your class
-The default class for this API is: , please take a look and customize it. You can also send yours.
+please take a look and customize it. You can also send yours.
 ## Adding decorations
 
 ## Removing decorations  
