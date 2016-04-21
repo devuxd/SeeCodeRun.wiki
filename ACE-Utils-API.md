@@ -35,8 +35,10 @@ let aceMarkerManager = aceUtils.makeAceMarkerManager(aceEditor);
 ## Make sure your items have a range property
 Ace Utils needs that the elements of your collection (e.g. an array) have range properties:
 ```javascript
-let element1Range = {start: {row: 0, column:0}, end: {row: 0, column:10}};
-let elementsWithRangeProperty = [{elementProperty: "a property of element 1", range: element1Range }];
+let element1Range =
+ {start: {row: 0, column:0}, end: {row: 0, column:10}};
+let elementsWithRangeProperty =
+ [{elementProperty: "a property of element 1", range: element1Range }];
 ```
 First, "element1Range" uses Ace's range format(Trace Service results use the same format). This the only attribute "updateAceMarkers" will read from your array ("elementsWithRangeProperty" in this case). If an element that does not have a range, it will be ignored and the highlighting will continue. 
 
