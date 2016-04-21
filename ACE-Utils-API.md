@@ -28,8 +28,9 @@ I would suggest to instantiate it in your class constructor and keep it as an at
 You will need an instance of Ace Utils, a collection of elements with range property and if desired, a CSS style for customization of your markers.
 
 ##Get an Ace Marker Manager
-It requires an Ace editor to work.
+It requires an Ace editor to work, if your class already have one, use that one instead.
 ```javascript
+let aceEditor= ace.edit('aceJsEditorDiv'); // example
 let aceMarkerManager = aceUtils.makeAceMarkerManager(aceEditor);
 ```
 ## Make sure your items have a range property
