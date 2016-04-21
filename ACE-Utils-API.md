@@ -49,6 +49,7 @@ Once you get the manager, you can call the markers update method:
 ```javascript
 aceUtils.updateAceMarkers(aceMarkerManager, elementsWithRangeProperty);
 ```
+###Note. updateAceMarkers method will remove your previous markers before adding the new ones. Make sure your logic is compatible with this behavior.
 
 ####Warning: Be sure that you are not accessing the DOM when you make such call. It will alter your page "silently". Please analyze Trace Search, I added a timeout to avoid such problem.
 
@@ -86,10 +87,14 @@ If false like the previous snippet, it will put your highlight behind the text.
 ###Where do I see text highlighting being used?
 Check our [trace search component](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/src/searchTab/trace-search.js).
 
-[Play with it](http://jsfiddle.net/luminaxster/mtyzug1u/).
+You can [try this style jsfiddle](http://jsfiddle.net/luminaxster/mtyzug1u/).
+
+### What if I want to have different highlighters?
+Of course you can. Create an Ace marker manager per each set of elements you want to highlight. Remember to define different CSS styles for each of them as well.
 
 ###More info?
 Ace's [API](https://ace.c9.io/#nav=api&api=edit_session).
+
 Ace's [Google group](https://groups.google.com/forum/#!searchin/ace-discuss/marker/ace-discuss/joAFrXwWLX8/3ebiO5GmK2cJ).
 
 #[Documentation in progress -->]
