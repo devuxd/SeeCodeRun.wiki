@@ -83,10 +83,19 @@ Finally, you can decide if you want the highlight in front or in the back of the
 aceMarkerManager.inFront= false;
 ```
 If false like the previous snippet, it will put your highlight behind the text.
+###Where do I see text highlighting being used?
+Check our [trace search component](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/src/searchTab/trace-search.js).
 
-#Adding Tooltips[Documentation in progress]
+[Play with it](http://jsfiddle.net/luminaxster/mtyzug1u/).
 
-#Adding gutter decorations[Documentation in progress]
+###More info?
+Ace's [API](https://ace.c9.io/#nav=api&api=edit_session).
+Ace's [Google group](https://groups.google.com/forum/#!searchin/ace-discuss/marker/ace-discuss/joAFrXwWLX8/3ebiO5GmK2cJ).
+
+#[Documentation in progress -->]
+#Adding Tooltips
+
+#Adding gutter decorations
 Ace uses default gutter decorations that show text only: annotations. They could be for errors, warnings, and info. A common issue is to decide if annotations are enough for your cases. The rule of the thumb is: do you want to show Ace annotations with yours or more that text is to be shown? if so use decorations, otherwise use annotations.
 
 Annotations are not be extended( based on the Gutter code). You can add decorations to change the CSS class of the gutter cell and override the gutter renderer to add custom text. Any other visual widget must be added from scratch. Obtaining configuration values from the gutter will help you shape your widgets accordingly.
