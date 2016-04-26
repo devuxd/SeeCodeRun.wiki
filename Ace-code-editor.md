@@ -32,7 +32,7 @@ You can learn more about it [here](https://ace.c9.io/#api=&nav=about). For more 
         editor.getSession().setMode("ace/mode/javascript");
     </script>
 
-## How do I add markers (e.g. breakpoints) to the gutter?
+## How do I add decorations (e.g. breakpoints) to the gutter?
 For custom items in the gutter use editor's method [addGutterDecoration\(Number row, String className\)](https://ace.c9.io/#Editor.setSelectionStyle=&nav=api&api=edit_session). This example uses the built-in breakpoint logic. 
 Capture the mouse down event in the editor, resolve the line and add or remove the breakpoint:
 
