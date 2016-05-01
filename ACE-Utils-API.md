@@ -22,7 +22,23 @@ Remember that the path when importing is relative.
 let aceUtils = new AceUtils();
 ```
 I would suggest to instantiate it in your class constructor and keep it as an attribute of your class.
-####Note: Inject our utils as singleton would be awesome.
+
+#Ace Utils Data Model and Trace Service Traces
+Ace Utils uses a general data structure with ranges as data model. Trace Service provides data structures that satisfy such model, the traces. For operations in the trace, check Trace Helper.
+
+A way to use Ace Utils is when iterating over a trace:
+```javascript
+for(let key in trace){
+	if(trace.hasOwnProperty(key)){
+		let element = trace[element];
+		if(element.range){
+// your operations
+		}
+	}
+	
+}
+```
+A method like isPositioninRange() offers Ace's format for a given position and resolves if a trace element has matching range.
 
 #Adding Text Highlighting
 You will need an instance of Ace Utils, a collection of elements with range property and if desired, a CSS style for customization of your markers.
