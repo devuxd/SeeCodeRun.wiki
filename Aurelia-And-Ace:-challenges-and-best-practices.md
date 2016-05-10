@@ -6,8 +6,16 @@ Providing developers with new programming experiences includes sharing and build
 We will explore how we can use a versatile code editor, Ace, and integrate it into a flexible and robust JavaScript client framework, Aurelia,  to provide new information to developers about their code . Based on a previous blog for using Ace, I will explain how to use and extend advanced features such tooltips, code highlights, and gutter widgets. Then we will explore Aurelia, specifically its MVVC architecture and how these overlays can be integrated into an app following its guidelines. 
 
 As a result, I will show you how to associate Ace events to Aurelia's event system. Then, how to add your information as overlays to the editor within an Aurelia app. Also, I will elaborate on how to avoid common problems when putting Ace and Aurelia together.
+
 #Background
-#Document Object Model 
+Mastering current JavaScript(JS) technologies require significant amounts of time. In the long term, learning frameworks allow developers to build robust solutions. However, the learning curve and programming lore of these solutions propose a considerable challenge to most developers, including me =].
+
+So, to mitigate this cumbersome challenge, let's start with what JS means and how its libraries work.
+ 
+##Document Object Model(DOM)
+ We should start with the founding abstraction a web page, the DOM. A browser will constitute a DOM a mean to interact with its components. Browsers such as Chrome, Firefox, and others, provide their implementations of the DOM, normally following an JavaScript/ ECMAScript [ESx standard](https://en.wikipedia.org/wiki/ECMAScript).
+
+These different implementations are the source for browser conflicts. That is, what works on Chrome is not guaranteed to work in Firefox unless both browser versions meet the same ES standard.
 ##Aurelia
 ### MVVC
 ####View Controller
