@@ -45,8 +45,9 @@ Now, let's use the view-model in the view:
 <template bindable = "aViewModel" >
 <div value.bind="aViewModel.aValue"></div>
 </template>
-As mentioned before, Aurelia provide control to bind a view-model and the view: value.bind will assign aValue attribute from the ViewModel object to this div, any changes in the view-model will be reflected in the view.
 ```
+As mentioned before, Aurelia provide control to bind a view-model and the view: value.bind will assign aValue attribute from the ViewModel object to this div, any changes in the view-model will be reflected in the view.
+
 Finally in our index.html (or the defined root of the app) we bind our view to its view-model.
 ```html
 <require from="./a-view.html"></require>
