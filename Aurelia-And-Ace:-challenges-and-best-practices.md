@@ -9,6 +9,31 @@ As a result, I will show you how to associate Ace events to Aurelia's event syst
 #Background
 #Document Object Model 
 ##Aurelia
+### MVVC
+####View Controller
+
+
+
+Aurelia serves as a framework that controls the lifecycle of your components. Once the application root have been set 
+####Model View
+
+### App Lifecycle
+By default, Aurelia will resolve the index.js file in the root of the src folder. Normally, the index will load the app configuration(app.js), which will map the root component to start building the app.
+
+Aurelia will resolve all .css files, then all .js files and finally all .html files.
+#### By default, Gulp(the project manager used by Aurelia) is strict with the type of file is included to compile, deploy or bundle the app. A common issue is to name a file x.htm, in the configuration of gulp, only .html files are to be processed, therefore, when running the app x.htm will not be visible. Either change the configuration or use valid file types.
+
+### Component Lifecycle
+The following sequence will be followed per each Aurelia component:
+component.css
+component.js
+      constructor()
+      activate()
+      attached()
+      bind()
+      unbind()
+      detached()
+component.html
 ##Ace
 #The DOM access problem: A silent race condition
 Every functionality that we provide to a page boils down to modifications to the document we are interacting, from layouts to style to embedded videos. These modifications must happen in a desirable sequence, otherwise, we will obtain undesirable and mostly silent failures in our pages. A race condition is when an object performs more than one operation at the time in an environment where only one can be done at a time, resulting in the operations being performed correctly or not, or even not to performed completely.
