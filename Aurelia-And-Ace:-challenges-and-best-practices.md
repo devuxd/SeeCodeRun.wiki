@@ -22,25 +22,37 @@ The most critical fact that we need to acknowledge to start working with librari
 
 We will discuss how to work with Aurelia and Ace. Both artifacts interact with the DOM on their on terms, but learning how their lifecycles are will help us avoiding the aforementioned write-only issue.
 ##Aurelia
-This robust client framework offers a component-based development with a proper app manager for compilation, testing and deployment, Gulp.
+This robust client framework offers a component-based development with a proper app manager for compilation, debugging, and deployment, Gulp.
 ### MVVC
 We need two artifacts to build our components in Aurelia, an html file fro the view, and a js file for the view model. The controller logic is provided by Aurelia.
 ####View Controller
 ```javascript
 export class ViewModel{
-
+  constructor(){
+    this.aValue = "Hello, world!";
+   }
+   attached(){
+    // Do DOM manipulation here
+   }
 }
 ```
+In the previous snippet, we have defined the class to be bound in the view, it will be resolved as "viewModel". the attached method is critical to avoid components blocking each other.
 
-
-Aurelia serves as a framework that controls the lifecycle of your components. Once the application root have been set 
+Aurelia serves as a framework that controls the lifecycle of your components. Once the application root has been set 
 ####Model View
-
+Now, let's use the view-model in the view:
 ```html
-<template >
+<template bindable = "aViewModel" >
+<div value.bind="aViewModel.aValue"></div>
 </template>
+As mentioned before, Aurelia provide control to bind a view-model and the view: value.bind will assign aValue attribute from the ViewModel object to this div, any changes in the view-model will be reflected in the view.
 ```
-
+Finally in our index.html (or the defined root of the app) we bind our view to its view-model.
+```html
+<require from="./a-view.html"></require>
+<a-view aViewModel.bind = "viewModel" ></a-view>
+```
+With this snippet, we bound the view-model that satisfies the ViewModel requirements and we can run the app. Many view-models can satisfy others. This allows high reuse of the components.
 ### App Lifecycle
 By default, Aurelia will resolve the index.js file in the root of the src folder. Normally, the index will load the app configuration(app.js), which will map the root component to start building the app.
 
@@ -58,6 +70,8 @@ component.js
       unbind()
       detached()
 component.html
+
+This is a key feature that will let us know why Jquery-UI has problems with the default Aurelia component lifecycle.
 ##Ace
 #The DOM access problem: A silent race condition
 Every functionality that we provide to a page boils down to modifications to the document we are interacting, from layouts to style to embedded videos. These modifications must happen in a desirable sequence, otherwise, we will obtain undesirable and mostly silent failures in our pages. A race condition is when an object performs more than one operation at the time in an environment where only one can be done at a time, resulting in the operations being performed correctly or not, or even not to performed completely.
