@@ -13,9 +13,13 @@ Mastering current JavaScript(JS) technologies require significant amounts of tim
 So, to mitigate this cumbersome challenge, let's start with what JS means and how its libraries work.
  
 ##Document Object Model(DOM)
- We should start with the founding abstraction a web page, the DOM. A browser will constitute a DOM a mean to interact with its components. Browsers such as Chrome, Firefox, and others, provide their implementations of the DOM, normally following an JavaScript/ ECMAScript [ESx standard](https://en.wikipedia.org/wiki/ECMAScript).
+ We should start with the founding abstraction that constitutes a web page, the DOM. A browser uses a DOM as a mean to interact with its components and offer an interface to others, an API. Browsers such as Chrome, Firefox, and others, provide their implementations of the DOM, normally following a JavaScript/ ECMAScript [ESx standard](https://en.wikipedia.org/wiki/ECMAScript).
 
-These different implementations are the source for browser conflicts. That is, what works on Chrome is not guaranteed to work in Firefox unless both browser versions meet the same ES standard.
+These different implementations are the source for browser conflicts. That is, what works on Chrome is not guaranteed to work in Firefox unless both browser versions meet the same ES standard. This is the first incompatible assumption that we make when deploying our web apps.
+
+Once we know what "ESx" standard our target browser is compatible with, then we must check that the libraries we want to use are too. Failing to do so, will generate adverse results and take significant amounts of time to figure it out.
+
+The most critical fact that we need to start working with libraries is understanding how they access the DOM. When a library or any script attempts to write the DOM, two things will happen: (1) If the DOM was not in write-only mode, then it will start this mode, allowing only the script to modify it; and (2) if the DOM is write-only mode, the script attempt will be discarded. This contract must be acknowledged by developers, otherwise, assumptions that the write attempts are queued will result in incorrect app behavior. Furthermore, these discarded writing attempts are silent to the debugger unless sophisticated analysis are involved. 
 ##Aurelia
 ### MVVC
 ####View Controller
