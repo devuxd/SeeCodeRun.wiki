@@ -17,5 +17,10 @@ When using libraries in JavaScript, one way or another, the use of a functionali
 ##Why so silent?!
 As an amateur in JS, parameters by value-copy and asynchronous call handling are somehow new. Yet, one of the most time-consuming activities is to debug when a part of the code is not  being executed where it should, no errors, no exceptions, just a non-running code situation. It happens to be that JS will provide write-only access to the first element asks for it, any other writes happening during this lock will be discarded, silently
 
+#The mysterious case of jquery-ui
+Our chat uses jquery-ui, but randomly the library seems not to load before we need it. I have tried delaying the attached for some seconds, importing the library globally and locally, specifying the methods to be used when importing. 
+The problem is related to the order in which components are assembled and that document.ready is not sync with Aurelia's loading mechanisms.
+####Image fro
+
 #References
 Perceived Web Performance – What is Blocking the DOM? [1](https://www.keycdn.com/blog/blocking-the-dom/)
