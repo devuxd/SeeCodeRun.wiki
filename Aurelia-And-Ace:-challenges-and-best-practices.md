@@ -1,4 +1,3 @@
-####available
 ####Previous blog at https://wordpress.com/post/masonwebdev.wordpress.com/5
 #Introduction
 Providing developers with new programming experiences includes sharing and building code online. These experiences come with challenges for the developers of such solutions, from choosing a framework to the best libraries to integrating them as a compiling solution. We have seen platforms for cloud-based development such the IDE Cloud9, or for code sharing like JSFiddle. Yet, the documentation for creating new web-based programming experiences is scarce.
@@ -19,15 +18,28 @@ These different implementations are the source for browser conflicts. That is, w
 
 Once we know what "ESx" standard our target browser is compatible with, then we must check that the libraries we want to use are too. Failing to do so, will generate adverse results and take significant amounts of time to figure it out.
 
-The most critical fact that we need to start working with libraries is understanding how they access the DOM. When a library or any script attempts to write the DOM, two things will happen: (1) If the DOM was not in write-only mode, then it will start this mode, allowing only the script to modify it; and (2) if the DOM is write-only mode, the script attempt will be discarded. This contract must be acknowledged by developers, otherwise, assumptions that the write attempts are queued will result in incorrect app behavior. Furthermore, these discarded writing attempts are silent to the debugger unless sophisticated analysis are involved. 
-##Aurelia
-### MVVC
-####View Controller
+The most critical fact that we need to acknowledge to start working with libraries is how and when they access the DOM. When a library or any script attempts to write the DOM, two things will happen: (1) If the DOM was not in write-only mode, then it will start this mode, allowing only the script to modify it; and (2) if the DOM is write-only mode, the script attempt will be discarded. This contract must be acknowledged by us, developers; otherwise, assumptions such as these writing attempts being queued and written afterward, later on, will result in incorrect app behavior. Furthermore, these discarded writing attempts are handled silently to debuggers and unless a sophisticated analysis is involved, they require plenty of time to be found. 
 
+We will discuss how to work with Aurelia and Ace. Both artifacts interact with the DOM on their on terms, but learning how their lifecycles are will help us avoiding the aforementioned write-only issue.
+##Aurelia
+This robust client framework offers a component-based development with a proper app manager for compilation, testing and deployment, Gulp.
+### MVVC
+We need two artifacts to build our components in Aurelia, an html file fro the view, and a js file for the view model. The controller logic is provided by Aurelia.
+####View Controller
+```javascript
+export class ViewModel{
+
+}
+```
 
 
 Aurelia serves as a framework that controls the lifecycle of your components. Once the application root have been set 
 ####Model View
+
+```html
+<template >
+</template>
+```
 
 ### App Lifecycle
 By default, Aurelia will resolve the index.js file in the root of the src folder. Normally, the index will load the app configuration(app.js), which will map the root component to start building the app.
