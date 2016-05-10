@@ -77,7 +77,7 @@ This is a key feature that will let us know why Jquery-UI has problems with the 
 In a previous blog, I showed how this robust code editor could be used and extended. I will focus on using Ace events and mapped them to Aurelia events. Once we understand that they are both event-driven, we will be able to keep their concerns separate and maintain cleaner code. 
 
 #Aurelia and Ace
-
+Please visit the [Ace Utils wiki](https://github.com/tlatoza/SeeCodeRun/wiki/ACE-Utils-API) for details. We will discuss now the inherit problem of using them together.
 
 #The DOM access problem: A silent race condition
 Every functionality that we provide to a page boils down to modifications to the document we are interacting, from layouts to style to embedded videos. These modifications must happen in a desirable sequence, otherwise, we will obtain undesirable and mostly silent failures in our pages. A race condition is when an object performs more than one operation at the time in an environment where only one can be done at a time, resulting in the operations being performed correctly or not, or even not to performed completely.
