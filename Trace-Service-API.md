@@ -1,7 +1,7 @@
 #Quick guide
 ## Getting Trace Data: Get a TraceHelper
 To obtain the current data of the trace service, you should subscribe to the "traceChanged" event and its payload.data will contain the most recent TraceHelper. More details in the following sequence diagram:
- ![Trace Helper Sequence Diagram](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Helper%20in%20Aurelia%20sequence-diagram.png)
+ ![Trace Helper Sequence Diagram](https://github.com/tlatoza/SeeCodeRun/blob/master/docs/traceService/Trace%20Helper%20in%20Aurelia%20sequence-diagram.png)
 
 Once you obtain the trace helper, you can get the data formatted in different forms. More details below.
 ####Note: isValid() method will be available after sprint #5.
@@ -85,7 +85,7 @@ the client sends the source code text as input (we will discuss other parameters
 
 Normally, you will expect an output like the one above. However, long code or problems such as infinite loops/recursion and runtime errors could happen, so we can keep your inform of what is going on. These are the events the service handles:
 
-![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/TraceService%20FSM%20Aurelia.png)
+![TraceService FSM](https://github.com/tlatoza/SeeCodeRun/blob/master/docs/traceService/TraceService%20FSM%20Aurelia.png)
 
 
 
