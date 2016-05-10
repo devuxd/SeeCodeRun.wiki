@@ -1,0 +1,21 @@
+####available
+####Previous blog at https://wordpress.com/post/masonwebdev.wordpress.com/5
+#Introduction
+Providing developers with new programming experiences includes sharing and building code online. These experiences come with challenges for the developers of such solutions, from choosing a framework to the best libraries to integrating them as a compiling solution. We have seen platforms for cloud-based development such the IDE Cloud9, or for code sharing like JSFiddle. Yet, the documentation for creating new web-based programming experiences is scarce.
+
+We will explore how we can use a versatile code editor, Ace, and integrate it into a flexible and robust JavaScript client framework, Aurelia,  to provide new information to developers about their code . Based on a previous blog for using Ace, I will explain how to use and extend advanced features such tooltips, code highlights, and gutter widgets. Then we will explore Aurelia, specifically its MVVC architecture and how these overlays can be integrated into an app following its guidelines. 
+
+As a result, I will show you how to associate Ace events to Aurelia's event system. Then, how to add your information as overlays to the editor within an Aurelia app. Also, I will elaborate on how to avoid common problems when putting Ace and Aurelia together.
+#Background
+#Document Object Model 
+##Aurelia
+##Ace
+#The DOM access problem: A silent race condition
+Every functionality that we provide to a page boils down to modifications to the document we are interacting, from layouts to style to embedded videos. These modifications must happen in a desirable sequence, otherwise, we will obtain undesirable and mostly silent failures in our pages. A race condition is when an object performs more than one operation at the time in an environment where only one can be done at a time, resulting in the operations being performed correctly or not, or even not to performed completely.
+
+When using libraries in JavaScript, one way or another, the use of a functionality will access the DOM, 
+##Why so silent?!
+As an amateur in JS, parameters by value-copy and asynchronous call handling are somehow new. Yet, one of the most time-consuming activities is to debug when a part of the code is not  being executed where it should, no errors, no exceptions, just a non-running code situation. It happens to be that JS will provide write-only access to the first element asks for it, any other writes happening during this lock will be discarded, silently
+
+#References
+Perceived Web Performance – What is Blocking the DOM? [1](https://www.keycdn.com/blog/blocking-the-dom/)
