@@ -79,7 +79,7 @@ Similar to getVariables(), the "id" and "range" contain the same information. No
 #####4.X More to come based on feedback
 #Trace Service Execution Flow 
 This is the whole picture of how Trace Service works:
-![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/ExecutionTraceSprint5/docs/traceService/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
+![Aurelia usage sequence UML](https://github.com/tlatoza/SeeCodeRun/blob/master/docs/traceService/Trace%20Execution%20in%20Aurelia%20sequence-diagram.png)
 
 the client sends the source code text as input (we will discuss other parameters later). Then, the service will add log calls to that code and run it. Once it ends it will return the results. In the snippet, when the source code changes, the method publishes the event "traceChanged" with the trace output as payload.
 
