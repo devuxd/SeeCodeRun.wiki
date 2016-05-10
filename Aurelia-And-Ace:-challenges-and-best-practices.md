@@ -76,7 +76,8 @@ This is a key feature that will let us know why Jquery-UI has problems with the 
 ##Ace
 In a previous blog, I showed how this robust code editor could be used and extended. I will focus on using Ace events and mapped them to Aurelia events. Once we understand that they are both event-driven, we will be able to keep their concerns separate and maintain cleaner code. 
 
-For that
+#Aurelia and Ace
+
 
 #The DOM access problem: A silent race condition
 Every functionality that we provide to a page boils down to modifications to the document we are interacting, from layouts to style to embedded videos. These modifications must happen in a desirable sequence, otherwise, we will obtain undesirable and mostly silent failures in our pages. A race condition is when an object performs more than one operation at the time in an environment where only one can be done at a time, resulting in the operations being performed correctly or not, or even not to performed completely.
@@ -85,11 +86,16 @@ When using libraries in JavaScript, one way or another, the use of a functionali
 ##Why so silent?!
 As an amateur in JS, parameters by value-copy and asynchronous call handling are somehow new. Yet, one of the most time-consuming activities is to debug when a part of the code is not  being executed where it should, no errors, no exceptions, just a non-running code situation. It happens to be that JS will provide write-only access to the first element asks for it, any other writes happening during this lock will be discarded, silently. to avoid that problem, delay Ace operations using a timeout call.
 
-#The mysterious case of Jquery-UI
-Our chat uses jquery-ui, but randomly the library seems not to load before we need it. I have tried delaying the attached for some seconds, importing the library globally and locally, specifying the methods to be used when importing. 
-The problem is related to the order in which components are assembled and that document.ready is not sync with Aurelia's loading mechanisms. I discussed previously the order in which an Aurelia component is built, once we are able to customize the lifecycle, we will be able to use them together.
+I noticed this problem by using the network analyzer that is part of Chrome's inspection tools. It provides a timeline with the sequence in which each script has loaded and run. 
 
-####Image fro
+#The mysterious case of Jquery-UI
+Our chat uses jquery-UI, but randomly the library seems not to load before we need it. I have tried delaying the attached for some seconds, importing the library globally and locally, specifying the methods to be used when importing. 
+The problem is related to the order in which components are assembled and that document.ready is not sync with Aurelia's loading mechanisms. I discussed previously the order in which an Aurelia component is built, once we are able to customize the lifecycle, we will be able to use them together. 
+
+####The case
 
 #References
-Perceived Web Performance – What is Blocking the DOM? [1](https://www.keycdn.com/blog/blocking-the-dom/)
+Perceived Web Performance – [What is Blocking the DOM?](https://www.keycdn.com/blog/blocking-the-dom/)
+Aurelia [API](http://aurelia.io/docs.html#/aurelia/framework/latest/doc/article/what-is-aurelia)
+Ace's [API](https://ace.c9.io/#nav=api&api=edit_session).
+Ace's [Google group](https://groups.google.com/forum/#!searchin/ace-discuss/marker/ace-discuss/joAFrXwWLX8/3ebiO5GmK2cJ).
