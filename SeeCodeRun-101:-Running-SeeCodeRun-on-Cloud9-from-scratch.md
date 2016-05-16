@@ -19,6 +19,7 @@ This will set the master properly.
 Cloud9 will create a new virtual machine to host your workspace. This means that you will need to install and configure apps and libraries so your project runs properly. 
 ## Give jspm access
 jspm requires GitHub credentials to perform transactions beyond its default data limit. As a good security practice, we encourage using access tokens instead of your password to configure jspm. The configuration is as follows:
+
 1. Go to your GitHub account.
 2. Go to Personal Settings >> Personal Access Tokens >> Generate new Token.
 3. Check "public_repo" and give a description.
