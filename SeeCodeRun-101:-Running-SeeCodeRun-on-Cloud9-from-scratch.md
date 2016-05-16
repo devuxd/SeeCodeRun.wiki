@@ -2,7 +2,9 @@
 # Setup a Cloud9 workspace
 1. Log in with your Github(or other valid) credentials.
 2. Create a workspace:
+
    a. From [our repository](https://github.com/tlatoza/SeeCodeRun.git).
+
    b. using the Node.js template.
 
 #### If you created from a branch and not the master, you will get an RSA passphrase prompt when running git pull/push.
