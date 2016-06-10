@@ -11,7 +11,7 @@ git pull
 git status
 ```
 ### get up to speed with another branch
-```sh
+```fish
 git pull origin branch_you_want_merge
 ```
 ###Resolve conflicts
@@ -29,7 +29,7 @@ git checkout -b your_new_branch
 ```
 ###saving your credentials
 
-```sh
+```fish
 git config credential.helper store
 git push your_repository_url
 ```
