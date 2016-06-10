@@ -24,10 +24,10 @@ that one is to see what have you changed in your current workspace
 
 ### saving your changes into a new branch
 if you decide not to mess with a current branch but want to keep the changes you have done so far
-```sh
+```fish
 git checkout -b your_new_branch
 ```
-###saving your credentials
+###saving your credentials locally
 
 ```fish
 git config credential.helper store
