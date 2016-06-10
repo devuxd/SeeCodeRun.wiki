@@ -7,7 +7,7 @@ The reason is that changes are broad and staying behind master makes your code m
 git pull
 ```
 ### Know what you have changed
-```bash
+```fish
 git status
 ```
 ### get up to speed with another branch
