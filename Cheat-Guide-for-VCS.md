@@ -3,11 +3,11 @@
 The reason is that changes are broad and staying behind master makes your code more prone to errors
 ###Get the latest updates to the repository structure
 
-```shell
+```console
 git pull
 ```
 ### Know what you have changed
-```shell
+```bash session
 git status
 ```
 ### get up to speed with another branch
