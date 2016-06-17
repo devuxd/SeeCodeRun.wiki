@@ -34,3 +34,5 @@ git config credential.helper store
 git push your_repository_url
 ```
 for ours "your_repository_url" is https://github.com/tlatoza/SeeCodeRun.git
+#References
+[1. GitHub Workflow](https://gist.github.com/blackfalcon/8428401)
