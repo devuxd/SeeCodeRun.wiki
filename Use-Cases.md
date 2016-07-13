@@ -1,7 +1,7 @@
 #JS cases
-## Function Decalarations VS Function Calls
-###Scenario
-http://stackoverflow.com/questions/35003629/this-code-doesnt-print-anything
+## Function Declarations VS Function Calls
+###Scenario [Source](http://stackoverflow.com/questions/35003629/this-code-doesnt-print-anything)
+
 Can you explain to me why this code shows error and doesn't print anything?
 ```js 
 var myObject ={
@@ -17,4 +17,4 @@ It compiles successfully with no errors, but after running it print only undefin
 
 Want to show which statements execute at a statement granularity. What would this show for structs? That it was defined? But would show that the inner functions never executed….
 
-[###Pastebin](https://seecode.run/#-KMZ_8OXmLqRoh0S7FFD)
+###[Pastebin](https://seecode.run/#-KMZ_8OXmLqRoh0S7FFD)
