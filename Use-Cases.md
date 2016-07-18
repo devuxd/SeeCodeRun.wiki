@@ -32,6 +32,9 @@ http://see-code-run-luminaxster.c9users.io:8082/#-KMST7hdu9QdsKkJMEhj
 https://seecode.run/#-KMXAsDNiFcL8t91Y29L
 duplication of event action
 
+#Recursion
+https://seecode.run/#-KMypYTyjGYItdmOs9QT
+
 #Event Handling
 The developers want to add an onClick handler to all elements of the same class. At a later time, the developer then adds a second onClick handler to all elements of a different class, some of the members of which overlap with the previous class. For example, the developer might add an onClick handler to all buttons in a container and for an image separately in the same container. So, unknown to the developer, some elements now have two separate onClick handlers and they are preventing the app from behaving correctly.
 
