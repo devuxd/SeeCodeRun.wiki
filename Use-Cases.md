@@ -123,6 +123,7 @@ With an active documentation feature, Lifecycle Analysis consists of information
  #HTML an-object.bind="[thisVM]objectInstance" //name-format for binding in binder view #then is #HTML bindable = "anObject " // is forced to a nameFormat for use in binded view
 
 #### Plunker Pastesbin: http://plnkr.co/edit/9c0oJmifjW5pXXdD06Hg?p=preview
+#### Current Pastebin: https://seecode.run/#-KMz8vAc5Qx5LrpwSasg
 
 ###Jquery*
 Elements flicker the first time they are used. Most common on clicks, collapse, animate.
