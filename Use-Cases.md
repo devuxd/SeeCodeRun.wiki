@@ -65,16 +65,32 @@ https://seecode.run/#-KMaGE25UYqi0asqj9U4
 ##overlappping handlers
 https://seecode.run/#-KMaZMvCFfwMNo0A2zZ2
 
+#Loading and binding between different components lifecycles
+We are populating HTML through JQuery by calling ELEM. append(). The element that we are appending is really large, so it takes time to complete. But there is no event after the append finishes. The element could be, for example, a button. And we’d like to add a handler to this button. But we can’t do that until the append has completed and the button exists as an element in the DOM. More generally, we could be loading 10 elements from a AJAX request from a remote server. When an DOM element is appended, it is not necessarily loaded, particularly for large DOM elements like iFrames. 
+
+We’d like to trigger some behavior after the append is done. But since we can’t get an event that signals when it is done, we instead need to poll for it being done. So we set a timer that will fire after about 500 ms to check if the append has now finished. And we do other actions in the meantime. 
+
+When the timer fires, we’d like to add the listener to the DOM element. So we can assume that the DOM element is loaded and add the listerner. But it might not be. In which case, nothing would happen. 
+
+Can check whether the load has completed by looking at the value of various attributes on the element. If they are still old or null, the load has not completed.
+
+Can watch the onLoad event for a container of this element. But it will fire before because we are adding new children to the element.
+
+###Dynamic DOM manipulation preventing listeners or styling from happening
+https://jsfiddle.net/luminaxster/rzgjda2L/5/
+
+###Live Event Analysis
+https://seecode.run/#-KMaLIWYik5kgc8S-tGD
+
+
 #Active Rationale
-
-
 
 [The " spec format" could be a syntax for active documentation specs] 
 //Actually, creating an stackoverflow::active would be awesome.
 ##CSS Conflicts
 Styles from new classes with overlappping properties cause nightmares during Front-End development.
 Example: 
-#CSS body div{ padding-left: 10px;} //not being scoped #conflicts #CSS div {padding-left: 5px;} 
+This #CSS body div{ padding-left: 10px;} //not being scoped #conflicts #CSS div {padding-left: 5px;} 
 A #Solution:
 If only the main divs were to be affected, then #recommend #CSS body > div... #for #CSS body div...
 A Visual Solution:
