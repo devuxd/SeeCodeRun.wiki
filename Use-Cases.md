@@ -14,7 +14,7 @@ var myObject ={
       console.log("outer myfunc: self.test = "+self.test);}());}};
 ```
 
-It compiles successfully with no errors, but after running it print only undefined string
+It compiles successfully with no errors, but after running it prints only undefined string
 
 Want to show which statements execute at a statement granularity. What would this show for structs? That it was defined? But would show that the inner functions never executed….
 ###Answers
@@ -63,7 +63,7 @@ https://seecode.run/#-KMaLIWYik5kgc8S-tGD
 http://codepen.io/luminaxster/pen/qNVzLY
 
 ##one button click
-We can check if a JQuery object handlers has been bound to the document if the jQuery<ObjectId> is present in the element. 
+We can check if a JQuery object handler has been bound to the document if the jQuery<ObjectId> is present in the element. 
 https://seecode.run/#-KMaGE25UYqi0asqj9U4
 
 If the handler is not bound to the element. The first call will do that, resulting in no action the first time is triggered. For example, a click handler will not click the first time, requiring a second click. This will confuse the user as it resembles a double click action.
@@ -71,16 +71,17 @@ If the handler is not bound to the element. The first call will do that, resulti
 https://seecode.run/#-KMaZMvCFfwMNo0A2zZ2
 
 #Loading and binding between different components lifecycles
-We are populating HTML through JQuery by calling ELEM. append(). The element that we are appending is really large, so it takes time to complete. But there is no event after the append finishes. The element could be, for example, a button. And we’d like to add a handler to this button. But we can’t do that until the append has completed and the button exists as an element in the DOM. More generally, we could be loading 10 elements from a AJAX request from a remote server. When an DOM element is appended, it is not necessarily loaded, particularly for large DOM elements like iFrames. 
+We are populating HTML through JQuery by calling ELEM. append(). The element that we are appending is really large, so it takes a time to complete. But there is no event after the append finishes. The element could be, for example, a button. And we’d like to add a handler to this button. But we can’t do that until the append has completed and the button exists as an element in the DOM. More generally, we could be loading 10 elements from an AJAX request from a remote server. When a DOM element is appended, it is not necessarily loaded, particularly for large DOM elements like iFrames. 
 
 We’d like to trigger some behavior after the append is done. But since we can’t get an event that signals when it is done, we instead need to poll for it being done. So we set a timer that will fire after about 500 ms to check if the append has now finished. And we do other actions in the meantime. 
 
-When the timer fires, we’d like to add the listener to the DOM element. So we can assume that the DOM element is loaded and add the listerner. But it might not be. In which case, nothing would happen. 
+When the timer fires, we’d like to add the listener to the DOM element. So we can assume that the DOM element is loaded and add the listener. But it might not be. In which case, nothing would happen. 
 
 Can check whether the load has completed by looking at the value of various attributes on the element. If they are still old or null, the load has not completed.
 
 Can watch the onLoad event for a container of this element. But it will fire before because we are adding new children to the element.
-
+### Polling for event changes
+http://stackoverflow.com/questions/995914/catch-browsers-zoom-event-in-javascript
 ###Dynamic DOM manipulation preventing listeners or styling from happening
 https://jsfiddle.net/luminaxster/rzgjda2L/5/
 
@@ -91,9 +92,9 @@ https://seecode.run/#-KMaLIWYik5kgc8S-tGD
 #Active Rationale
 
 [The " spec format" could be a syntax for active documentation specs] 
-//Actually, creating an stackoverflow::active would be awesome.
+//Actually, creating a stackoverflow::active would be awesome.
 ##CSS Conflicts
-Styles from new classes with overlappping properties cause nightmares during Front-End development.
+Styles from new classes with overlapping properties cause nightmares during Front-End development.
 Example: 
 This #CSS body div{ padding-left: 10px;} //not being scoped #conflicts #CSS div {padding-left: 5px;} 
 A #Solution:
@@ -110,7 +111,7 @@ https://seecode.run/#-KMXFIHXlsiy_p33Z3Z1
 ###Example 2:
 When #CSS overflow: hidden;  #then #JS DOMReference.[scrollTop()|scroll()] will not be not attached to #HTML DOMElement.scroll  
 
-When the CSS style is enabled, will never get these events. And this is very disconnected from what the user sees, because the event handlers will be shown to be attached. But the problem is with the CSS, which is not immediately connected. And this can be even more confusing when these CSS rules are inherited from parent DOM elements.
+When the CSS style is enabled, will never get these events. And this is very disconnected from what the user sees because the event handlers will be shown to be attached. But the problem is with the CSS, which is not immediately connected. And this can be even more confusing when these CSS rules are inherited from parent DOM elements.
 ####A Solution:
 Examine files, use trace for counter-examples. Associate with JS if possible.
 
@@ -125,11 +126,11 @@ With an active documentation feature, Lifecycle Analysis consists of information
 
 ###Jquery*
 Elements flicker the first time they are used. Most common on clicks, collapse, animate.
-When dinamically created, DOM elements must be associated with their Jquery objects. This binding normally binds the Jquery Object to the DOM Element with: 
+When dynamically created, DOM elements must be associated with their Jquery objects. This binding normally binds the Jquery Object to the DOM Element with: 
  	$("selector").event(handler).
-The previous snippet is the definition of an event handler. Its binding should be perfromed by invoking the event once. That is:
+The previous snippet is the definition of an event handler. Its binding should be performed by invoking the event once. That is:
   $("selector").event()
-This binding is perfomed by the HTML renderer on document load. When using dinamically created elements, they are attached to the element after this load phase, therefore their binding must be done manually.
+This binding is performed by the HTML renderer on document load. When using dynamically created elements, they are attached to the element after this loading phase, therefore their binding must be done manually.
 The first time a Jquery method is invoked, it is loading, that is why it flickers/ does not respond/ delayed/ looks inconsistent.
 Case 1: Bootstrap
 
