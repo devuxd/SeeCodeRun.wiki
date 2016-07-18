@@ -32,6 +32,22 @@ http://see-code-run-luminaxster.c9users.io:8082/#-KMST7hdu9QdsKkJMEhj
 https://seecode.run/#-KMXAsDNiFcL8t91Y29L
 duplication of event action
 
+#Event Handling
+The developers want to add an onClick handler to all elements of the same class. At a later time, the developer then adds a second onClick handler to all elements of a different class, some of the members of which overlap with the previous class. For example, the developer might add an onClick handler to all buttons in a container and for an image separately in the same container. So, unknown to the developer, some elements now have two separate onClick handlers and they are preventing the app from behaving correctly.
+
+##Event Bubbling Problem
+
+https://seecode.run/#-KMfbpjV77zb2v4Lints
+https://jsfiddle.net/luminaxster/2aq7c8x7/1/
+
+
+##Same Element Event Listeners Problem
+
+https://jsfiddle.net/luminaxster/jjsum7jz/4/
+
+Overlapping queries when adding handlers are hard to catch. In this case, propagation does not work due to it will prevent propagation to the parent but not associated listeners.
+
+
 ##button dependency
 https://seecode.run/#-KMZQTRJhj897VdDW4K3
 
@@ -41,9 +57,65 @@ https://seecode.run/#-KMXFIHXlsiy_p33Z3Z1
 
 ##bouncing
 https://seecode.run/#-KMaLIWYik5kgc8S-tGD
+http://codepen.io/luminaxster/pen/qNVzLY
 
 ##one button click
 https://seecode.run/#-KMaGE25UYqi0asqj9U4
 
 ##overlappping handlers
 https://seecode.run/#-KMaZMvCFfwMNo0A2zZ2
+
+#Active Rationale
+
+
+
+[The " spec format" could be a syntax for active documentation specs] 
+//Actually, creating an stackoverflow::active would be awesome.
+##CSS Conflicts
+Styles from new classes with overlappping properties cause nightmares during Front-End development.
+Example: 
+#CSS body div{ padding-left: 10px;} //not being scoped #conflicts #CSS div {padding-left: 5px;} 
+A #Solution:
+If only the main divs were to be affected, then #recommend #CSS body > div... #for #CSS body div...
+A Visual Solution:
+Analyze trace's DOM elements for #Solution and visualize changes in style. Associate with JS if possible.
+
+Another case is that #style overrides .style and .style overrides style(tag) when assigning styles.
+Lifecycle Mismatches
+Mentally, connecting html, css and js files, AKA app-flow is hard to maintain as modern web apps span to tens of these representations to be kept in a developer mental model.
+###Example1:
+
+https://seecode.run/#-KMXFIHXlsiy_p33Z3Z1
+###Example 2:
+When #CSS overflow: hidden;  #then #JS DOMReference.[scrollTop()|scroll()] will not be not attached to #HTML DOMElement.scroll  
+
+When the CSS style is enabled, will never get these events. And this is very disconnected from what the user sees, because the event handlers will be shown to be attached. But the problem is with the CSS, which is not immediately connected. And this can be even more confusing when these CSS rules are inherited from parent DOM elements.
+####A Solution:
+Examine files, use trace for counter-examples. Associate with JS if possible.
+
+With an active documentation feature, Lifecycle Analysis consists of information minimization and visualization of code rationale for state-dependent artifacts, where code decision production and consumption are offered within a verify-prove-show approach. In detail, a feature specification provides execution context of what are the required conditions previous to the use of the feature itself and the events that cascaded after it.
+
+##Framework Mismatches
+
+###Aurelia
+ #HTML an-object.bind="[thisVM]objectInstance" //name-format for binding in binder view #then is #HTML bindable = "anObject " // is forced to a nameFormat for use in binded view
+
+###Jquery*
+Elements flicker the first time they are used. Most common on clicks, collapse, animate.
+When dinamically created, DOM elements must be associated with their Jquery objects. This binding normally binds the Jquery Object to the DOM Element with: 
+ 	$("selector").event(handler).
+The previous snippet is the definition of an event handler. Its binding should be perfromed by invoking the event once. That is:
+  $("selector").event()
+This binding is perfomed by the HTML renderer on document load. When using dinamically created elements, they are attached to the element after this load phase, therefore their binding must be done manually.
+The first time a Jquery method is invoked, it is loading, that is why it flickers/ does not respond/ delayed/ looks inconsistent.
+Case 1: Bootstrap
+
+
+
+##Model Mismatches
+
+
+
+
+
+
