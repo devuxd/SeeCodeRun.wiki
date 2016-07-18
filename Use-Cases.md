@@ -63,8 +63,10 @@ https://seecode.run/#-KMaLIWYik5kgc8S-tGD
 http://codepen.io/luminaxster/pen/qNVzLY
 
 ##one button click
+We can check if a JQuery object handlers has been bound to the document if the jQuery<ObjectId> is present in the element. 
 https://seecode.run/#-KMaGE25UYqi0asqj9U4
 
+If the handler is not bound to the element. The first call will do that, resulting in no action the first time is triggered. For example, a click handler will not click the first time, requiring a second click. This will confuse the user as it resembles a double click action.
 ##overlappping handlers
 https://seecode.run/#-KMaZMvCFfwMNo0A2zZ2
 
