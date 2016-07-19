@@ -91,7 +91,8 @@ https://jsfiddle.net/luminaxster/rzgjda2L/5/
 ###Live Event Analysis
 https://seecode.run/#-KMaLIWYik5kgc8S-tGD
 
-
+###Adding Images
+https://seecode.run/#-KMfnnNYV49kYyETYeBt
 #Active Rationale
 
 [The " spec format" could be a syntax for active documentation specs] 
