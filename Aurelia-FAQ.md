@@ -62,3 +62,6 @@ No, templates are written in HTML and can be styled using CSS just like any othe
 The best place to learn about Aurelia is through the Aurelia homepage.
 
 [Aurelia.io](http://aurelia.io/)
+
+** I there a way of using document.ready in Aurelia?**
+**Where can I use Jquery in the .js files (ViewModels)**
