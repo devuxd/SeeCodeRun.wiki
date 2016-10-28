@@ -64,4 +64,9 @@ The best place to learn about Aurelia is through the Aurelia homepage.
 [Aurelia.io](http://aurelia.io/)
 
 **I there a way of using document.ready in Aurelia?**
+
 **Where can I use Jquery in the .js files (ViewModels)**
+
+** How do the view and viewmodel interact?**
+
+**How to get the height of an element within aurelia**
