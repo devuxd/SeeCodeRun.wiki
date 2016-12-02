@@ -1,6 +1,5 @@
-#Understanding GitHub Syntax
-
-##The Code
+###Warming up: [Understanding GitHub Syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+#The Storm
 ```js
 attached(){
     let self = this;
@@ -35,7 +34,9 @@ attached(){
     });
 //[more code]
 ```
-###Attached: An aurelia  lifecycle callback
+#Why is so perfect?
+
+##Attached: An aurelia  lifecycle callback
 ```js
 attached(){
 ...
