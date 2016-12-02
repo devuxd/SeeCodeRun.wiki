@@ -35,3 +35,9 @@ attached(){
     });
 //[more code]
 ```
+###Attached: An aurelia  lifecycle callback
+```js
+attached(){
+...
+}
+```
