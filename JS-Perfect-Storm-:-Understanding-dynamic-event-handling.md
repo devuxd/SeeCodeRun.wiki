@@ -1,4 +1,4 @@
-###Warming up: [Understanding GitHub Syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+###Warming up: [Understanding GitHub Wiki Syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 #The Storm
 ```js
 attached(){
@@ -6,7 +6,7 @@ attached(){
     console.log("this", this);
 //[more code]
 
-$editorTooltip.on('inserted.bs.popover', function(){
+    $editorTooltip.on('inserted.bs.popover', function(){
       let $popoverContentTreeViewContent = $("#" + self.editorTooltipContentId);
       $popoverContentTreeViewContent.html("");
       $popoverContentTreeViewContent.append(self.title);
@@ -17,7 +17,7 @@ $editorTooltip.on('inserted.bs.popover', function(){
       $('[data-toggle="tooltip"]').tooltip();
     });
 
-$editorTooltip.on('shown.bs.popover', function () {
+    $editorTooltip.on('shown.bs.popover', function () {
       console.log("pop", this);
       let $popoverContentTreeViewContainer = $("#" + $(this).attr("aria-describedby"));
 
@@ -48,7 +48,7 @@ $editorTooltip.on('shown.bs.popover', function () {
 ```
 #Why is so perfect?
 
-##Attached: An aurelia  lifecycle callback
+##Attached(): An aurelia  lifecycle callback
 ```js
 attached(){
 ...
