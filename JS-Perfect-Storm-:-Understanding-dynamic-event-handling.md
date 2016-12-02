@@ -1,7 +1,10 @@
 ###Warming up: [Understanding GitHub Wiki Syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 #The Storm
 ```js
-attached(){
+//[some code]
+export class ExpressionDataExplorer{
+//[more code]
+ attached(){
     let self = this;
     console.log("this", this);
 //[more code]
@@ -45,12 +48,19 @@ attached(){
       });
     });
 //[more code]
+ }
+//[more code]
+}
 ```
 #Why is so perfect?
 
-##Attached(): An aurelia  lifecycle callback
+##Attached(): An aurelia lifecycle callback
+Aurelia uses a MVC design pattern: M-V-VM.
+ExpressionDataExplorer is the VM (ViewModel).
 ```js
-attached(){
-...
+export class ExpressionDataExplorer{
+ attached(){
+  ...
+ }
 }
 ```
