@@ -2,6 +2,10 @@
 
 ##The Code
 ```js
+attached(){
+    let self = this;
+    console.log("this", this);
+//[more code]
     $editorTooltip.on('shown.bs.popover', function () {
       console.log("pop", this);
       let $popoverContentTreeViewContainer = $("#" + $(this).attr("aria-describedby"));
@@ -29,4 +33,5 @@
         $popoverContentTreeViewContainer.width("inherit");
       });
     });
+//[more code]
 ```
