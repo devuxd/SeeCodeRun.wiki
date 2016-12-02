@@ -5,7 +5,19 @@ attached(){
     let self = this;
     console.log("this", this);
 //[more code]
-    $editorTooltip.on('shown.bs.popover', function () {
+
+$editorTooltip.on('inserted.bs.popover', function(){
+      let $popoverContentTreeViewContent = $("#" + self.editorTooltipContentId);
+      $popoverContentTreeViewContent.html("");
+      $popoverContentTreeViewContent.append(self.title);
+      $popoverContentTreeViewContent.append(self.content);
+      self.title = "";
+      self.content = "";
+      CollapsibleLists.apply();
+      $('[data-toggle="tooltip"]').tooltip();
+    });
+
+$editorTooltip.on('shown.bs.popover', function () {
       console.log("pop", this);
       let $popoverContentTreeViewContainer = $("#" + $(this).attr("aria-describedby"));
 
