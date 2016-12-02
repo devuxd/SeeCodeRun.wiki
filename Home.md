@@ -2,6 +2,7 @@ This is the homepage for [seeCode.run](https://seecode.run), a JS pastebin with 
 
 ##Information for developers
 * [SeeCodeRun 101: Our project workflow](https://github.com/tlatoza/SeeCodeRun/wiki/SeeCodeRun-101:-Our-project-workflow)
+* [JS Perfect Storm](https://github.com/tlatoza/SeeCodeRun/wiki/JS-Perfect-Storm-:-Understanding-dynamic-event-handling)
 * [Information on the SeeCodeRun Github repo - Version control, managing releases; Code reviews, tracking issues, and the wiki](https://github.com/tlatoza/SeeCodeRun/wiki/GitHub:--Code-Review,-Issue-Tracker-and-Wiki)
 * [Collaboration tools used with SeeCodeRun (Slack, Balsamic, Google Drawings)](https://github.com/tlatoza/SeeCodeRun/wiki/Team-Collaboration)
 * [Working with SeeCodeRun in Cloud9](https://github.com/tlatoza/SeeCodeRun/wiki/SeeCodeRun-101:-Running-SeeCodeRun-on-Cloud9-from-scratch)
