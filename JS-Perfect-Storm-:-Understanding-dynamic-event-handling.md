@@ -57,6 +57,8 @@ export class ExpressionDataExplorer{
 
 ##Attached(): An aurelia lifecycle callback
 Aurelia uses a MVC design pattern: M-V-VM.
+![MVVM](https://i-msdn.sec.s-msft.com/dynimg/IC564167.png).
+Source: https://msdn.microsoft.com/en-us/library/hh848246.aspx
 ExpressionDataExplorer is the VM (ViewModel).
 ```js
 export class ExpressionDataExplorer{
