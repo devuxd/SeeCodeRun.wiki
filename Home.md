@@ -1,6 +1,6 @@
 Welcome to [seeCode.run](https://seecode.run), please navigate through this wiki to know what is SeeCodeRun, how to use it, learn about the frameworks and libraries is built upon, and how to contribute to it.
 # What is SeeCodeRun?
-
+* [About](https://github.com/tlatoza/SeeCodeRun/wiki/About-SeeCode.Run)
 # How do I use SeeCodeRun?
 
 # How do I communicate my application with SeeCodeRun?
