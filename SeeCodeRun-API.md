@@ -1,2 +1,2 @@
 SeeCodeRun offers the following APIs:
-(aaa)[aa]
+[Pastebin API](https://github.com/tlatoza/SeeCodeRun/wiki/Pastebin-API)
