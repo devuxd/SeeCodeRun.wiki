@@ -1,18 +1,14 @@
-### For Trace Services ( Occurs when there is a change in the JS code. Delay = 2.5 Sec)
-       ea.publish('onJsEditorChanged', {
-            js: js,
-            length: session.getLength(),   
-            cursor: curs
-        });
+#Description
 
+##Navigation
 
-### For Visualization (Occurs when a user copies an expression. Delay = immediately)         
+#Events
 
-         ea.publish('onVisRequest', payload);   
+#Methods
+##Parameters
+###Type and common configuration
+#Workflow
 
-                     Where 
-            payload = {
-                     expression: expression,
-                     row: editor.getCursorPosition().row +1,
-                     column: editor.getCursorPosition().column+1
-                    }   
+##Constraints
+
+##Related
