@@ -20,4 +20,6 @@ Every time a user creates a pastebin based on the shown link, this event will be
 Previous events are connected as follows: "shareLinkShown" --> "shareLinkCopied" or "shareLinkClicked" --> "shareLinkUsed".
 #### Note: There are cases not done via SeeCodeRun UI. Well, it is a URL, once you got the link you can use it afterwards or use the URL share command ":" to create it.
 # Usage
-
+This [fiddle](http://jsfiddle.net/luminaxster/dr7w0sok/5/) shows how listen to share events
+## Data Example
+ {event: "shareLinkShown", timestamp: 1491716254084}
