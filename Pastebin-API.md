@@ -35,10 +35,10 @@ function child_added(snapshot) {
 	console.log(data);
     });
 ```
-Once you listen to the the reference data changes, each event data will look like this:
+Once you listen to the reference data changes, each event data will look like this:
 
  {event: "shareLinkShown", timestamp: 1491716254084}
-
+## Try it!
 This [fiddle](http://jsfiddle.net/luminaxster/dr7w0sok/5/) shows how it works.
 
 #### Note: Due to cross-origin constraints, the "most" elegant way of publishing SeeCodeRun events is via Firebase.
