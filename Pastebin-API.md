@@ -1,9 +1,12 @@
 # Description
-Pastebins in SeeCodeRun can be shared and you can now when that happens.
+Pastebins in SeeCodeRun can be shared and you can know when that happens.
 ## API Navigation
 Pastebin events are part of the external communications SeeCodeRun offers.
-#Commands
-You can share pastebins so others can work independently based on your current work by taking your current URL and add a ":" right before your pastebin unique id starts. For example, if your browser shows the URL "https://seecode.run/#-KhF_XVS9OsV8sFl2Ek_", to share the pastebin it should look like this "https://seecode.run/#:-KhF_XVS9OsV8sFl2Ek_". 
+# Commands
+You can share pastebins so others can work independently based on your current work by taking your current URL and add a ":" right before your pastebin ID starts. A pastebin ID is a unique identifier that lets SeeCodeRun recover your previous work on the platform, it is the string that goes after "https://seecode.run/#".
+#### Note: Do not forget your SeeCodeRun URL(or pastebin id). Otherwise, it will be forever lost in our pastebin sea.
+## Example
+Normally, your browser shows an URL like this one: "https://seecode.run/#-KhF_XVS9OsV8sFl2Ek_", to share the pastebin it should look like this "https://seecode.run/#:-KhF_XVS9OsV8sFl2Ek_". 
 # Events
 ## "shareLinkShown"
 Every time the user clicks on the share button, this event will be emitted.
@@ -13,14 +16,8 @@ Every time the user copies the share link, this event will be emitted.
 Every time the user clicks the share link, this event will be emitted.
 ## "shareLinkUsed"
 Every time a user creates a pastebin based on the shown link, this event will be emitted.
-#LifeCycle
+# LifeCycle
 Previous events are connected as follows: "shareLinkShown" --> "shareLinkCopied" or "shareLinkClicked" --> "shareLinkUsed".
-#### Note: There are cases not done via SeeCodeRun UI. Well, it is a URL, once you got the link you can use it afterwards or use the URL share command ":" and the create it.
-# Methods
-## Parameters
-### Type and common configuration
-# Workflow
+#### Note: There are cases not done via SeeCodeRun UI. Well, it is a URL, once you got the link you can use it afterwards or use the URL share command ":" to create it.
+# Usage
 
-## Constraints
-
-## Related
