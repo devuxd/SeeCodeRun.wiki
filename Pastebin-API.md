@@ -21,12 +21,16 @@ Previous events are connected as follows: "shareLinkShown" --> "shareLinkCopied"
 #### Note: There are cases not done via SeeCodeRun UI. Well, it is a URL, once you got the link you can use it afterwards or use the URL share command ":" to create it.
 # Usage
 ```js
-var shareEventsFirebase = new Firebase(`https://seecoderun.firebaseio.com/test/-KhGIb91d_T3gIjfW5dq/content/share/events`);
+var shareEventsFirebase =
+ new Firebase(
+`https://seecoderun.firebaseio.com/test/-KhGIb91d_T3gIjfW5dq/content/share/events`
+);
 
-shareEventsFirebase.limitToLast(1).on('child_added', function child_added(snapshot) {
-			console.log(snapshot.val());
-      let data = JSON.stringify(snapshot.val());
-
+shareEventsFirebase
+.limitToLast(1)
+.on('child_added', 
+function child_added(snapshot) {
+	console.log(snapshot.val());
     });
 ```
 This [fiddle](http://jsfiddle.net/luminaxster/dr7w0sok/5/) shows how listen to share events
