@@ -20,6 +20,7 @@ Every time a user creates a pastebin based on the shown link, this event will be
 Previous events are connected as follows: "shareLinkShown" --> "shareLinkCopied" or "shareLinkClicked" --> "shareLinkUsed".
 #### Note: There are cases not done via SeeCodeRun UI. Well, it is a URL, once you got the link you can use it afterwards or use the URL share command ":" to create it.
 # Usage
+To listen pastebin share events, provide the pastebin id and the path "content/share/events":
 ```js
 var shareEventsFirebase =
  new Firebase(
@@ -30,9 +31,12 @@ shareEventsFirebase
 .limitToLast(1)
 .on('child_added', 
 function child_added(snapshot) {
-	console.log(snapshot.val());
+        var data = snapshot.val();
+	console.log(data);
     });
 ```
-This [fiddle](http://jsfiddle.net/luminaxster/dr7w0sok/5/) shows how listen to share events
-## Data Example
+Once you listen to the the reference data changes, each event data will look like this:
+
  {event: "shareLinkShown", timestamp: 1491716254084}
+
+This [fiddle](http://jsfiddle.net/luminaxster/dr7w0sok/5/) shows how listen to share events.
