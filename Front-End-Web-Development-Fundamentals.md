@@ -1,4 +1,6 @@
 Please take a look of the following guides to develop front-end applications in JavaScript:
+# Your first-first-first read
+* [We write as one](https://github.com/rwaldron/idiomatic.js)
 # Novice
 * [SeeCodeRun 101: Our project workflow](https://github.com/tlatoza/SeeCodeRun/wiki/SeeCodeRun-101:-Our-project-workflow)
 * [ES6 Guidelines and Best Practices](https://github.com/tlatoza/SeeCodeRun/wiki/ES6-Guidelines-and-Best-Practices)
