@@ -53,9 +53,9 @@ export class ExpressionDataExplorer{
 //[more code]
 }
 ```
-#Why is so perfect?
+# Why is so perfect?
 
-##Attached(): An aurelia lifecycle callback
+## Attached(): An aurelia lifecycle callback
 Aurelia uses a MVC design pattern: M-V-VM.
 ![MVVM](https://i-msdn.sec.s-msft.com/dynimg/IC564167.png)
 Source: https://msdn.microsoft.com/en-us/library/hh848246.aspx
