@@ -9,7 +9,7 @@ Welcome to [seeCode.run](https://seecode.run), please navigate through this wiki
 ## New to Front-End Web Development?
 * Learn more about it in our [Front End Web Development Fundamentals](https://github.com/tlatoza/SeeCodeRun/wiki/Front-End-Web-Development-Fundamentals)
 ## Want to know our API?
-* Go to our [developer page](https://github.com/tlatoza/SeeCodeRun/wiki/SeeCodeRun-API) 
+* Go to our [API Reference](https://github.com/tlatoza/SeeCodeRun/wiki/API-Reference) 
 ## Setup
 * [SeeCodeRun 101: Our project workflow](https://github.com/tlatoza/SeeCodeRun/wiki/SeeCodeRun-101:-Our-project-workflow)
 * [JS Perfect Storm](https://github.com/tlatoza/SeeCodeRun/wiki/JS-Perfect-Storm-:-Understanding-dynamic-event-handling)
