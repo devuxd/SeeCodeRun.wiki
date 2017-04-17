@@ -1,17 +1,17 @@
-####Previous blog at https://wordpress.com/post/masonwebdev.wordpress.com/5
-#Introduction
+#### Previous blog at https://wordpress.com/post/masonwebdev.wordpress.com/5
+# Introduction
 Providing developers with new programming experiences includes sharing and building code online. These experiences come with challenges for the developers of such solutions, from choosing a framework to the best libraries to integrating them as a compiling solution. We have seen platforms for cloud-based development such the IDE Cloud9, or for code sharing like JSFiddle. Yet, the documentation for creating new web-based programming experiences is scarce.
 
 We will explore how we can use a versatile code editor, Ace, and integrate it into a flexible and robust JavaScript client framework, Aurelia,  to provide new information to developers about their code . Based on a previous blog for using Ace, I will explain how to use and extend advanced features such tooltips, code highlights, and gutter widgets. Then we will explore Aurelia, specifically its MVVC architecture and how these overlays can be integrated into an app following its guidelines. 
 
 As a result, I will show you how to associate Ace events to Aurelia's event system. Then, how to add your information as overlays to the editor within an Aurelia app. Also, I will elaborate on how to avoid common problems when putting Ace and Aurelia together.
 
-#Background
+# Background
 Mastering current JavaScript(JS) technologies require significant amounts of time. In the long term, learning frameworks allow developers to build robust solutions. However, the learning curve and programming lore of these solutions propose a considerable challenge to most developers, including me =].
 
 So, to mitigate this cumbersome challenge, let's start with what JS means and how its libraries work.
  
-##Document Object Model(DOM)
+## Document Object Model(DOM)
  We should start with the founding abstraction that constitutes a web page, the DOM. A browser uses a DOM as a mean to interact with its components and offer an interface to others, an API. Browsers such as Chrome, Firefox, and others, provide their implementations of the DOM, normally following a JavaScript/ ECMAScript [ESx standard](https://en.wikipedia.org/wiki/ECMAScript).
 
 These different implementations are the source for browser conflicts. That is, what works on Chrome is not guaranteed to work in Firefox unless both browser versions meet the same ES standard. This is the first incompatible assumption that we make when deploying our web apps.
@@ -21,7 +21,7 @@ Once we know what "ESx" standard our target browser is compatible with, then we 
 The most critical fact that we need to acknowledge to start working with libraries is how and when they access the DOM. When a library or any script attempts to write the DOM, two things will happen: (1) If the DOM was not in write-only mode, then it will start this mode, allowing only the script to modify it; and (2) if the DOM is write-only mode, the script attempt will be discarded. This contract must be acknowledged by us, developers; otherwise, assumptions such as these writing attempts being queued and written afterward, later on, will result in incorrect app behavior. Furthermore, these discarded writing attempts are handled silently to debuggers and unless a sophisticated analysis is involved, they require plenty of time to be found. 
 
 We will discuss how to work with Aurelia and Ace. Both artifacts interact with the DOM on their on terms, but learning how their lifecycles are will help us avoiding the aforementioned write-only issue.
-##Aurelia
+## Aurelia
 This robust client framework offers a component-based development with a proper app manager for compilation, debugging, and deployment, Gulp.
 ### MVVC
 We need two artifacts to build our components in Aurelia, an html file fro the view, and a js file for the view model. The controller logic is provided by Aurelia.
@@ -39,7 +39,7 @@ export class ViewModel{
 In the previous snippet, we have defined the class to be bound in the view, it will be resolved as "viewModel". the attached method is critical to avoid components blocking each other.
 
 Aurelia serves as a framework that controls the lifecycle of your components. Once the application root has been set 
-####Model View
+#### Model View
 Now, let's use the view-model in the view:
 ```html
 <template bindable = "aViewModel" >
@@ -73,10 +73,10 @@ component.js
 component.html
 
 This is a key feature that will let us know why Jquery-UI has problems with the default Aurelia component lifecycle.
-##Ace
+## Ace
 In a previous blog, I showed how this robust code editor could be used and extended. I will focus on using Ace events and mapped them to Aurelia events. Once we understand that they are both event-driven, we will be able to keep their concerns separate and maintain cleaner code. 
 
-#Aurelia and Ace
+# Aurelia and Ace
 Please visit the [Ace Utils wiki](https://github.com/tlatoza/SeeCodeRun/wiki/ACE-Utils-API) for details. We will discuss now the inherit problem of using them together.
 
 #The DOM access problem: A silent race condition
@@ -88,13 +88,13 @@ As an amateur in JS, parameters by value-copy and asynchronous call handling are
 
 I noticed this problem by using the network analyzer that is part of Chrome's inspection tools. It provides a timeline with the sequence in which each script has loaded and run. 
 
-#The mysterious case of Jquery-UI
+# The mysterious case of Jquery-UI
 Our chat uses jquery-UI, but randomly the library seems not to load before we need it. I have tried delaying the attached for some seconds, importing the library globally and locally, specifying the methods to be used when importing. 
 The problem is related to the order in which components are assembled and that document.ready is not sync with Aurelia's loading mechanisms. I discussed previously the order in which an Aurelia component is built, once we are able to customize the lifecycle, we will be able to use them together. 
 
-####The case
+#### The case
 
-#References
+# References
 Perceived Web Performance – [What is Blocking the DOM?](https://www.keycdn.com/blog/blocking-the-dom/)
 Aurelia [API](http://aurelia.io/docs.html#/aurelia/framework/latest/doc/article/what-is-aurelia)
 Ace's [API](https://ace.c9.io/#nav=api&api=edit_session).
