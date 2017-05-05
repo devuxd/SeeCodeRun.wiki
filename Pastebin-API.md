@@ -8,13 +8,16 @@ You can share pastebins so others can work independently based on your current w
 ## Example
 Normally, your browser shows an URL like this one: "https://seecode.run/#-KhF_XVS9OsV8sFl2Ek_", to share the pastebin it should look like this "https://seecode.run/#:-KhF_XVS9OsV8sFl2Ek_". 
 # Events
-## "shareLinkShown"
+SeeCodeRun publishes two types of events when users share pastebins: UI and System events.
+## UI Events
+### "shareLinkShown"
 Every time the user clicks on the share button, this event will be emitted.
-## "shareLinkCopied"
+### "shareLinkCopied"
 Every time the user copies the share link, this event will be emitted.
-## "shareLinkClicked"
+### "shareLinkClicked"
 Every time the user clicks the share link, this event will be emitted.
-## "shareLinkUsed"
+## System events
+### "shareLinkUsed"
 Every time a user creates a pastebin based on the shown link, this event will be emitted.
 # LifeCycle
 Previous events are connected as follows: "shareLinkShown" --> "shareLinkCopied" or "shareLinkClicked" --> "shareLinkUsed".
