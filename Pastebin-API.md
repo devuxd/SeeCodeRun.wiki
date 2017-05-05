@@ -36,8 +36,10 @@ function child_added(snapshot) {
     });
 ```
 Once you listen to the reference data changes, each event data will look like this:
-
+```javascript
  {event: "shareLinkShown", timestamp: 1491716254084}
+```
+
 ## Try it!
 This [fiddle](http://jsfiddle.net/luminaxster/dr7w0sok/5/) shows how it works.
 
