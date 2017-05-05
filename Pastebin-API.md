@@ -3,22 +3,25 @@ Pastebins in SeeCodeRun can be shared and you can know when that happens.
 ## API Navigation
 Pastebin events are part of the external communications SeeCodeRun offers.
 # Commands
-You can share pastebins so others can work independently based on your current work by taking your current URL and add a ":" right before your pastebin ID starts. A pastebin ID is a unique identifier that lets SeeCodeRun recover your previous work on the platform, it is the string that goes after "https://seecode.run/#".
+## Share pastebin
+This command is used by the Share UI element to copy pastebins. Be aware that the copy is made based on the content the original pastebin had at the time of copying. You can share pastebins so others can work independently based on your current work by taking your current URL and add a ":" right before your pastebin ID starts. A pastebin ID is a unique identifier that lets SeeCodeRun recover your previous work on the platform, it is the string that goes after "https://seecode.run/#".
 #### Note: Do not forget your SeeCodeRun URL(or pastebin id). Otherwise, it will be forever lost in our pastebin sea.
 ## Example
 Normally, your browser shows an URL like this one: "https://seecode.run/#-KhF_XVS9OsV8sFl2Ek_", to share the pastebin it should look like this "https://seecode.run/#:-KhF_XVS9OsV8sFl2Ek_". 
 # Events
 SeeCodeRun publishes two types of events when users share pastebins: UI and System events.
 ## UI Events
+There events are emitted once the the user interacts with the Share UI element.
 ### "shareLinkShown"
 Every time the user clicks on the share button, this event will be emitted.
 ### "shareLinkCopied"
 Every time the user copies the share link, this event will be emitted.
 ### "shareLinkClicked"
 Every time the user clicks the share link, this event will be emitted.
-## System events
+## System Events
+These events are responses from SeeCodeRun to user actions.
 ### "shareLinkUsed"
-Every time a user creates a pastebin based on the shown link, this event will be emitted.
+Every time a user creates a pastebin based via share command, this event will be emitted. Either the user used the command directly, or the link shown in the Share UI element.
 # LifeCycle
 Previous events are connected as follows: "shareLinkShown" --> "shareLinkCopied" or "shareLinkClicked" --> "shareLinkUsed".
 #### Note: There are cases not done via SeeCodeRun UI. Well, it is a URL, once you got the link you can use it afterwards or use the URL share command ":" to create it.
