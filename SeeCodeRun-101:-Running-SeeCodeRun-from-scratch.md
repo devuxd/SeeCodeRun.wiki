@@ -1,5 +1,5 @@
 #### We already have a readme file. This one includes more details and troubleshooting for Cloud9 development.
-# Setup a Cloud9 workspace
+# Setup your workspace
 1. Log in with your Github(or other valid) credentials.
 2. Create a workspace:
 
@@ -28,7 +28,7 @@ jspm requires GitHub credentials to perform transactions beyond its default data
 #### If you do not copy the token, you will have to do this part all over again.
 
 ## Setting the Aurelia Framework
-It will take some minutes, be warned.
+It will take some minutes, be warned. If you have not install [Node](https://nodejs.org/en/download/).
 ```shell
 npm install
 npm install -g gulp
