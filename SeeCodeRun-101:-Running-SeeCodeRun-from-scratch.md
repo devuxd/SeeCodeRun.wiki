@@ -28,7 +28,7 @@ jspm requires GitHub credentials to perform transactions beyond its default data
 #### If you do not copy the token, you will have to do this part all over again.
 
 ## Setting the Aurelia Framework
-It will take some minutes, be warned. If you have not install [Node](https://nodejs.org/en/download/).
+It will take some minutes, be warned. If you have not installed [Node](https://nodejs.org/en/download/).
 ```shell
 npm install
 npm install -g gulp
