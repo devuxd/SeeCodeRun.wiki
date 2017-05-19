@@ -1,5 +1,6 @@
 #### We already have a readme file. This one includes more details and troubleshooting for Cloud9 development.
 # Setup your workspace
+## Cloud9 Setup
 1. Log in with your Github(or other valid) credentials.
 2. Create a workspace:
 
@@ -14,6 +15,17 @@ Fix it with:
  git remote set-url origin https://github.com/tlatoza/SeeCodeRun.git
 ```
 This will set the master properly.
+## WebStorm Setup
+### Create your local repository
+#### Via UI
+Go to VCS --> Git --> Clone --> Provide the URL: https://github.com/devuxd/SeeCodeRun.git and choose a location to download the repo
+#### Old-school
+Once you install [Git](https://git-scm.com/downloads). Move to the decided location in your file system where you want to download our repo.
+```console
+git clone https://github.com/devuxd/SeeCodeRun.git
+```
+### Changing run configurations
+In WebStorm's UI, in the top-right, near to the play icon, there is an option "edit run configurations". There change the gulp file location tot the provided by your system.
 
 # Configure the workspace's machine
 Cloud9 will create a new virtual machine to host your workspace. This means that you will need to install and configure apps and libraries so your project runs properly. 
