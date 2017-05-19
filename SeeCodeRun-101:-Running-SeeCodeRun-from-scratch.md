@@ -1,4 +1,4 @@
-####We already have a readme file. This one includes more details and troubleshooting for Cloud9 development.
+#### We already have a readme file. This one includes more details and troubleshooting for Cloud9 development.
 # Setup a Cloud9 workspace
 1. Log in with your Github(or other valid) credentials.
 2. Create a workspace:
@@ -25,7 +25,7 @@ jspm requires GitHub credentials to perform transactions beyond its default data
 3. Check "public_repo" and give a description.
 4. Copy the token, we will need it when executing "jspm registry config github".
 
-####If you do not copy the token, you will have to do this part all over again.
+#### If you do not copy the token, you will have to do this part all over again.
 
 ## Setting the Aurelia Framework
 It will take some minutes, be warned.
