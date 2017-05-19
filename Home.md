@@ -5,7 +5,7 @@ It is an awesome, first of its kind, mother of pastebins(...),  runtime-driven p
 How do I use SeeCodeRun? How do I communicate my application with SeeCodeRun? Contributing to SeeCodeRun?
 * Go to our [API Reference](https://github.com/tlatoza/SeeCodeRun/wiki/API-Reference) 
 ## Environment Setup, Visual editing tools and Team Collaboration
-* [Working with SeeCodeRun in Cloud9](https://github.com/tlatoza/SeeCodeRun/wiki/SeeCodeRun-101:-Running-SeeCodeRun-on-Cloud9-from-scratch)
+* [Setting up SeeCodeRun](https://github.com/devuxd/SeeCodeRun/wiki/SeeCodeRun-101:-Running-SeeCodeRun-from-scratch)
 * [Firebase App Deployment](https://github.com/tlatoza/SeeCodeRun/wiki/Firebase-App-Deployment)
 * [Collaboration tools used with SeeCodeRun (Slack, Balsamic, Google Drawings)](https://github.com/tlatoza/SeeCodeRun/wiki/Team-Collaboration)
 * [Information on the SeeCodeRun Github repo - Version control, managing releases; Code reviews, tracking issues, and the wiki](https://github.com/tlatoza/SeeCodeRun/wiki/GitHub:--Code-Review,-Issue-Tracker-and-Wiki)
