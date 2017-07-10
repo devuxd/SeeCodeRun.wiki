@@ -47,12 +47,12 @@ npm install -g jspm
 jspm registry config github
 jspm install -y
 ```
-####When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step. When you paste the token, the shell will not show any input entered, that is fine. Make sure you test the configuration.
+#### When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step. When you paste the token, the shell will not show any input entered, that is fine. Make sure you test the configuration.
 
-###Changing run configurations
+### Changing run configurations
 In WebStorm's UI, in the top-right, near to the play icon, there is an option "edit run configurations". There change the gulp file location tot the provided by your system.
 
-##Run SeeCodeRun
+## Run SeeCodeRun
 ```shell
 gulp watch
 ```
@@ -68,9 +68,9 @@ After running "gulp watch", wait till you see in the log information the "Local"
 Click/tap on the link to get a pop-up menu. Then select open and voila!
 
 ####Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
-###Important: If you get stuck while loading SeeCodeRun (the load icon perpetuates or the page is blnk), inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
+### Important: If you get stuck while loading SeeCodeRun (the load icon perpetuates or the page is blnk), inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
 
-#Sharing
+# Sharing
 On the top right corner, there is a share button-ish, right between the CPU monitor and the Settings gear icon.
 Add GitHub usernames and the will be abe to see your workspace live. Set your sharing configurations wisely.
 
@@ -79,4 +79,4 @@ When other users are working in your workspace, they will be added to the side o
 
 
 
-#Have Fun =]
+# Have Fun =]
