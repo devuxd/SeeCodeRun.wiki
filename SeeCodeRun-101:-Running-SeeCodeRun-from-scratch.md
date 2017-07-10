@@ -39,7 +39,8 @@ jspm requires GitHub credentials to perform transactions beyond its default data
 #### If you do not copy the token, you will have to do this part all over again.
 
 ## Setting the Aurelia Framework
-It will take some minutes, be warned. If you have not installed [Node](https://nodejs.org/en/download/).
+It will take some minutes, be warned. If you have not installed [Node](https://nodejs.org/en/download/). do not forget to reboot your device after Node was installed or errors like ".NET not found" will appear. Also, make sure Python 2.X is installed if required.
+
 ```shell
 npm install
 npm install -g gulp
@@ -49,7 +50,7 @@ jspm install -y
 ```
 #### When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step. When you paste the token, the shell will not show any input entered, that is fine. Make sure you test the configuration.
 
-### Changing run configurations
+### Changing WebStorm's run configurations
 In WebStorm's UI, in the top-right, near to the play icon, there is an option "edit run configurations". There change the gulp file location tot the provided by your system.
 
 ## Run SeeCodeRun
@@ -60,14 +61,14 @@ After running "gulp watch", wait till you see in the log information the "Local"
 ```shell
  Access URLs:
  ----------------------------
- Local: http://localhost:8082
+ Local: http://localhost:3030
  ----------------------------
     UI: http://localhost:3001
  ----------------------------
 ```
 Click/tap on the link to get a pop-up menu. Then select open and voila!
 
-####Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
+#### Note: run "jspm install -y" when "package.json"/"config.js" change or someone mentioned that they added new libraries.
 ### Important: If you get stuck while loading SeeCodeRun (the load icon perpetuates or the page is blnk), inspect(browser debugger) the page to see what is the problem. Normally, the issue is having missing libraries, which is fixed with the previous note.
 
 # Sharing
