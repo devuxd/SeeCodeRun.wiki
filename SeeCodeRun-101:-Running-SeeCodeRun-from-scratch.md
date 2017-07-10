@@ -1,5 +1,6 @@
 #### We already have a readme file. This one includes more details and troubleshooting for Cloud9 development.
 # Setup your workspace
+We had tried Cloud9 and WebStorm so far, choose what suits you best:
 ## Cloud9 Setup
 1. Log in with your Github(or other valid) credentials.
 2. Create a workspace:
@@ -24,8 +25,6 @@ Once you install [Git](https://git-scm.com/downloads). Move to the decided locat
 ```console
 git clone https://github.com/devuxd/SeeCodeRun.git
 ```
-### Changing run configurations
-In WebStorm's UI, in the top-right, near to the play icon, there is an option "edit run configurations". There change the gulp file location tot the provided by your system.
 
 # Configure the workspace's machine
 Cloud9 will create a new virtual machine to host your workspace. This means that you will need to install and configure apps and libraries so your project runs properly. 
@@ -48,9 +47,12 @@ npm install -g jspm
 jspm registry config github
 jspm install -y
 ```
-#### When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step. When you paste the token, the shell will not show any input entered, that is fine. Make sure you test the configuration.
+####When configuring the jspm registry, GitHub username must be the same that you used to create the token in the previous step. When you paste the token, the shell will not show any input entered, that is fine. Make sure you test the configuration.
 
-## Run SeeCodeRun
+###Changing run configurations
+In WebStorm's UI, in the top-right, near to the play icon, there is an option "edit run configurations". There change the gulp file location tot the provided by your system.
+
+##Run SeeCodeRun
 ```shell
 gulp watch
 ```
