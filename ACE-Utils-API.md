@@ -80,6 +80,7 @@ This is the default style for the marker renderer:
    border: 1px solid rgb(200, 200, 150);
  }
 ```
+#### WARNING: is "ace_marker-layer" not "ace-marker-layer". Thanks Varun =)
 If you want to create your own style, use this one as a template. Remember to keep the tag ".ace_marker-layer" (Ace will enforce this match), and the position to be absolute. You can add your highlighter code in the src/ace/ace-editor.css, and add the marker reference in getAvailableMarkers() in src/utils/ace-utils.js.
 ### Update the manager
 ```javascript
