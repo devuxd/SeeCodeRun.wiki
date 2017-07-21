@@ -71,7 +71,7 @@ aceUtils.updateAceMarkers(aceMarkerManager, elementsWithRangeProperty);
 
 ## Customize your text highlighting
 
-###Create your own style
+### Create your own style
 This is the default style for the marker renderer:
 ```css
  .ace-chrome .ace_marker-layer .expression-range {
