@@ -5,7 +5,8 @@ One of SeeCodeRun's features that began development in the 2017 was a graphical 
 
 
 * `visualAnalyzer.js`: This is a small helper class which subscribes to one event from the aggregator: `highlightVisualElement`.  It will check if any output element was hovered and if it is associated with a color as defined in `graphical-analyzer.js` and will highlight the output element with that corresponding color.  If output element doesn't have a color, it highlights the default blue.  It also unhighlights the element when it is hovered off
-***
+
+
 * `html-viewer.js`: This file publishes all the graphical and non-graphical references when the code is run.  We add an event to the aggregator called `uniqueGraphicalReferencesCalculated`.  What this event does is it runs through all references from the user code.  If the reference is graphical, it adds it to an array called `uniqueReferences` **unless** this array already has the reference in it, in which case nothing happens.  This is then analyzed by `graphical-analyzer.js` to determine how many highlight colors are needed. Another event that is used as part of Graphical Analysis is `outputGraphicalElementHovered`.  This checks whether the user has hovered over a graphical output element and, if so, sends the element to `graphical-analyzer.js`.  If the element has lines of code in JS which are marked by a specific color, it publishes `highlightVisualElement`, which is responded in `visualAnalyzer.js` as detailed above. 
 
 ***
