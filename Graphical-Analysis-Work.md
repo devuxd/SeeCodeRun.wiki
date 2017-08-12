@@ -14,3 +14,8 @@ One of SeeCodeRun's features that began development in the 2017 was a graphical 
 
 ## Work to be done:
 As described above, we have an event `outputGraphicalElementHovered` that will give the user what graphical element was hovered in the output.  The scenario that we want to tackle further is whether said element was manipulated multiple times.  An example scenario is if the message "Hello" had the text "world" appended 3 times, we want to track what happened in each of the times it was appended.
+
+The work had began to recognize all calls to a certain element, however the code began to get complicated and either returned no instances where multiple calls were made, or a very high number of instances (e.g. for a group of 4-5 functions called 2 times, there were over 1000 instances returned, which did not make sense).  There is a todo line in one of the files that shows the location of this problem, so it may be an issue to tackle for anyone planning to work on this portion of the project
+
+Cheers and I hope this gave some insight on the current state of this branch
+~Varun Kulkarni, ASSIP Class of 2017
